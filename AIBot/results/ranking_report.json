@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T06:20:23.104639",
-  "total_papers": 615,
-  "successfully_scored": 615,
+  "generated_at": "2026-11-29T06:21:25.567620",
+  "total_papers": 616,
+  "successfully_scored": 616,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -2059,6 +2059,47 @@
         "methodological_rigor": {
           "score": 8.5,
           "reasoning": "Adopts broad priors to avoid imposing specific scenarios, uses statistically robust solutions for 81 objects, explicitly tests prior dependence, and cross-checks with independent evidence such as high-ionization emission lines."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261134743S",
+      "title": "{Black holes in little red and blue dots drive no superwinds in the first 1.5 billion years}",
+      "abstract": "{Galaxy-formation models rely on accreting black holes to expel gas from their hosts. We test this prediction in 67 little red dots (LRDs) and little blue dots (LBDs) in the first 1.5 billion years, selected from 80,367 NIRSpec spectra in the DAWN JWST Archive. We detect no [O III] wind, against lower limits of 7.2 and 7.5 expected detections for local sub-Eddington and super- Eddington active nuclei. For winds narrower than 1,500 km/s, the corresponding incidence limits are 13\\% and 19\\% at 95\\% confidence, compared with 31\\% and 49\\% locally. Broad Balmer lines are centred on the narrow lines, and Balmer absorbers move below 8\\% of the escape speed. Published super-Eddington fountain, black-hole-star and quasi-star models each fail a measured property of the spectra. LRDs and LBDs drive no superwinds, and their black holes grow without the wind feedback invoked to regulate galaxies.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Singha}, Mainak'), Person('{Nakazato}, Yurina'), Person('{Tee}, Wei Leong')]",
+      "relevance_score": 9.0,
+      "justification": "This paper is highly relevant to LRD research: it directly studies a large LRD/LBD sample with JWST/NIRSpec and places strong empirical limits on black-hole-driven superwinds. Its results challenge several proposed LRD models and the broader feedback paradigm for early black-hole growth, though some methodological and physical-property details are only summarized in the abstract.",
+      "key_factors": [
+        "Directly studies 67 LRDs/LBDs",
+        "JWST NIRSpec spectroscopy from DAWN JWST Archive",
+        "Large sample of 80,367 spectra",
+        "Tests black-hole wind feedback",
+        "Rules out several LRD models",
+        "Constrains Eddington-dependent wind incidence"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper directly targets 67 little red dots (and little blue dots) and tests black-hole wind feedback, a central issue for interpreting LRD nature and evolution."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "It uses JWST/NIRSpec spectroscopy from the DAWN JWST Archive, drawing on 80,367 spectra, with [O III] wind limits, Balmer line centroids, and Balmer absorber kinematics."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper constrains Eddington-dependent wind incidence, broad Balmer kinematics, escape-speed absorbers, and black-hole feedback, and tests fountain, black-hole-star, and quasi-star models; direct BH mass measurements are not emphasized in the abstract."
+        },
+        "scientific_impact": {
+          "score": 9.0,
+          "reasoning": "It strongly challenges the wind-feedback paradigm for early black-hole growth and directly informs LRD/LBD interpretation, with likely high impact on models of high-redshift AGN feedback."
+        },
+        "methodological_rigor": {
+          "score": 8.5,
+          "reasoning": "The analysis uses a large sample, statistical lower limits, 95% confidence incidence limits, local comparisons, and multiple model tests; the abstract does not provide full details on selection or systematics."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -24767,9 +24808,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.061788617886187,
+    "average_score": 8.063311688311696,
     "median_score": 8.4,
-    "high_relevance_count": 551,
+    "high_relevance_count": 552,
     "moderate_relevance_count": 43,
     "low_relevance_count": 21
   }

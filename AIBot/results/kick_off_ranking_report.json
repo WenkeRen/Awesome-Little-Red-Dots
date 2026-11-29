@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T06:20:25.303110",
-  "total_papers": 260,
-  "successfully_scored": 260,
+  "generated_at": "2026-11-29T06:22:22.296136",
+  "total_papers": 263,
+  "successfully_scored": 263,
   "papers": [
     {
       "bibtex_key": "2026NatAs..10..868L",
@@ -8131,6 +8131,47 @@
       "notebooklm_recommendation": "Use as supporting context for super-Eddington accretion and feedback in LRD models; not a core LRD reference."
     },
     {
+      "bibtex_key": "2026OJAp....959236P",
+      "title": "{The SEEDZ Simulations: Methodology and First Results on Massive Black Hole Seeding and Early Galaxy Growth}",
+      "abstract": "{Here we introduce the SEEDZ simulations, a suite of cosmological hydrodynamic simulations exploring the formation and growth of the first massive black holes in the Universe. SEEDZ includes models for Population III star formation, supernovae explosions and the resulting formation of light seed black holes, metal enrichment and subsequent Population II star formation, heavy seed black hole formation, Eddington and super-Eddington accretion schemes as well as black hole feedback. In this paper, we cover the overall methodologies employed and present our current results at z=15. Our main result so far is that black holes initially grow faster than their host galaxy, and hence over-massive black holes are a feature of the high-redshift Universe. The fundamental black hole-galaxy relationships we observe at z=0 (especially the M - M relationship) likely only emerge in more mature galaxies. At high-redshift, that relationship has not yet been established. We find that even at these high redshifts, MBHs can grow from their initial heavy seed mass of $ 10{}^4$ M up to 10 M. At the high end of our MBH masses, our simulated galaxy M - M relations match the observed high redshift trends i.e. over-massive BHs with M/M. This initial set of simulations will continue to run down to z=10, where we will perform a comprehensive comparison of simulated MBH number densities and M - M relations with JWST observations. Further simulations with higher resolution will then follow.}",
+      "lrdIndex": 10,
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Prole}, Lewis Robert'), Person('{Regan}, John A.'), Person('{Mehta}, Daxal'), Person('{Pakmor}, Rudiger'), Person('{Koudmani}, Sophie'), Person('{Bourne}, Martin A.'), Person('{Glover}, Simon C. O.'), Person('{Wise}, John H.'), Person('{Klessen}, Ralf S.'), Person('{Tremmel}, Michael'), Person('{Sijacki}, Debora'), Person('{Beckmann}, Ricarda S.'), Person('{Haehnelt}, Martin G.'), Person('{Brennan}, John'), Person('{van de Bor}, Pelle'), Person('{Clark}, Paul C.')]",
+      "relevance_score": 6.8,
+      "justification": "This paper is a useful theoretical supporting reference for LRD research because it models early massive black hole seeding, super-Eddington growth, and overmassive BH-galaxy coevolution at high redshift. However, it lacks direct LRD modeling or observational analysis, and its moderate lrdIndex of 10 reflects contextual rather than core LRD importance.",
+      "key_factors": [
+        "lrdIndex=10 indicates moderate LRD-community citation",
+        "No direct LRD mention or LRD-specific modeling",
+        "Relevant overmassive high-z black hole growth scenario",
+        "Theoretical framework for BH seeding and early BH-galaxy coevolution",
+        "Future JWST comparison at z=10 adds contextual value"
+      ],
+      "category_scores": {
+        "direct_lrd_connection": {
+          "score": 6.5,
+          "reasoning": "The paper does not directly model or mention Little Red Dots, but it addresses high-redshift overmassive black hole growth and black hole seeding, which are central to leading LRD interpretations. Its value is indirect but relevant: it provides a theoretical framework for why early BHs may be overmassive relative to their hosts, a key LRD-related scenario."
+        },
+        "citation_frequency": {
+          "score": 6.0,
+          "reasoning": "An lrdIndex of 10 indicates moderate citation by LRD researchers. This is meaningful evidence of community relevance, but it is not among the most heavily cited foundational LRD papers. It suggests the paper is recognized as useful context rather than essential reading for all LRD studies."
+        },
+        "foundational_value": {
+          "score": 7.5,
+          "reasoning": "The paper provides a useful simulation framework for early massive black hole seeding, growth, and BH-galaxy coevolution at high redshift. Its claim that M-sigma-like relations are not yet established at high redshift and that overmassive BHs are a natural high-z feature is conceptually important for interpreting LRD black hole masses, though it is not an LRD-specific observational foundation."
+        },
+        "methodological_innovation": {
+          "score": 7.0,
+          "reasoning": "SEEDZ couples Pop III star formation, light and heavy seed formation, Eddington and super-Eddington accretion, and BH feedback in cosmological hydrodynamic simulations. This is methodologically valuable for theoretical LRD interpretation, but the innovation is simulation-side rather than a new observational or analysis technique that LRD researchers would directly apply."
+        },
+        "evolutionary_context": {
+          "score": 7.5,
+          "reasoning": "The paper strongly contributes to high-redshift BH-galaxy coevolution context, including early overmassive BH growth and the emergence of local scaling relations only at later times. Its planned z=10 comparison with JWST observations makes it relevant to evolutionary interpretations of LRDs, even though the current results stop at z=15."
+        }
+      },
+      "notebooklm_recommendation": "Moderate-priority supporting context: include for theoretical background on overmassive black holes, heavy seeds, and high-redshift BH-galaxy coevolution, but not as a core LRD observational or interpretive reference."
+    },
+    {
       "bibtex_key": "2026A&A...712A..80U",
       "title": "{BlackTHUNDER: Evidence of three massive black holes in a z {\\ensuremath{\\sim}} 5 galaxy}",
       "abstract": "{We present observational evidence of three massive, accreting black holes in the z = 5.0167 galaxy J0148-4214 from JWST/NIRSpec-IFU spectroscopy. The black holes are revealed through broad H{\\ensuremath{\\alpha}} emission (FWHM = 430─2920 km/s) without a forbidden-line counterpart in the bright [O III] doublet. Channel maps of the asymmetric central H{\\ensuremath{\\alpha}} profile isolate two spatially distinct broad-line regions (BLRs), separated by 190 {\\ensuremath{\\pm}} 40 pc, while a third BLR is found in the galaxy outskirts with a projected separation of 1.7 kpc. We discuss whether this emission could be due to supernovae, shocks, winds, or massive stars, but find the BLR origin most likely. Using single-epoch virial relations, we estimated black hole masses of log(M$\\_{{\\ensuremath{\\bullet}}}$/M$\\_{{\\ensuremath{\\odot}}}$) = 7.9 {\\ensuremath{\\pm}} 0.4 (primary), 5.8 {\\ensuremath{\\pm}} 0.5 (secondary), and 6.3 {\\ensuremath{\\pm}} 0.5 (third off-nuclear). We argue that the two central black holes will likely rapidly merge, with a simple dynamical friction time estimate of the order of {\\ensuremath{\\lesssim}}700 Myr. Assuming that the third off-nuclear black hole is also in the process of sinking towards the centre, it will likely lead to a second merger, and we investigated the detection probability of such mergers with LISA. Alternatively, the third black hole may be the result of a previous central three-body interaction or a gravitational recoil, where our observations would provide evidence that such black holes may retain their accretion discs and BLRs even in the aftermath of such extreme dynamical interactions. The possible discovery of a black hole triplet at high redshifts, together with other recent results on distant black hole pairs, indicates that multiple massive black hole systems were likely common in the early Universe. Our results highlight the importance of IFU observations for the detection of massive black hole multiplets in distant galaxies, the progenitors of massive black hole mergers that may be detected with next- generation gravitational wave observatories.}",
@@ -9080,6 +9121,47 @@
       "notebooklm_recommendation": "Useful supplementary context for early compact dusty cores and radial dust/age gradients in high-z galaxies, but not an essential LRD-specific foundation."
     },
     {
+      "bibtex_key": "2022ApJS..258...11W",
+      "title": "{COSMOS2020: A Panchromatic View of the Universe to z \\raisebox{-0.5ex}\\textasciitilde 10 from Two Complementary Catalogs}",
+      "abstract": "{The Cosmic Evolution Survey (COSMOS) has become a cornerstone of extragalactic astronomy. Since the last public catalog in 2015, a wealth of new imaging and spectroscopic data have been collected in the COSMOS field. This paper describes the collection, processing, and analysis of these new imaging data to produce a new reference photometric redshift catalog. Source detection and multiwavelength photometry are performed for 1.7 million sources across the 2 deg$^{2}$ of the COSMOS field, \\raisebox{-0.5ex}\\textasciitilde966,000 of which are measured with all available broadband data using both traditional aperture photometric methods and a new profile-fitting photometric extraction tool, THE FARMER, which we have developed. A detailed comparison of the two resulting photometric catalogs is presented. Photometric redshifts are computed for all sources in each catalog utilizing two independent photometric redshift codes. Finally, a comparison is made between the performance of the photometric methodologies and of the redshift codes to demonstrate an exceptional degree of self-consistency in the resulting photometric redshifts. The i < 21 sources have subpercent photometric redshift accuracy and even the faintest sources at 25 < i < 27 reach a precision of 5\\%. Finally, these results are discussed in the context of previous, current, and future surveys in the COSMOS field. Compared to COSMOS2015, it reaches the same photometric redshift precision at almost one magnitude deeper. Both photometric catalogs and their photometric redshift solutions and physical parameters will be made available through the usual astronomical archive systems (ESO Phase 3, IPAC-IRSA, and CDS).}",
+      "lrdIndex": 10,
+      "existing_tags": "",
+      "year": "2022",
+      "authors": "[Person('{Weaver}, J. R.'), Person('{Kauffmann}, O. B.'), Person('{Ilbert}, O.'), Person('{McCracken}, H. J.'), Person('{Moneti}, A.'), Person('{Toft}, S.'), Person('{Brammer}, G.'), Person('{Shuntov}, M.'), Person('{Davidzon}, I.'), Person('{Hsieh}, B. C.'), Person('{Laigle}, C.'), Person('{Anastasiou}, A.'), Person('{Jespersen}, C. K.'), Person('{Vinther}, J.'), Person('{Capak}, P.'), Person('{Casey}, C. M.'), Person('{McPartland}, C. J. R.'), Person('{Milvang-Jensen}, B.'), Person('{Mobasher}, B.'), Person('{Sanders}, D. B.'), Person('{Zalesky}, L.'), Person('{Arnouts}, S.'), Person('{Aussel}, H.'), Person('{Dunlop}, J. S.'), Person('{Faisst}, A.'), Person('{Franx}, M.'), Person('{Furtak}, L. J.'), Person('{Fynbo}, J. P. U.'), Person('{Gould}, K. M. L.'), Person('{Greve}, T. R.'), Person('{Gwyn}, S.'), Person('{Kartaltepe}, J. S.'), Person('{Kashino}, D.'), Person('{Koekemoer}, A. M.'), Person('{Kokorev}, V.'), Person('{Le F{\\\\`e}vre}, O.'), Person('{Lilly}, S.'), Person('{Masters}, D.'), Person('{Magdis}, G.'), Person('{Mehta}, V.'), Person('{Peng}, Y.'), Person('{Riechers}, D. A.'), Person('{Salvato}, M.'), Person('{Sawicki}, M.'), Person('{Scarlata}, C.'), Person('{Scoville}, N.'), Person('{Shirley}, R.'), Person('{Silverman}, J. D.'), Person('{Sneppen}, A.'), Person(\"{Smolc̆i{\\\\'c}}, V.\"), Person('{Steinhardt}, C.'), Person('{Stern}, D.'), Person('{Tanaka}, M.'), Person('{Taniguchi}, Y.'), Person('{Teplitz}, H. I.'), Person('{Vaccari}, M.'), Person('{Wang}, W.-H.'), Person('{Zamorani}, G.')]",
+      "relevance_score": 5.8,
+      "justification": "COSMOS2020 is a high-quality, widely used reference catalog that supports LRD research indirectly through photometric redshifts, multiwavelength photometry, and high-z sample selection in COSMOS. However, it contains no direct LRD analysis, AGN physics, or black hole evolution framework, and its lrdIndex=10 reflects supporting-catalog usage rather than core LRD relevance.",
+      "key_factors": [
+        "lrdIndex=10 indicates moderate LRD-community usage",
+        "Provides COSMOS parent catalog and photometric redshifts to z~10",
+        "THE FARMER profile-fitting photometry and dual photoz codes",
+        "No direct LRD, AGN, or black hole evolution discussion",
+        "Useful for high-z sample selection and multiwavelength context"
+      ],
+      "category_scores": {
+        "direct_lrd_connection": {
+          "score": 4.5,
+          "reasoning": "COSMOS2020 does not discuss Little Red Dots directly. Its LRD relevance is indirect: it provides a large, well-characterized parent photometric catalog and redshift solutions that LRD studies can use for sample selection, counterpart identification, and host-galaxy context in COSMOS."
+        },
+        "citation_frequency": {
+          "score": 6.0,
+          "reasoning": "lrdIndex=10 indicates moderate citation by LRD papers, enough to qualify as kick_off supporting literature, but far below the most heavily used LRD-specific observational or theoretical papers."
+        },
+        "foundational_value": {
+          "score": 7.0,
+          "reasoning": "COSMOS2020 is a foundational reference catalog for high-z galaxy studies in COSMOS, with public photometry and photometric redshifts to z~10. Its value to LRD work is as infrastructure for sample construction and multiwavelength context rather than as an LRD-specific foundation."
+        },
+        "methodological_innovation": {
+          "score": 6.5,
+          "reasoning": "The paper introduces THE FARMER profile-fitting photometry and compares two independent photometric-redshift codes, yielding a robust, self-consistent catalog. This is methodologically useful but not specifically developed for LRD identification or AGN modeling."
+        },
+        "evolutionary_context": {
+          "score": 5.5,
+          "reasoning": "It provides a panchromatic view of the universe to z~10 and places COSMOS catalogs in the context of past/current/future surveys, but it does not develop black hole-galaxy coevolution or AGN evolutionary frameworks relevant to LRD interpretation."
+        }
+      },
+      "notebooklm_recommendation": "Useful supporting reference for COSMOS photometric catalogs and high-z sample selection; include as context for LRD parent-sample construction, but not as core LRD literature."
+    },
+    {
       "bibtex_key": "2025ApJ...979..140W",
       "title": "{The PANORAMIC Survey: Pure Parallel Wide Area Legacy Imaging with JWST/NIRCam}",
       "abstract": "{We present the PANORAMIC survey, a pure parallel extragalactic imaging program with JWST/NIRCam observed during Cycle 1. The survey obtained {\\ensuremath{\\sim}}530 square arcmin of NIRCam imaging from 1─5 {\\ensuremath{\\mu}}m, totaling {\\ensuremath{\\sim}}192 hr of science integration time. This represents the largest on-sky time investment of any Cycle 1 GO extragalactic NIRCam imaging program by nearly a factor of 2. The survey includes {\\ensuremath{\\sim}}432 square arcmin of novel sky area not yet observed with JWST using at least six NIRCam broadband filters, increasing the existing area covered by similar Cycle 1 data by {\\ensuremath{\\sim}}60\\%. Additionally, 70 square arcmin was also covered by a seventh filter (F410M). A fraction of PANORAMIC data ({\\ensuremath{\\sim}}200 square arcmin) was obtained in or around extragalactic deep fields, enhancing their legacy value. Pure parallel observing naturally creates a ``wedding cake'' survey with both wide and ultra-deep tiers, with 5{\\ensuremath{\\sigma}} point-source depths at F444W ranging from 27.8─29.4 (ABmag), and with minimized cosmic variance. The {\\ensuremath{\\gtrsim}}6-filter strategy yields remarkably good photometric redshift performance, achieving similar median scatter and outlier fraction as CANDELS ({\\ensuremath{\\sigma}}$\\_{NMAD}$ {\\ensuremath{\\sim}} 0.07; {\\ensuremath{\\eta}} {\\ensuremath{\\sim}} 0.2), enabling a wealth of science across redshift without need for follow-up or ancillary data. We overview the proposed survey, the data obtained as part of this program, and document the science-ready data products in the data release. PANORAMIC has delivered wide- area and deep imaging with excellent photometric performance, demonstrating that pure parallel observations with JWST are a highly efficient observing mode that is key to acquiring a complete picture of galaxy evolution from rare bright galaxies to fainter, more abundant sources across redshifts.}",
@@ -9781,6 +9863,47 @@
         }
       },
       "notebooklm_recommendation": "Useful supporting/contextual reference for metal-poor stellar populations, AGN-stellar degeneracy, and high-z candidate selection; not a core LRD foundation paper."
+    },
+    {
+      "bibtex_key": "2023ApJ...949L..18P",
+      "title": "{CEERS Key Paper. V. Galaxies at 4 < z < 9 Are Bluer than They Appear─Characterizing Galaxy Stellar Populations from Rest-frame {\\ensuremath{\\sim}}1 {\\ensuremath{\\mu}}m Imaging}",
+      "abstract": "{We present results from the Cosmic Evolution Early Release Survey on the stellar population parameters for 28 galaxies with redshifts 4 < z < 9 using imaging data from the James Webb Space Telescope (JWST) Mid-Infrared Instrument (MIRI) combined with data from the Hubble Space Telescope and the Spitzer Space Telescope. The JWST/MIRI 5.6 and 7.7 {\\ensuremath{\\mu}}m data extend the coverage of the rest-frame spectral energy distribution to nearly 1 {\\ensuremath{\\mu}}m for galaxies in this redshift range. By modeling the galaxies' SEDs the MIRI data show that the galaxies have, on average, rest-frame UV (1600 {\\r{A}}){\\textemdash}I-band colors 0.4 mag bluer than derived when using photometry that lacks MIRI. Therefore, the galaxies have lower ratios of stellar mass to light. The MIRI data reduce the stellar masses by dex at 4 < z < 6 and 0.37 dex at 6 < z < 9. This also reduces the star formation rates (SFRs) by <{\\ensuremath{\\Delta}}logSFR> = 0.14 dex at 4 < z < 6 and 0.27 dex at 6 < z < 9. The MIRI data also improve constraints on the allowable stellar mass formed in early star formation. We model this using a star formation history that includes both a ``burst'' at z $\\_{ f }$ = 100 and a slowly varying (``delayed-{\\ensuremath{\\tau}}'') model. The MIRI data reduce the allowable stellar mass by 0.6 dex at 4 < z < 6 and by {\\ensuremath{\\approx}}1 dex at 6 < z < 9. Applying these results globally, this reduces the cosmic stellar-mass density by an order of magnitude in the early Universe (z {\\ensuremath{\\approx}} 9). Therefore, observations of rest-frame {\\ensuremath{\\gtrsim}}1 {\\ensuremath{\\mu}}m are paramount for constraining the stellar-mass buildup in galaxies at very high redshifts.}",
+      "lrdIndex": 10,
+      "existing_tags": "",
+      "year": "2023",
+      "authors": "[Person('{Papovich}, Casey'), Person('{Cole}, Justin W.'), Person('{Yang}, Guang'), Person('{Finkelstein}, Steven L.'), Person('{Barro}, Guillermo'), Person(\"{Buat}, V{\\\\'e}ronique\"), Person('{Burgarella}, Denis'), Person(\"{P{\\\\'e}rez-Gonz{\\\\'a}lez}, Pablo G.\"), Person('{Santini}, Paola'), Person(\"{Seill{\\\\'e}}, Lise-Marie\"), Person('{Shen}, Lu'), Person('{Arrabal Haro}, Pablo'), Person('{Bagley}, Micaela B.'), Person('{Bell}, Eric F.'), Person('{Bisigello}, Laura'), Person('{Calabr{\\\\`o}}, Antonello'), Person('{Casey}, Caitlin M.'), Person('{Castellano}, Marco'), Person('{Chworowsky}, Katherine'), Person('{Cleri}, Nikko J.'), Person('{Costantin}, Luca'), Person('{Cooper}, M. C.'), Person('{Dickinson}, Mark'), Person('{Ferguson}, Henry C.'), Person('{Fontana}, Adriano'), Person('{Giavalisco}, Mauro'), Person('{Grazian}, Andrea'), Person('{Grogin}, Norman A.'), Person('{Hathi}, Nimish P.'), Person('{Holwerda}, Benne W.'), Person('{Hutchison}, Taylor A.'), Person('{Kartaltepe}, Jeyhan S.'), Person('{Kewley}, Lisa J.'), Person('{Kirkpatrick}, Allison'), Person('{Kocevski}, Dale D.'), Person('{Koekemoer}, Anton M.'), Person('{Larson}, Rebecca L.'), Person('{Long}, Arianna S.'), Person('{Lucas}, Ray A.'), Person('{Pentericci}, Laura'), Person('{Pirzkal}, Nor'), Person('{Ravindranath}, Swara'), Person('{Somerville}, Rachel S.'), Person('{Trump}, Jonathan R.'), Person('{Urbano Stawinski}, Stephanie M.'), Person('{Weiner}, Benjamin J.'), Person('{Wilkins}, Stephen M.'), Person('{Yung}, L. Y. Aaron'), Person('{Zavala}, Jorge A.')]",
+      "relevance_score": 5.1,
+      "justification": "This is a useful high-z galaxy SED and stellar-mass systematics paper cited by LRD researchers mainly for MIRI-based mass corrections. It provides no direct LRD, AGN, or black-hole connection, so its value is contextual rather than foundational for LRD research.",
+      "key_factors": [
+        "lrdIndex=10",
+        "No direct LRD/AGN content",
+        "MIRI rest-frame ~1 μm stellar-mass constraints",
+        "High-z stellar mass and SFR systematics",
+        "Cosmic stellar-mass density reduction at z~9"
+      ],
+      "category_scores": {
+        "direct_lrd_connection": {
+          "score": 3.5,
+          "reasoning": "The paper does not mention Little Red Dots, AGN, or black hole accretion. Its relevance is indirect: MIRI-based rest-frame ~1 μm constraints on stellar masses and SFRs affect how LRD researchers interpret red optical/near-IR colors and host-galaxy mass estimates, but the paper provides no LRD-specific analysis or AGN diagnostics."
+        },
+        "citation_frequency": {
+          "score": 5.5,
+          "reasoning": "lrdIndex=10 indicates moderate citation by LRD researchers. This is meaningful but not a dominant or near-universal reference; it is likely cited for high-z stellar-mass systematics rather than for LRD phenomenology."
+        },
+        "foundational_value": {
+          "score": 5.5,
+          "reasoning": "The paper provides an important empirical correction to high-z galaxy stellar masses and cosmic stellar-mass density when MIRI data are included. This is valuable context for LRD host-mass and BH-galaxy coevolution arguments, but it is not a foundational LRD or AGN paper."
+        },
+        "methodological_innovation": {
+          "score": 6.0,
+          "reasoning": "The use of JWST/MIRI 5.6 and 7.7 μm imaging to extend rest-frame SED coverage to ~1 μm at 4<z<9 is methodologically useful. It demonstrates how missing MIRI photometry biases stellar-mass and SFR estimates, which is directly relevant to SED modeling of LRD hosts, though the technique itself is standard SED fitting."
+        },
+        "evolutionary_context": {
+          "score": 5.5,
+          "reasoning": "The paper constrains stellar-mass buildup and cosmic stellar-mass density at very high redshift, reducing earlier estimates by up to an order of magnitude at z~9. This supports high-z galaxy evolution context for LRDs, but it does not connect to black hole growth or AGN evolution."
+        }
+      },
+      "notebooklm_recommendation": "Supplementary context for high-z stellar-mass and SED systematics; not a core LRD or AGN foundation paper."
     },
     {
       "bibtex_key": "2022PASJ...74..247A",
@@ -10689,11 +10812,11 @@
     }
   ],
   "statistics": {
-    "average_score": 7.365961538461548,
+    "average_score": 7.349239543726244,
     "median_score": 7.8,
     "critical_count": 119,
-    "high_value_count": 99,
-    "moderate_value_count": 39,
+    "high_value_count": 100,
+    "moderate_value_count": 41,
     "low_priority_count": 3
   }
 }
