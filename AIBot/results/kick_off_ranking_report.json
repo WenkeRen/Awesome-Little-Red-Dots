@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T06:22:22.296136",
-  "total_papers": 263,
-  "successfully_scored": 263,
+  "generated_at": "2026-11-30T06:41:46.045566",
+  "total_papers": 264,
+  "successfully_scored": 264,
   "papers": [
     {
       "bibtex_key": "2026NatAs..10..868L",
@@ -9660,6 +9660,47 @@
       "notebooklm_recommendation": "Useful supporting context for alternative stellar/IMF explanations and extreme low-metallicity high-z galaxies, but not a core LRD reference. Best used as background when discussing non-AGN ionizing sources, top-heavy IMFs, or metallicity effects in compact high-z systems."
     },
     {
+      "bibtex_key": "2024A&A...687L..11S",
+      "title": "{Discovery of a new N-emitter in the epoch of reionization}",
+      "abstract": "{We report the discovery of a compact star-forming galaxy at z = 9.380 in the GOODS-North field (named GN-z9p4), which shows numerous strong UV-optical emission lines and a single UV line, N IV] {\\ensuremath{\\lambda}}1486. This makes GN-z9p4 the third-highest redshift N-emitter known to date. We determined the nebular abundances of H, C, N, O and Ne, along with the size and other physical properties of this object, then compared them to those of the other N-emitters known so far and to other star-forming galaxies. Using the direct method, we found a metallicity of 12 + log(O/H) = 7.37 {\\ensuremath{\\pm}} 0.15, which stands as one of the lowest among N-emitters. The N/O abundance ratio is highly super-solar, while C/O and Ne/O are normal compared to other galaxies at low metallicity. We show that the compactness of GN-z9p4 (with an effective radius of 118 {\\ensuremath{\\pm}} 16 pc at 2 {\\ensuremath{\\mu}}m) and other N-emitters translates to very high stellar mass and star formation rate (SFR) surface densities, which could serve as a criterium for identifying other N-emitters. Future studies and larger samples are needed to understand these rare, and enigmatic objects that have only recently been discovered.}",
+      "lrdIndex": 10,
+      "existing_tags": "",
+      "year": "2024",
+      "authors": "[Person('{Schaerer}, D.'), Person('{Marques-Chaves}, R.'), Person('{Xiao}, M.'), Person('{Korber}, D.')]",
+      "relevance_score": 5.5,
+      "justification": "This paper is a solid high-redshift N-emitter discovery with useful abundance and compactness measurements, but it has no direct LRD or AGN analysis and uses standard methodology. Its lrdIndex of 10 reflects moderate utility as a comparison source for compact high-z star-forming systems rather than as a core LRD foundation.",
+      "key_factors": [
+        "lrdIndex=10 indicates moderate LRD community use",
+        "No direct LRD or AGN discussion",
+        "New z=9.38 N-emitter with direct-method abundances",
+        "Super-solar N/O and compact size measurements",
+        "Standard emission-line methodology"
+      ],
+      "category_scores": {
+        "direct_lrd_connection": {
+          "score": 4.5,
+          "reasoning": "The paper does not explicitly discuss Little Red Dots or AGN. Its relevance is indirect: it characterizes a compact, high-redshift N-emitter with very high stellar mass and SFR surface densities, which may connect to LRD-like compact star-forming systems and nitrogen-enrichment studies. However, it provides no direct LRD identification, SED analysis, or black hole accretion constraints."
+        },
+        "citation_frequency": {
+          "score": 6.5,
+          "reasoning": "The lrdIndex of 10 indicates moderate citation by LRD researchers. This is meaningful but not among the most heavily cited foundational papers; it suggests the paper is used as a comparison data point for compact high-z N-emitters or abundance studies rather than as a core LRD reference."
+        },
+        "foundational_value": {
+          "score": 6.0,
+          "reasoning": "The paper adds a new z=9.38 N-emitter with direct-method metallicity, N/O, C/O, Ne/O, size, and surface-density measurements. These are useful empirical constraints for early chemical enrichment and compact star formation, but it is a single-object study and does not establish a foundational framework for LRD research."
+        },
+        "methodological_innovation": {
+          "score": 4.0,
+          "reasoning": "The analysis relies on standard UV-optical emission-line diagnostics and the direct metallicity method. It does not introduce a new technique, model, or observational strategy that would uniquely advance LRD methodology. Its value is in the measurements, not methodological novelty."
+        },
+        "evolutionary_context": {
+          "score": 6.5,
+          "reasoning": "The object provides a useful high-redshift anchor for studying nitrogen enrichment, super-solar N/O at low metallicity, and compact star formation near the epoch of reionization. This context is relevant to interpreting unusual abundance patterns and compactness in early galaxies, though it is not specifically framed around LRD evolution or black hole growth."
+        }
+      },
+      "notebooklm_recommendation": "Useful supplementary context for compact high-redshift N-emitters and early chemical enrichment; not a critical core reference for LRD/AGN modeling."
+    },
+    {
       "bibtex_key": "2022MNRAS.509.1885P",
       "title": "{The search for the farthest quasar: consequences for black hole growth and seed models}",
       "abstract": "{The quest for high-redshift quasars has led to a series of record- breaking sources, with the current record holder at z = 7.642. Here, we show how future detections of z > 8 quasars impact the constraints on the parameters for black hole growth and seed models. Using broad flat priors on the growth parameters (Eddington ratio $\\, {f\\_{\\rm Edd}}$, duty cycle ${\\cal D}$, seed mass M$\\_{{\\ensuremath{\\bullet}},seed}$, and radiative efficiency ϵ), we show that the large uncertainties in their determination decrease by a factor \\raisebox{-0.5ex}\\textasciitilde5 when a quasar's detection redshift goes from z = 9 to z = 12. In this high-redshift regime, ϵ tends to the lowest value allowed, and the distribution for M$\\_{{\\ensuremath{\\bullet}},seed}$ peaks well inside the heavy seed domain. Remarkably, two quasars detected at z > 7 with low accretion rates (J1243+0100 and J0313-1806) already tighten the available parameter space, requiring $M\\_{\\rm \\bullet , seed} 10^{3.5} \\, {\\rm M\\_\\odot }$ and ϵ < 0.1. The radiative efficiency is a crucial unknown, with factor \\raisebox{-0.5ex}\\textasciitilde2 changes able to modify the predicted mass by \\raisebox{-0.5ex}\\textasciitilde3 orders of magnitude already at z \\raisebox{-0.5ex}\\textasciitilde 9. The competing roles of inefficient accretion (decreasing ϵ) and black hole spin-up (increasing ϵ) significantly impact growth models. Finally, we suggest that yields currently predicted by upcoming quasar surveys (e.g. Euclid) will be instrumental for determining the most-likely seed mass regime. For example, assuming thin-disc accretion, a detection of a quasar with $M\\_\\bullet \\sim 10^{10} \\, {\\rm M\\_\\odot }$ by z \\raisebox{-0.5ex}\\textasciitilde 9-10 would exclude the entire parameter space available for light seeds and dramatically reduce the one for heavy seeds.}",
@@ -10812,11 +10853,11 @@
     }
   ],
   "statistics": {
-    "average_score": 7.349239543726244,
+    "average_score": 7.342234848484857,
     "median_score": 7.8,
     "critical_count": 119,
     "high_value_count": 100,
-    "moderate_value_count": 41,
+    "moderate_value_count": 42,
     "low_priority_count": 3
   }
 }

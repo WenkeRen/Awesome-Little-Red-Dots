@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T06:21:25.567620",
-  "total_papers": 616,
-  "successfully_scored": 616,
+  "generated_at": "2026-11-30T06:40:27.938073",
+  "total_papers": 619,
+  "successfully_scored": 619,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -281,6 +281,48 @@
         "methodological_rigor": {
           "score": 9.0,
           "reasoning": "The analysis is thorough, with careful SED fitting, absorption trough measurement, and size estimation from both JWST and HST data. The interpretation is well-supported by the data, and the paper acknowledges complexities (e.g., complex dynamics). The use of multiple instruments and robust statistical methods ensures reliability."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026ApJ..1012..226P",
+      "title": "{Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity}",
+      "abstract": "{We compile JWST/NIRSpec prism and MIRI data for 249 Little Red Dots (LRDs) at 2.3 < z < 9.3, forming a representative spectroscopic subset of NIRCam-selected LRDs. We derive a median stacked spectrum covering rest-frame 0.09--1.2 {\\ensuremath{\\mu}}m, with MIRI photometry extending the spectral energy distribution to 4 {\\ensuremath{\\mu}}m.$^{49}$ $^{49}$Downloadable from Zenodo: doi:10.5281/zenodo.22206191. Four additional stacks for subsamples defined by optical-to-UV luminosity ratios show that LRDs form a heterogeneous population spanning diverse continuum slopes and line properties. Assuming LRDs host supermassive black holes (BHs) surrounded by dense gas clouds, and stars accompany this core, we infer masses of M$\\_{BH}$ \\raisebox{-0.5ex}\\textasciitilde 10$^{6.0-6.5}$ M$\\_{{\\ensuremath{\\odot}}}$ and M$\\_{{\\ensuremath{\\star}}}$ \\raisebox{-0.5ex}\\textasciitilde 10$^{8.3}$ M$\\_{{\\ensuremath{\\odot}}}$, corresponding to BH-to-stellar mass ratios of 1\\%--2\\%. The stacks show ubiquitous UV and optical Fe II emission, indicating a direct view of the broad-line region and high (but sub-Eddington) accretion ({\\ensuremath{\\lambda}}$\\_{Edd}$ = 0.6 {\\ensuremath{\\pm}} 0.2). We find a significant stellar contribution in the far-UV, reaching \\raisebox{-0.5ex}\\textasciitilde80\\% in the bluest systems. Possible Wolf--Rayet features (He II {\\ensuremath{\\lambda}}4687, nitrogen lines) are identified, tracing a young (3--7 Myr) compact starburst event. We also detect strong Balmer breaks and atypical Balmer, Paschen, [O III], and optical and near-infrared He I line ratios, and an absorption at \\raisebox{-0.5ex}\\textasciitilde4550 {\\r{A}} (probably linked to Fe II), all consistent with radiative- transfer effects in high-density gas with warm temperatures (4000--7000 K). We find a diversity of LRD flavors modulated by the luminosity ratio between a short ({\\ensuremath{\\lesssim}}20 Myr) and intense phase of BH activity, the most extreme stage lasting \\raisebox{-0.5ex}\\textasciitilde3--7 Myr, characterized by near-Eddington-limit radiation, and a nuclear and compact starburst dominated by massive stars (even supermassive, M$\\_{SMS}$ \\raisebox{-0.5ex}\\textasciitilde {}10$^{5}$ M$\\_{{\\ensuremath{\\odot}}}$), all embedded in dense gas with modest dust content producing a variety of optical depths. Downloadable from Zenodo: doi:10.5281/zenodo.22206191.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person(\"{P{\\\\'e}rez-Gonz{\\\\'a}lez}, Pablo G.\"), Person('{Barro}, Guillermo'), Person('{Carniani}, Stefano'), Person(\"{D'Eugenio}, Francesco\"), Person('{Rieke}, George H.'), Person('{Tripodi}, Roberta'), Person('{Bunker}, Andrew J.'), Person('{Ji}, Xihan'), Person('{Marques-Chaves}, Rui'), Person('{Schaerer}, Daniel'), Person('{Venturi}, Giacomo'), Person(\"{Ar{\\\\'e}valo-Gonz{\\\\'a}lez}, Flor\"), Person('{Arribas}, Santiago'), Person('{Rinaldi}, Pierluigi'), Person(\"{Rodr{\\\\'\\\\i}guez Del Pino}, Bruno\"), Person('{Witstok}, Joris'), Person('{Bhatawdekar}, Rachana'), Person('{Boogaard}, Leindert A.'), Person('{Charlot}, Stephane'), Person('{Chevallard}, Jacopo'), Person('{Costantin}, Luca'), Person('{Curti}, Mirko'), Person('{Curtis-Lake}, Emma'), Person('{Daddi}, Emanuele'), Person('{Davis}, Kelcey'), Person(\"{D{\\\\'\\\\i}az-Santos}, Tanio\"), Person('{Dickinson}, Mark'), Person('{Donnan}, Callum T.'), Person('{Donnan}, Fergus R.'), Person('{Dunlop}, James S.'), Person('{Eisenstein}, Daniel J.'), Person('{Ferguson}, Henry C.'), Person(\"{Fern{\\\\'a}ndez Aranda}, Rom{\\\\'a}n\"), Person('{Finkelstein}, Steven L.'), Person('{Fujimoto}, Seiji'), Person('{Gandolfi}, Giovanni'), Person('{Giavalisco}, Mauro'), Person('{Grogin}, Norman A.'), Person('{Hamed}, Mahmoud'), Person('{Hirschmann}, Michaela'), Person('{Kartaltepe}, Jeyhan S.'), Person('{Kocevski}, Dale D.'), Person('{Leung}, Gene C. K.'), Person('{Lofaro}, Cristina M.'), Person('{Lucas}, Ray A.'), Person('{Lyu}, Jianwei'), Person('{McLeod}, Derek J.'), Person('{Melinder}, Jens'), Person('{{\\\\\"O}stlin}, G{\\\\\"o}ran'), Person('{Papovich}, Casey'), Person('{Pentericci}, Laura'), Person(\"{P{\\\\'e}rez-D{\\\\'\\\\i}az}, Borja\"), Person('{Rieke}, Marcia'), Person('{Scholtz}, Jan'), Person('{Shivaei}, Irene'), Person('{Somerville}, Rachel S.'), Person('{Stanton}, Thomas M.'), Person('{Stevenson}, Struan D.'), Person('{Tacchella}, Sandro'), Person('{Trump}, Jonathan R.'), Person('{{\\\\\"U}bler}, Hannah'), Person('{Wang}, Xin'), Person('{Williams}, Christina C.'), Person('{Willmer}, Christopher N. A.'), Person('{Yung}, L. Y. Aaron'), Person('{Zhu}, Yongda')]",
+      "relevance_score": 9.4,
+      "justification": "This is a high-priority LRD paper: it uses JWST spectroscopy for a large LRD sample and directly addresses their nature, spectroscopic diversity, BH accretion, and star formation. The main limitations are model-dependent mass estimates and stacked-spectrum analysis, but the paper is central to current LRD research.",
+      "key_factors": [
+        "249 LRDs with JWST/NIRSpec prism and MIRI data",
+        "Large representative LRD spectroscopic sample",
+        "BH and stellar mass estimates",
+        "Eddington ratios and Fe II broad-line region signatures",
+        "Evidence for compact young starbursts and Wolf-Rayet features",
+        "Addresses AGN versus starburst debate and LRD heterogeneity",
+        "Public stacked spectra released on Zenodo"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is entirely focused on Little Red Dots, compiling JWST/NIRSpec and MIRI data for 249 LRDs at 2.3 < z < 9.3 and directly addressing their spectroscopic diversity, AGN content, and star formation. This is a core LRD study."
+        },
+        "observational_techniques": {
+          "score": 9.5,
+          "reasoning": "Uses JWST/NIRSpec prism spectroscopy and MIRI photometry, constructs median and subsample stacked spectra from a representative NIRCam-selected LRD sample, and provides public downloadable data. The observational basis is strong and highly relevant to LRD research."
+        },
+        "physical_properties": {
+          "score": 9.5,
+          "reasoning": "Derives BH masses, stellar masses, BH-to-stellar mass ratios, Eddington ratios, Fe II emission, Wolf-Rayet signatures, Balmer breaks, and dense warm gas properties. It connects these to AGN activity, compact starbursts, and radiative-transfer effects, covering key LRD physical properties."
+        },
+        "scientific_impact": {
+          "score": 9.0,
+          "reasoning": "The paper has high impact because it characterizes LRDs as a heterogeneous population shaped by both black hole activity and massive star formation, helping resolve the AGN-versus-starburst debate. Some conclusions rely on stacked spectra and model assumptions, which may limit object-by-object inference."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The large sample, multiple subsample stacks, and public data release are strengths. However, the analysis relies on stacking and on assumptions about BH plus dense gas plus stellar contributions, and BH/stellar masses are model-dependent, so some systematic uncertainties remain."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -5067,6 +5109,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "Demonstrates careful, systematic selection procedures with appropriate quasar model fitting and statistical analysis. The photometric approach is well-justified and acknowledges inherent uncertainties. Methods are transparent and reproducible, though future spectroscopic validation would strengthen conclusions. Represents robust methodology for a pioneering census study."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026ApJ..1012L..27T",
+      "title": "{EMBER: A Little Red Dot Candidate at z$\\_{spec}$ = 10.36 in the Seed Black Hole Era}",
+      "abstract": "{Little Red Dots (LRDs) are a newly discovered population that may trace rapidly growing black holes (BHs) and provide a link between seed BHs and luminous active galactic nuclei (AGNs). However, no LRD had previously been spectroscopically confirmed at z > 10, leaving this earliest phase observationally unexplored. Using JWST/NIRSpec spectroscopy from the EMBER program, we measure a spectroscopic redshift of zspec=10.361-0.002+0.003 for CW- LRD-z10, the highest-redshift LRD candidate known to date. The redshift is constrained by a prominent Ly{\\ensuremath{\\alpha}} break and multiple tentative emission lines, including C IV {\\ensuremath{\\lambda}}{\\ensuremath{\\lambda}}1549, 1551 and [O III] {\\ensuremath{\\lambda}}4363 detected at signal-to-noise ratios S/N = 3.9 and 3.6, respectively. Its extreme NIRCam--MIRI color of m$\\_{F444W}$ - m$\\_{F770W}$ = 1.82 {\\ensuremath{\\pm}} 0.1, characteristic V-shaped continuum with a turnover near the Balmer limit, and continuum slopes of {\\ensuremath{\\beta}}UV=-2.26-0.11+0.11 and {\\ensuremath{\\beta}}opt=1.17-0.70+0.74 all support its LRD nature. A possible iron complex at {\\ensuremath{\\lambda}}$\\_{rest}$ \\raisebox{-0.5ex}\\textasciitilde 0.24--0.25 {\\ensuremath{\\mu}}m and a possibly high log[OIII]{\\en suremath{\\lambda}}4363/H{\\ensuremath{\\gamma}}=0.17-0.22+0.24 further support an AGN-like interpretation, as seen in previously known LRDs. Tentative detection of Ly{\\ensuremath{\\alpha}} emission may indicate enhanced Ly{\\ensuremath{\\alpha}} transmission at z \\raisebox{-0.5ex}\\textasciitilde 10. Our findings extend the observational frontier of BH growth into the seed-BH formation era, and upcoming MIRI spectroscopy will further establish the physical nature of the source.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Tanaka}, Takumi S.'), Person('{Akins}, Hollis B.'), Person('{Silverman}, John D.'), Person('{Casey}, Caitlin M.'), Person('{Treister}, Ezequiel'), Person('{Aravena}, Manuel'), Person('{Harikane}, Yuichi'), Person('{Trakhtenbrot}, Benny'), Person('{Inayoshi}, Kohei'), Person('{Shimasaku}, Kazuhiro'), Person('{Franco}, Maximilien'), Person('{Fujimoto}, Seiji'), Person('{Li}, Mingyu'), Person('{Umeda}, Hiroya'), Person('{Schindler}, Jan-Torge'), Person('{Inoue}, Akio K.'), Person('{Billand}, Jean-Baptiste'), Person('{Kakkad}, Darshan'), Person('{Ding}, Xuheng'), Person('{Finkelstein}, Steven L.'), Person('{Hirschmann}, Michaela'), Person('{Ghaffari}, Z.'), Person('{Battisti}, Andrew J.'), Person('{Moscardini}, Lauro'), Person('{Drakos}, Nicole E.'), Person('{Samir}, Rasha M.'), Person('{Kartaltepe}, Jeyhan S.'), Person('{Fei}, Qinyue'), Person('{Zhuang}, Ming-Yang'), Person('{Ilbert}, Olivier'), Person('{Wang}, Wuji'), Person('{Arango-Toro}, Rafael C.'), Person('{Algera}, Hiddo S. B.'), Person('{Toni}, Greta'), Person('{Arita}, Junya'), Person('{Ito}, Kei'), Person('{Gozaliasl}, Ghassem'), Person('{Kocevski}, Dale D.'), Person('{Wu}, Yunjing'), Person('{Onoue}, Masafusa'), Person('{Huertas-Company}, Marc'), Person('{Zhang}, Yiyang'), Person('{Rhodes}, Jason'), Person('{Faisst}, Andreas L.'), Person('{Li}, Zihao'), Person('{Martin}, Crystal L.'), Person('{Ando}, Makoto'), Person('{Kokorev}, Vasily'), Person('{Newman}, Sophie L.'), Person('{Xu}, Can'), Person('{Matsui}, Suin'), Person('{Wang}, Jialai'), Person('{Flayhart}, Carter'), Person('{Hatamnia}, Hossein'), Person('{Khostovan}, Ali Ahmad'), Person('{Laishram}, Ronaldo'), Person('{Martinez}, III, Felix'), Person('{Sanders}, David B.'), Person('{Toft}, Sune'), Person('{Valentino}, Francesco'), Person('{Zavala}, Jorge')]",
+      "relevance_score": 8.8,
+      "justification": "This paper is highly relevant to LRD research because it presents and characterizes a spectroscopically redshifted LRD candidate at z = 10.36, potentially the highest-redshift LRD known. Its JWST/NIRSpec data and LRD-specific diagnostics are strong, but the tentative nature of several emission lines and the need for MIRI confirmation keep it from an even higher score.",
+      "key_factors": [
+        "Spectroscopic redshift z_spec = 10.36 LRD candidate",
+        "JWST/NIRSpec EMBER spectroscopy",
+        "Highest-redshift LRD candidate to date",
+        "Extreme NIRCam-MIRI color and V-shaped continuum",
+        "Tentative high-ionization lines and possible iron complex",
+        "Requires MIRI spectroscopy for confirmation"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is centrally about an LRD candidate, CW-LRD-z10, and explicitly frames it within the LRD population and seed black hole era. It reports the highest-redshift LRD candidate to date and interprets its photometric and spectroscopic properties directly in the context of LRDs and AGN-like behavior."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "The work uses JWST/NIRSpec spectroscopy from the EMBER program, supported by NIRCam-MIRI photometry and extreme color diagnostics. These are state-of-the-art facilities and techniques for high-redshift LRD identification and characterization."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper derives a spectroscopic redshift, UV and optical continuum slopes, a V-shaped SED with a Balmer-limit turnover, an extreme F444W-F770W color, and tentative high-ionization emission lines and an iron complex. These properties strongly support the LRD interpretation, though several key line detections remain tentative."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "If confirmed, this source would extend spectroscopically identified LRDs into the z > 10 seed black hole era and provide an important observational frontier for early black hole growth. The impact is high but somewhat tempered by the candidate nature and tentative emission-line detections."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The analysis uses appropriate JWST spectroscopy and photometry, and the redshift is constrained by a prominent Ly-alpha break plus tentative lines. However, the key emission lines are only S/N ~3.6-3.9, and the AGN interpretation relies partly on tentative features, so confirmation with deeper or MIRI spectroscopy is needed."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -20411,6 +20494,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026MNRAS.553g2082S",
+      "title": "{The LUMINA project: the demographics of active galactic nuclei from quasars to Little Red Dots at z {\\ensuremath{\\geqslant}} 3}",
+      "abstract": "{High-redshift active galactic nuclei (AGNs) are powerful probes of early black-hole growth, galaxy formation, and the evolving intergalactic medium (IGM). We use LUMINA, a cosmological radiation-hydrodynamic simulation spanning the epochs of hydrogen and helium reionization, which combines a large volume with resolution elements, to explore high-redshift AGNs. The simulation self-consistently follows hundreds of millions of galaxies and supermassive black holes (SMBHs), together with their impact on the IGM. We exploit this uniquely large dynamic range to predict multiband AGN luminosity functions (LFs) at , from hard X-rays to the mid-infrared. These predictions encompass both moderately luminous quasars and the faint `Little Red Dots' (LRDs) uncovered by James Webb Space Telescope (JWST). We develop an empirical model that maps simulated SMBHs on to observed AGNs using bolometric and extinction/absorption corrections for canonical AGNs and LRDs, and in which SMBHs with stay in the LRD phase with a duty cycle of . This simple framework reproduces the observed LFs and clustering of LRDs. Meanwhile, the pre-JWST quasar LF constraints are recovered, although we find that a dex log-normal scatter in bolometric luminosity is required to reproduce the bright end. We quantify the redshift evolution of AGN and LRD number densities, and their contributions to the integrated BH mass densities. The same AGN population is the dominant driver for the He II reionization modelled self-consistently in LUMINA. This paves the way for general population-synthesis models of high-redshift AGNs, including LRDs, in a unified cosmological framework.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Shen}, Xuejian'), Person('{Zier}, Oliver'), Person('{Smith}, Aaron'), Person('{Liu}, Rongrong'), Person('{Kannan}, Rahul'), Person('{Bulichi}, Teodora-Elena'), Person('{Koehler}, Sonja M.'), Person('{Springel}, Volker'), Person('{Vogelsberger}, Mark'), Person('{Hernquist}, Lars'), Person('{Naidu}, Rohan P.'), Person('{de Graaff}, Anna'), Person('{Pizzati}, Elia'), Person('{Alexander}, David M.'), Person('{Ho}, Luis C.'), Person('{Kokorev}, Vasily'), Person('{Leung}, Gene'), Person('{Eilers}, Anna-Christina'), Person('{Hickox}, Ryan C.')]",
+      "relevance_score": 7.6,
+      "justification": "This paper is highly relevant to LRD research because it explicitly models LRDs within a cosmological AGN population-synthesis framework, predicts their luminosity functions and clustering, and assigns an LRD duty cycle. Its relevance is somewhat limited by being a simulation/theoretical study rather than a direct JWST observational analysis, so its connection to LRD observational techniques and detailed LRD physical properties is more indirect.",
+      "key_factors": [
+        "Explicit LRD population modeling",
+        "JWST LRD luminosity functions and clustering",
+        "Cosmological radiation-hydrodynamic simulation",
+        "SMBH duty cycle and obscuration modeling",
+        "Unified AGN/LRD framework",
+        "He II reionization connection"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 8.0,
+          "reasoning": "The paper explicitly includes Little Red Dots in its title and abstract, models an LRD phase with a duty cycle, and compares predicted luminosity functions and clustering to JWST LRD observations. However, LRDs are part of a broader AGN demographics study from quasars to faint AGNs rather than the sole central subject."
+        },
+        "observational_techniques": {
+          "score": 6.5,
+          "reasoning": "The work is primarily theoretical/simulation-based and does not develop or apply direct LRD observational techniques. It does use observed multiband AGN luminosity functions and clustering constraints, including JWST LRD results, to calibrate and validate its empirical model."
+        },
+        "physical_properties": {
+          "score": 7.5,
+          "reasoning": "The paper addresses SMBH growth, AGN duty cycles, obscuration/extinction corrections, luminosity functions, BH mass densities, and He II reionization. LRD-specific physical properties are treated through the empirical mapping and duty-cycle framework rather than through direct spectral or imaging diagnostics."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "A unified cosmological population-synthesis framework connecting quasars and LRDs is highly relevant for interpreting JWST LRD demographics, clustering, and black-hole growth. The paper provides predictions that can guide future LRD observational tests and theoretical modeling."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The study leverages a large-volume radiation-hydrodynamic simulation combined with an empirical AGN/LRD mapping and reports reproduction of observed LFs and clustering. The approach is well motivated, though the abstract leaves key model details and assumptions dependent on empirical duty cycles, obscuration corrections, and scatter prescriptions."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2025ApJ...980..230T",
       "title": "{Three Brown Dwarfs Masquerading as High-redshift Galaxies in JWST Observations}",
       "abstract": "{We report the spectroscopic identification of three brown dwarf candidates{\\textemdash}o005\\_s41280, o006\\_s00089, and o006\\_s35616{\\textemdash}discovered in RUBIES using James Webb Space Telescope (JWST) Near-Infrared Spectrograph PRISM/CLEAR spectroscopy. We fit these sources with multiple substellar atmosphere models and present the atmospheric parameters, including effective temperature (T$\\_{eff}$), surface gravity, and other derived properties. The results suggest that o005\\_s41280 and o006\\_s35616, with T$\\_{eff}$ in the ranges of 2100{\\textendash}2300 K and 1800{\\textendash}2000 K, respectively, are likely L dwarfs, while o006\\_s00089, with T$\\_{eff}$ < 1000 K, is consistent with a late T dwarf classification. The best-fit model spectra provide a reasonable match to the observed spectra. However, distinct residuals exist in the Y, J, and H bands for the two L dwarf candidates, particularly for o006\\_s35616. Incorporating the extinction parameter into the fitting process can significantly reduce these residuals. The distance estimates indicate that these candidates are about 2 kpc away. The analysis of the color{\\textendash}color diagram using multiple JWST NIRcam photometry suggests that cooler T dwarfs, such as o006\\_s00089, overlap with little red dots, while hotter L dwarfs, like o005\\_s41280 and o006\\_s35616, tend to contaminate the high- redshift galaxy cluster. These findings suggest a brown dwarf contamination rate of approximately 0.1\\% in extragalactic deep field surveys, with L dwarfs being more frequently detected than cooler T and Y dwarfs.}",
@@ -24808,9 +24932,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.063311688311696,
+    "average_score": 8.0659127625202,
     "median_score": 8.4,
-    "high_relevance_count": 552,
+    "high_relevance_count": 555,
     "moderate_relevance_count": 43,
     "low_relevance_count": 21
   }
