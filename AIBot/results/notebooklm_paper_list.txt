@@ -2,7 +2,7 @@
 NOTEBOOKLM PAPER LIST
 ================================================================================
 
-Generated: 2026-11-30T06:41:47.295248
+Generated: 2026-12-03T06:25:08.121762
 Total papers: 250
   - LRD papers: 200
   - Kick_off papers: 50
@@ -17,78 +17,78 @@ LRD PAPERS (Top 200 by relevance score)
   4. 2606.09721  (score: 9.5, key: 2026arXiv260609721P)
   5. 2606.09970  (score: 9.5, key: 2026arXiv260609970J)
   6. 2606.23778  (score: 9.5, key: 2026arXiv260623778S)
-  7. 2606.31515  (score: 9.4, key: 2026arXiv260631515N)
-  8. 2508.20177  (score: 9.4, key: 2026ApJ..1003..234R)
-  9. 2607.26269  (score: 9.4, key: 2026arXiv260726269Y)
- 10. 2511.07515  (score: 9.4, key: 2026ApJ..1004..153K)
- 11. 2503.16595  (score: 9.4, key: 2026Natur.649..574R)
- 12. 2610.18968  (score: 9.3, key: 2026arXiv261018968P)
- 13. 2512.15853  (score: 9.3, key: 2026ApJ..1003...96B)
- 14. 2505.04609  (score: 9.3, key: 2025ApJ...989L...7T)
- 15. 2611.00202  (score: 9.3, key: 2026arXiv261100202J)
- 16. 2606.23683  (score: 9.3, key: 2026arXiv260623683R)
- 17. 2605.21574  (score: 9.3, key: 2026ApJ..1012...75L)
- 18. 2512.02096  (score: 9.3, key: 2026NatAs..10.1372F)
- 19. 2607.09647  (score: 9.3, key: 2026arXiv260709647I)
- 20. 2604.09177  (score: 9.2, key: 2026MNRAS.550g1220I)
- 21. 2604.09399  (score: 9.2, key: 2026arXiv260409399S)
- 22. 2602.02702  (score: 9.2, key: 2026ApJ..1002L...4B)
- 23. 2610.34552  (score: 9.2, key: 2026arXiv261034552C)
- 24. 2503.11752  (score: 9.2, key: 2026MNRAS.547ag401D)
- 25. 2609.22623  (score: 9.2, key: 2026arXiv260922623W)
- 26. 2609.10803  (score: 9.2, key: 2026arXiv260910803G)
- 27. 2609.00112  (score: 9.2, key: 2026arXiv260900112K)
- 28. 2601.18864  (score: 9.2, key: 2026arXiv260118864S)
- 29. 2512.03281  (score: 9.2, key: 2026ApJ..1006..165B)
- 30. 2606.03522  (score: 9.1, key: 2026arXiv260603522A)
- 31. 2610.37564  (score: 9.1, key: 2026arXiv261037564T)
- 32. 2601.20929  (score: 9.1, key: 2026OJAp....962505S)
- 33. 2609.09271  (score: 9.1, key: 2026arXiv260909271K)
- 34. 2611.00195  (score: 9.0, key: 2026arXiv261100195T)
- 35. 2608.05267  (score: 9.0, key: 2026arXiv260805267S)
- 36. 2611.24217  (score: 9.0, key: 2026arXiv261124217W)
- 37. 2606.09726  (score: 9.0, key: 2026arXiv260609726Y)
- 38. 2611.05349  (score: 9.0, key: 2026arXiv261105349S)
- 39. 2604.03370  (score: 9.0, key: 2026arXiv260403370J)
- 40. 2607.00084  (score: 9.0, key: 2026arXiv260700084K)
- 41. 2608.21522  (score: 9.0, key: 2026arXiv260821522B)
- 42. 2606.12355  (score: 9.0, key: 2026A&A...714A.324M)
- 43. 2611.34743  (score: 9.0, key: 2026arXiv261134743S)
- 44. 2507.23774  (score: 9.0, key: 2026MNRAS.545f2235J)
- 45. 2605.14233  (score: 9.0, key: 2026arXiv260514233P)
- 46. 2605.27903  (score: 9.0, key: 2026arXiv260527903B)
- 47. 2507.17738  (score: 9.0, key: 2026ApJ..1006..205R)
- 48. 2509.05434  (score: 9.0, key: 2026ApJ...996..129G)
- 49. 2609.09265  (score: 9.0, key: 2026arXiv260909265C)
- 50. 2605.05074  (score: 9.0, key: 2026A&A...715A..15M)
- 51. 2604.25991  (score: 9.0, key: 2026arXiv260425991L)
- 52. 2505.22567  (score: 8.9, key: 2026MNRAS.548f2109M)
- 53. 2609.25349  (score: 8.9, key: 2026arXiv260925349G)
- 54. 2604.03563  (score: 8.9, key: 2026arXiv260403563T)
- 55. 2407.20320  (score: 8.9, key: 2024ApJ...975..178K)
- 56. 2609.12049  (score: 8.9, key: 2026ApJ..1011L..29W)
- 57. 2412.04557  (score: 8.9, key: 2024arXiv241204557L)
- 58. 2602.06024  (score: 8.9, key: 2026arXiv260206024W)
- 59. 2512.02117  (score: 8.9, key: 2026A&A...710A.226G)
- 60. 2510.25830  (score: 8.9, key: 2026NatAs.tmp..179Z)
- 61. 2609.07025  (score: 8.9, key: 2026arXiv260907025B)
- 62. 2609.11094  (score: 8.9, key: 2026arXiv260911094T)
- 63. 2604.11677  (score: 8.9, key: 2026A&A...714A.327B)
- 64. 2404.03576  (score: 8.9, key: 2025ApJ...986..126K)
- 65. 2601.10573  (score: 8.9, key: 2026arXiv260110573A)
- 66. 2306.05448  (score: 8.9, key: 2024ApJ...963..129M)
- 67. 2505.02895  (score: 8.9, key: 2026ApJ...997..250Z)
- 68. 2509.20455  (score: 8.9, key: 2026MNRAS.546ag115J)
- 69. 2604.08687  (score: 8.9, key: 2026A&A...715A..57K)
- 70. 2603.29652  (score: 8.9, key: 2026arXiv260329652M)
- 71. 2608.14534  (score: 8.9, key: 2026arXiv260814534K)
- 72. 2606.18342  (score: 8.9, key: 2026ApJ..1008L..55J)
- 73. 2403.02304  (score: 8.9, key: 2025ApJ...984..121W)
- 74. 2505.22600  (score: 8.9, key: 2025ApJ...994L..42C)
- 75. 2506.14870  (score: 8.9, key: 2026MNRAS.545f2117D)
- 76. 2503.00998  (score: 8.9, key: 2026ApJ...997..218A)
- 77. 2410.00949  (score: 8.9, key: 2025ApJ...980L..29A)
- 78. 2602.20247  (score: 8.9, key: 2026arXiv260220247P)
+  7. 2602.20247  (score: 9.4, key: 2026ApJ..1012..226P)
+  8. 2606.31515  (score: 9.4, key: 2026arXiv260631515N)
+  9. 2508.20177  (score: 9.4, key: 2026ApJ..1003..234R)
+ 10. 2607.26269  (score: 9.4, key: 2026arXiv260726269Y)
+ 11. 2511.07515  (score: 9.4, key: 2026ApJ..1004..153K)
+ 12. 2503.16595  (score: 9.4, key: 2026Natur.649..574R)
+ 13. 2611.37914  (score: 9.3, key: 2026arXiv261137914Z)
+ 14. 2610.18968  (score: 9.3, key: 2026arXiv261018968P)
+ 15. 2512.15853  (score: 9.3, key: 2026ApJ..1003...96B)
+ 16. 2505.04609  (score: 9.3, key: 2025ApJ...989L...7T)
+ 17. 2611.00202  (score: 9.3, key: 2026arXiv261100202J)
+ 18. 2606.23683  (score: 9.3, key: 2026arXiv260623683R)
+ 19. 2605.21574  (score: 9.3, key: 2026ApJ..1012...75L)
+ 20. 2512.02096  (score: 9.3, key: 2026NatAs..10.1372F)
+ 21. 2607.09647  (score: 9.3, key: 2026arXiv260709647I)
+ 22. 2604.09177  (score: 9.2, key: 2026MNRAS.550g1220I)
+ 23. 2604.09399  (score: 9.2, key: 2026arXiv260409399S)
+ 24. 2602.02702  (score: 9.2, key: 2026ApJ..1002L...4B)
+ 25. 2610.34552  (score: 9.2, key: 2026arXiv261034552C)
+ 26. 2503.11752  (score: 9.2, key: 2026MNRAS.547ag401D)
+ 27. 2609.22623  (score: 9.2, key: 2026arXiv260922623W)
+ 28. 2609.10803  (score: 9.2, key: 2026arXiv260910803G)
+ 29. 2609.00112  (score: 9.2, key: 2026arXiv260900112K)
+ 30. 2601.18864  (score: 9.2, key: 2026arXiv260118864S)
+ 31. 2512.03281  (score: 9.2, key: 2026ApJ..1006..165B)
+ 32. 2606.03522  (score: 9.1, key: 2026arXiv260603522A)
+ 33. 2610.37564  (score: 9.1, key: 2026arXiv261037564T)
+ 34. 2601.20929  (score: 9.1, key: 2026OJAp....962505S)
+ 35. 2609.09271  (score: 9.1, key: 2026arXiv260909271K)
+ 36. 2608.05267  (score: 9.0, key: 2026arXiv260805267S)
+ 37. 2611.24217  (score: 9.0, key: 2026arXiv261124217W)
+ 38. 2606.09726  (score: 9.0, key: 2026arXiv260609726Y)
+ 39. 2611.05349  (score: 9.0, key: 2026arXiv261105349S)
+ 40. 2604.03370  (score: 9.0, key: 2026arXiv260403370J)
+ 41. 2607.00084  (score: 9.0, key: 2026arXiv260700084K)
+ 42. 2608.21522  (score: 9.0, key: 2026arXiv260821522B)
+ 43. 2606.12355  (score: 9.0, key: 2026A&A...714A.324M)
+ 44. 2611.34743  (score: 9.0, key: 2026arXiv261134743S)
+ 45. 2507.23774  (score: 9.0, key: 2026MNRAS.545f2235J)
+ 46. 2605.14233  (score: 9.0, key: 2026arXiv260514233P)
+ 47. 2605.27903  (score: 9.0, key: 2026arXiv260527903B)
+ 48. 2507.17738  (score: 9.0, key: 2026ApJ..1006..205R)
+ 49. 2509.05434  (score: 9.0, key: 2026ApJ...996..129G)
+ 50. 2609.09265  (score: 9.0, key: 2026arXiv260909265C)
+ 51. 2605.05074  (score: 9.0, key: 2026A&A...715A..15M)
+ 52. 2604.25991  (score: 9.0, key: 2026arXiv260425991L)
+ 53. 2505.22567  (score: 8.9, key: 2026MNRAS.548f2109M)
+ 54. 2609.25349  (score: 8.9, key: 2026arXiv260925349G)
+ 55. 2604.03563  (score: 8.9, key: 2026arXiv260403563T)
+ 56. 2407.20320  (score: 8.9, key: 2024ApJ...975..178K)
+ 57. 2609.12049  (score: 8.9, key: 2026ApJ..1011L..29W)
+ 58. 2412.04557  (score: 8.9, key: 2024arXiv241204557L)
+ 59. 2602.06024  (score: 8.9, key: 2026arXiv260206024W)
+ 60. 2512.02117  (score: 8.9, key: 2026A&A...710A.226G)
+ 61. 2510.25830  (score: 8.9, key: 2026NatAs.tmp..179Z)
+ 62. 2609.07025  (score: 8.9, key: 2026arXiv260907025B)
+ 63. 2609.11094  (score: 8.9, key: 2026arXiv260911094T)
+ 64. 2604.11677  (score: 8.9, key: 2026A&A...714A.327B)
+ 65. 2404.03576  (score: 8.9, key: 2025ApJ...986..126K)
+ 66. 2601.10573  (score: 8.9, key: 2026arXiv260110573A)
+ 67. 2306.05448  (score: 8.9, key: 2024ApJ...963..129M)
+ 68. 2505.02895  (score: 8.9, key: 2026ApJ...997..250Z)
+ 69. 2509.20455  (score: 8.9, key: 2026MNRAS.546ag115J)
+ 70. 2604.08687  (score: 8.9, key: 2026A&A...715A..57K)
+ 71. 2603.29652  (score: 8.9, key: 2026arXiv260329652M)
+ 72. 2608.14534  (score: 8.9, key: 2026arXiv260814534K)
+ 73. 2606.18342  (score: 8.9, key: 2026ApJ..1008L..55J)
+ 74. 2403.02304  (score: 8.9, key: 2025ApJ...984..121W)
+ 75. 2505.22600  (score: 8.9, key: 2025ApJ...994L..42C)
+ 76. 2506.14870  (score: 8.9, key: 2026MNRAS.545f2117D)
+ 77. 2503.00998  (score: 8.9, key: 2026ApJ...997..218A)
+ 78. 2410.00949  (score: 8.9, key: 2025ApJ...980L..29A)
  79. 2606.00258  (score: 8.9, key: 2026arXiv260600258D)
  80. 2504.01852  (score: 8.9, key: 2025ApJ...994...86R)
  81. 2606.06585  (score: 8.9, key: 2026arXiv260606585W)
@@ -109,108 +109,108 @@ LRD PAPERS (Top 200 by relevance score)
  96. 2510.00101  (score: 8.8, key: 2025arXiv251000101D)
  97. 2501.13082  (score: 8.8, key: 2025MNRAS.544.3900J)
  98. 2401.09981  (score: 8.8, key: 2024ApJ...968...38K)
- 99. 2512.05097  (score: 8.8, key: 2025arXiv251205097K)
-100. 2603.28335  (score: 8.8, key: 2026ApJ..1005L..37T)
-101. 2605.07976  (score: 8.8, key: 2026A&A...715A.133M)
-102. 2412.01887  (score: 8.8, key: 2026ApJ...997...48B)
-103. 2410.07340  (score: 8.8, key: 2025ApJ...986..177B)
-104. 2512.05180  (score: 8.8, key: 2025arXiv251205180Z)
-105. 2506.04350  (score: 8.8, key: 2026ApJ...998..170Z)
-106. 2505.12719  (score: 8.8, key: 2026NatAs..10..753Z)
-107. 2611.09397  (score: 8.8, key: 2026arXiv261109397I)
-108. 2509.02662  (score: 8.8, key: 2026ApJ..1008L..64M)
-109. 2601.09778  (score: 8.8, key: 2026ApJ..1000L..18H)
-110. 2606.17271  (score: 8.8, key: 2026arXiv260617271W)
-111. 2409.07805  (score: 8.8, key: 2025ApJ...980L..27I)
-112. 2408.07745  (score: 8.8, key: 2024ApJ...977L..13B)
-113. 2512.04208  (score: 8.8, key: 2026ApJ...999..183U)
-114. 2402.14706  (score: 8.8, key: 2024ApJ...973L..49I)
-115. 2609.34903  (score: 8.8, key: 2026arXiv260934903C)
-116. 2508.08768  (score: 8.8, key: 2026MNRAS.545f2131C)
-117. 2512.03239  (score: 8.8, key: 2026ApJ..1006L..14B)
-118. 2512.02093  (score: 8.8, key: 2026ApJ..1002....9L)
-119. 2504.08039  (score: 8.8, key: 2026ApJ...996...93L)
-120. 2611.24387  (score: 8.8, key: 2026arXiv261124387M)
-121. 2606.06575  (score: 8.7, key: 2026A&A...714A.463G)
-122. 2605.15263  (score: 8.7, key: 2026A&A...712A..61S)
-123. 2509.02664  (score: 8.7, key: 2025ApJ...994...40P)
-124. 2506.12141  (score: 8.7, key: 2025A&A...703A..36L)
-125. 2609.13444  (score: 8.7, key: 2026arXiv260913444D)
-126. 2611.26483  (score: 8.7, key: 2026arXiv261126483R)
-127. 2510.06362  (score: 8.7, key: 2026A&A...710A.136N)
-128. 2611.29615  (score: 8.7, key: 2026arXiv261129615W)
-129. 2608.10832  (score: 8.7, key: 2026ApJ..1012....4K)
-130. 2411.12005  (score: 8.7, key: 2025ApJ...992...26L)
-131. 2411.03424  (score: 8.7, key: 2025ApJ...995..118S)
-132. 2505.20393  (score: 8.7, key: 2026ApJ...999...31Z)
-133. 2411.02729  (score: 8.7, key: 2025ApJ...985..119Z)
-134. 2505.03183  (score: 8.7, key: 2025ApJ...989L..12C)
-135. 2506.05459  (score: 8.7, key: 2025A&A...702A..57H)
-136. 2306.07320  (score: 8.7, key: 2025ApJ...978...92L)
-137. 2508.00057  (score: 8.7, key: 2025ApJ...995...21T)
-138. 2308.10900  (score: 8.7, key: 2023ApJ...957L..27L)
-139. 2407.10760  (score: 8.7, key: 2025ApJ...980...36L)
-140. 2611.28209  (score: 8.7, key: 2026arXiv261128209W)
-141. 2601.00089  (score: 8.7, key: 2026FrASS..1379045V)
-142. 2606.30253  (score: 8.7, key: 2026arXiv260630253L)
-143. 2505.18873  (score: 8.7, key: 2025ApJ...990L..61C)
-144. 2509.03571  (score: 8.7, key: 2026ApJ...996....6S)
-145. 2611.18153  (score: 8.7, key: 2026arXiv261118153D)
-146. 2505.09542  (score: 8.7, key: 2026A&A...705A.147T)
-147. 2505.20439  (score: 8.7, key: 2026OJAp....955493L)
-148. 2410.03830  (score: 8.7, key: 2025ApJ...984..144T)
-149. 2607.07698  (score: 8.7, key: 2026arXiv260707698K)
-150. 2406.18207  (score: 8.7, key: 2025ApJ...989..160I)
-151. 2510.00103  (score: 8.7, key: 2026A&A...707A..75T)
-152. 2510.26990  (score: 8.7, key: 2025arXiv251026990S)
-153. 2406.10329  (score: 8.7, key: 2025ApJ...985..169D)
-154. 2603.01473  (score: 8.7, key: 2026ApJ..1005..150L)
-155. 2503.16596  (score: 8.7, key: 2026Natur.656..329N)
-156. 2312.03065  (score: 8.6, key: 2024A&A...691A..52K)
-157. 2607.19057  (score: 8.6, key: 2026MNRAS.tmp.1966J)
-158. 2404.19010  (score: 8.6, key: 2024ApJ...969L..18A)
-159. 2411.14383  (score: 8.6, key: 2025ApJ...992...71R)
-160. 2510.07376  (score: 8.6, key: 2025arXiv251007376J)
-161. 2507.20684  (score: 8.6, key: 2025ApJ...994L...6T)
-162. 2611.33798  (score: 8.6, key: 2026arXiv261133798L)
-163. 2505.09669  (score: 8.6, key: 2025ApJ...989L..30S)
-164. 2507.08929  (score: 8.6, key: 2025MNRAS.544L.167B)
-165. 2603.22277  (score: 8.6, key: 2026arXiv260322277S)
-166. 2509.07100  (score: 8.6, key: 2025A&A...704A.313D)
-167. 2601.06015  (score: 8.6, key: 2026arXiv260106015Y)
-168. 2411.03184  (score: 8.6, key: 2025OJAp....8E...9J)
-169. 2608.23671  (score: 8.6, key: 2026ApJ..1010L...2P)
-170. 2410.00100  (score: 8.6, key: 2025ApJ...979..138H)
-171. 2601.22214  (score: 8.6, key: 2026A&A...713A.332B)
-172. 2512.13957  (score: 8.6, key: 2026OJAp....973389L)
-173. 2412.04983  (score: 8.6, key: 2025NatCo..16.9830T)
-174. 2507.22014  (score: 8.6, key: 2026ApJ..1002....7Z)
-175. 2407.05094  (score: 8.6, key: 2024ApJ...975L...4C)
-176. 2408.12854  (score: 8.6, key: 2025A&A...695A..33V)
-177. 2407.15915  (score: 8.6, key: 2024ApJ...976...96P)
-178. 2601.04955  (score: 8.6, key: 2026Natur.657..621C)
-179. 2601.22213  (score: 8.6, key: 2026ApJ..1002L..13M)
-180. 2602.23310  (score: 8.6, key: 2026arXiv260223310D)
-181. 2610.20697  (score: 8.6, key: 2026arXiv261020697S)
-182. 2606.04711  (score: 8.6, key: 2026arXiv260604711C)
-183. 2509.09607  (score: 8.6, key: 2025arXiv250909607L)
-184. 2408.10305  (score: 8.6, key: 2024ApJ...973L...2G)
-185. 2507.10659  (score: 8.6, key: 2026ApJ...997..364L)
-186. 2412.08396  (score: 8.6, key: 2025ApJ...980L..34L)
-187. 2505.04825  (score: 8.6, key: 2025ApJ...988...57M)
-188. 2601.17416  (score: 8.6, key: 2026MNRAS.546ag191S)
-189. 2608.25021  (score: 8.6, key: 2026arXiv260825021M)
-190. 2508.18358  (score: 8.5, key: 2026ApJ..1003...10W)
-191. 2603.02317  (score: 8.5, key: 2026ApJ..1010...88L)
-192. 2607.20617  (score: 8.5, key: 2026ApJ..1006L..42A)
-193. 2503.05537  (score: 8.5, key: 2025ApJ...988L..22I)
-194. 2412.05242  (score: 8.5, key: 2025ApJ...983L..26T)
-195. 2609.20913  (score: 8.5, key: 2026arXiv260920913T)
-196. 2507.04011  (score: 8.5, key: 2026A&A...706A..29B)
-197. 2510.06408  (score: 8.5, key: 2026A&A...707A.212M)
-198. 2507.12618  (score: 8.5, key: 2026ApJ...998..124N)
-199. 2609.09274  (score: 8.5, key: 2026arXiv260909274S)
-200. 2505.06965  (score: 8.5, key: 2025MNRAS.544.3407K)
+ 99. 2611.00195  (score: 8.8, key: 2026ApJ..1012L..27T)
+100. 2512.05097  (score: 8.8, key: 2025arXiv251205097K)
+101. 2603.28335  (score: 8.8, key: 2026ApJ..1005L..37T)
+102. 2605.07976  (score: 8.8, key: 2026A&A...715A.133M)
+103. 2412.01887  (score: 8.8, key: 2026ApJ...997...48B)
+104. 2410.07340  (score: 8.8, key: 2025ApJ...986..177B)
+105. 2512.05180  (score: 8.8, key: 2025arXiv251205180Z)
+106. 2506.04350  (score: 8.8, key: 2026ApJ...998..170Z)
+107. 2505.12719  (score: 8.8, key: 2026NatAs..10..753Z)
+108. 2611.09397  (score: 8.8, key: 2026arXiv261109397I)
+109. 2509.02662  (score: 8.8, key: 2026ApJ..1008L..64M)
+110. 2601.09778  (score: 8.8, key: 2026ApJ..1000L..18H)
+111. 2606.17271  (score: 8.8, key: 2026arXiv260617271W)
+112. 2409.07805  (score: 8.8, key: 2025ApJ...980L..27I)
+113. 2408.07745  (score: 8.8, key: 2024ApJ...977L..13B)
+114. 2512.04208  (score: 8.8, key: 2026ApJ...999..183U)
+115. 2402.14706  (score: 8.8, key: 2024ApJ...973L..49I)
+116. 2609.34903  (score: 8.8, key: 2026arXiv260934903C)
+117. 2508.08768  (score: 8.8, key: 2026MNRAS.545f2131C)
+118. 2512.03239  (score: 8.8, key: 2026ApJ..1006L..14B)
+119. 2512.02093  (score: 8.8, key: 2026ApJ..1002....9L)
+120. 2504.08039  (score: 8.8, key: 2026ApJ...996...93L)
+121. 2611.24387  (score: 8.8, key: 2026arXiv261124387M)
+122. 2606.06575  (score: 8.7, key: 2026A&A...714A.463G)
+123. 2605.15263  (score: 8.7, key: 2026A&A...712A..61S)
+124. 2509.02664  (score: 8.7, key: 2025ApJ...994...40P)
+125. 2506.12141  (score: 8.7, key: 2025A&A...703A..36L)
+126. 2609.13444  (score: 8.7, key: 2026arXiv260913444D)
+127. 2611.26483  (score: 8.7, key: 2026arXiv261126483R)
+128. 2510.06362  (score: 8.7, key: 2026A&A...710A.136N)
+129. 2611.29615  (score: 8.7, key: 2026arXiv261129615W)
+130. 2608.10832  (score: 8.7, key: 2026ApJ..1012....4K)
+131. 2411.12005  (score: 8.7, key: 2025ApJ...992...26L)
+132. 2411.03424  (score: 8.7, key: 2025ApJ...995..118S)
+133. 2505.20393  (score: 8.7, key: 2026ApJ...999...31Z)
+134. 2411.02729  (score: 8.7, key: 2025ApJ...985..119Z)
+135. 2505.03183  (score: 8.7, key: 2025ApJ...989L..12C)
+136. 2506.05459  (score: 8.7, key: 2025A&A...702A..57H)
+137. 2306.07320  (score: 8.7, key: 2025ApJ...978...92L)
+138. 2508.00057  (score: 8.7, key: 2025ApJ...995...21T)
+139. 2308.10900  (score: 8.7, key: 2023ApJ...957L..27L)
+140. 2407.10760  (score: 8.7, key: 2025ApJ...980...36L)
+141. 2611.28209  (score: 8.7, key: 2026arXiv261128209W)
+142. 2601.00089  (score: 8.7, key: 2026FrASS..1379045V)
+143. 2606.30253  (score: 8.7, key: 2026arXiv260630253L)
+144. 2505.18873  (score: 8.7, key: 2025ApJ...990L..61C)
+145. 2509.03571  (score: 8.7, key: 2026ApJ...996....6S)
+146. 2611.18153  (score: 8.7, key: 2026arXiv261118153D)
+147. 2505.09542  (score: 8.7, key: 2026A&A...705A.147T)
+148. 2505.20439  (score: 8.7, key: 2026OJAp....955493L)
+149. 2410.03830  (score: 8.7, key: 2025ApJ...984..144T)
+150. 2607.07698  (score: 8.7, key: 2026arXiv260707698K)
+151. 2406.18207  (score: 8.7, key: 2025ApJ...989..160I)
+152. 2510.00103  (score: 8.7, key: 2026A&A...707A..75T)
+153. 2510.26990  (score: 8.7, key: 2025arXiv251026990S)
+154. 2406.10329  (score: 8.7, key: 2025ApJ...985..169D)
+155. 2603.01473  (score: 8.7, key: 2026ApJ..1005..150L)
+156. 2503.16596  (score: 8.7, key: 2026Natur.656..329N)
+157. 2312.03065  (score: 8.6, key: 2024A&A...691A..52K)
+158. 2607.19057  (score: 8.6, key: 2026MNRAS.tmp.1966J)
+159. 2404.19010  (score: 8.6, key: 2024ApJ...969L..18A)
+160. 2411.14383  (score: 8.6, key: 2025ApJ...992...71R)
+161. 2510.07376  (score: 8.6, key: 2025arXiv251007376J)
+162. 2507.20684  (score: 8.6, key: 2025ApJ...994L...6T)
+163. 2611.33798  (score: 8.6, key: 2026arXiv261133798L)
+164. 2505.09669  (score: 8.6, key: 2025ApJ...989L..30S)
+165. 2507.08929  (score: 8.6, key: 2025MNRAS.544L.167B)
+166. 2603.22277  (score: 8.6, key: 2026arXiv260322277S)
+167. 2509.07100  (score: 8.6, key: 2025A&A...704A.313D)
+168. 2601.06015  (score: 8.6, key: 2026arXiv260106015Y)
+169. 2411.03184  (score: 8.6, key: 2025OJAp....8E...9J)
+170. 2608.23671  (score: 8.6, key: 2026ApJ..1010L...2P)
+171. 2410.00100  (score: 8.6, key: 2025ApJ...979..138H)
+172. 2601.22214  (score: 8.6, key: 2026A&A...713A.332B)
+173. 2512.13957  (score: 8.6, key: 2026OJAp....973389L)
+174. 2412.04983  (score: 8.6, key: 2025NatCo..16.9830T)
+175. 2507.22014  (score: 8.6, key: 2026ApJ..1002....7Z)
+176. 2407.05094  (score: 8.6, key: 2024ApJ...975L...4C)
+177. 2408.12854  (score: 8.6, key: 2025A&A...695A..33V)
+178. 2407.15915  (score: 8.6, key: 2024ApJ...976...96P)
+179. 2601.04955  (score: 8.6, key: 2026Natur.657..621C)
+180. 2601.22213  (score: 8.6, key: 2026ApJ..1002L..13M)
+181. 2602.23310  (score: 8.6, key: 2026arXiv260223310D)
+182. 2610.20697  (score: 8.6, key: 2026arXiv261020697S)
+183. 2606.04711  (score: 8.6, key: 2026arXiv260604711C)
+184. 2509.09607  (score: 8.6, key: 2025arXiv250909607L)
+185. 2408.10305  (score: 8.6, key: 2024ApJ...973L...2G)
+186. 2507.10659  (score: 8.6, key: 2026ApJ...997..364L)
+187. 2412.08396  (score: 8.6, key: 2025ApJ...980L..34L)
+188. 2505.04825  (score: 8.6, key: 2025ApJ...988...57M)
+189. 2601.17416  (score: 8.6, key: 2026MNRAS.546ag191S)
+190. 2608.25021  (score: 8.6, key: 2026arXiv260825021M)
+191. 2508.18358  (score: 8.5, key: 2026ApJ..1003...10W)
+192. 2603.02317  (score: 8.5, key: 2026ApJ..1010...88L)
+193. 2607.20617  (score: 8.5, key: 2026ApJ..1006L..42A)
+194. 2503.05537  (score: 8.5, key: 2025ApJ...988L..22I)
+195. 2412.05242  (score: 8.5, key: 2025ApJ...983L..26T)
+196. 2609.20913  (score: 8.5, key: 2026arXiv260920913T)
+197. 2507.04011  (score: 8.5, key: 2026A&A...706A..29B)
+198. 2510.06408  (score: 8.5, key: 2026A&A...707A.212M)
+199. 2611.40984  (score: 8.5, key: 2026arXiv261140984A)
+200. 2611.36572  (score: 8.5, key: 2026arXiv261136572Z)
 
 ================================================================================
 KICK_OFF PAPERS (Top 50 by relevance score)
@@ -277,11 +277,13 @@ ARXIV IDs ONLY (for automated processing)
 2606.09721
 2606.09970
 2606.23778
+2602.20247
 2606.31515
 2508.20177
 2607.26269
 2511.07515
 2503.16595
+2611.37914
 2610.18968
 2512.15853
 2505.04609
@@ -304,7 +306,6 @@ ARXIV IDs ONLY (for automated processing)
 2610.37564
 2601.20929
 2609.09271
-2611.00195
 2608.05267
 2611.24217
 2606.09726
@@ -348,7 +349,6 @@ ARXIV IDs ONLY (for automated processing)
 2506.14870
 2503.00998
 2410.00949
-2602.20247
 2606.00258
 2504.01852
 2606.06585
@@ -369,6 +369,7 @@ ARXIV IDs ONLY (for automated processing)
 2510.00101
 2501.13082
 2401.09981
+2611.00195
 2512.05097
 2603.28335
 2605.07976
@@ -468,9 +469,8 @@ ARXIV IDs ONLY (for automated processing)
 2609.20913
 2507.04011
 2510.06408
-2507.12618
-2609.09274
-2505.06965
+2611.40984
+2611.36572
 2409.13047
 2403.03872
 2308.05735
@@ -532,9 +532,6 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [9.4] 2026arXiv260328335T
     A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7
 
-[9.4] 2026ApJ..1012..226P
-    Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity
-
 [9.4] 2025arXiv250316595R
     JWST's little red dots: an emerging population of young, low-mass AGN cocooned in dense ionized gas
 
@@ -552,6 +549,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [9.1] 2026arXiv260719057J
     An (in)complete NIRSpec census of Balmer absorption in Type 1 AGN -- radiation-driven outflows in little red dots, quasars and variable stars
+
+[9.0] 2026arXiv261100195T
+    EMBER: A Little Red Dot Candidate at $z\_{\rm spec}=10.36$ in the Seed Black Hole Era
 
 [9.0] 2026arXiv260411677B
     Do little red dots really form a distinct class of astronomical objects?
@@ -579,6 +579,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [8.9] 2026arXiv260120929S
     Little Red Dot $-$ Host Galaxy $=$ Black Hole Star: A Gas-Enshrouded Heart at the Center of Every Little Red Dot
+
+[8.9] 2026arXiv260220247P
+    Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity
 
 [8.9] 2026arXiv260810832K
     ATLAS. III. Dust Around Little Red Dots: Hydrogen Line Ratios beyond Dust-free Non-Case B Models
@@ -612,9 +615,6 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [8.8] 2025arXiv250604350Z
     JWST Insights into Narrow-line Little Red Dots
-
-[8.8] 2026ApJ..1012L..27T
-    EMBER: A Little Red Dot Candidate at z$\_{spec}$ = 10.36 in the Seed Black Hole Era
 
 [8.8] 2025arXiv250820177R
     MEGA: Spectrophotometric SED Fitting of Little Red Dots Detected in JWST MIRI
@@ -837,6 +837,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [8.4] 2025arXiv251110725H
     Back to basics: Little Red Dots as galaxies and dust-obscured AGNs in a synthetic NIRCam sky simulated with L-GalaxiesBH
+
+[8.4] 2026arXiv260524112S
+    The Lumina Project: The Demographics of Active Galactic Nuclei from Quasars to Little Red Dots at $z\geq 3$
 
 [8.4] 2026MNRAS.tmp.1921S
     The LUMINA Project: The Demographics of Active Galactic Nuclei from Quasars to Little Red Dots at z {\ensuremath{\geq}} 3
