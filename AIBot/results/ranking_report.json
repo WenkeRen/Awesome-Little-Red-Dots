@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T06:24:31.625312",
-  "total_papers": 627,
-  "successfully_scored": 627,
+  "generated_at": "2026-12-04T06:21:29.044767",
+  "total_papers": 628,
+  "successfully_scored": 628,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -23659,6 +23659,47 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM: directly LRD-relevant for context, but too brief for technical or quantitative use."
     },
     {
+      "bibtex_key": "2026arXiv261202625C",
+      "title": "{A Chandra-selected, dust-reddened broad-line AGN at $z=5.919$ in COSMOS-Web}",
+      "abstract": "{X-ray selection finds accreting black holes regardless of obscuration, yet few X-ray-selected AGN have been spectroscopically confirmed at $zrsim6$. Among the Chandra sources in COSMOS-Web with high- redshift COSMOS2025 counterparts, only C25-241284 (ADRIANO) has a secure association and a spectroscopic redshift. NIRSpec PRISM places it at $z=5.919$ and reveals broad H$α$ (FWHM $=5670\\pm260$ km s$^{-1}$), weak broad H$β$ and no detected broad Mg II: a type 1.8-1.9 AGN whose broad-line region is reddened by $A\\_V\\approx2.8$. Chandra detects $\\approx13$ net counts ($L\\_{2-10}\\approx1.6\\times10^{44}$ erg s$^{-1}$); unlike many JWST-selected broad-line AGN, ADRIANO has the X-ray-to- bolometric luminosity ratio of lower-redshift AGN. The single- epoch black-hole mass is $\\log(M\\_{\\rm BH}/M\\_\\odot)=8.8\\pm0.2$ and the Eddington ratio $λ\\_{\\rm Edd}=0.07\\pm0.05$. Unlike the little red dots, it has a resolved host ($r\\_e\\approx1$ kpc); joint spectral and photometric fits including the reddened AGN continuum give $M\\_*\\approx10^{10.3-10.4}\\,M\\_\\odot$, half of it assembled within the last $\\sim100$ Myr, so the black hole is $\\approx3$\\% of the stellar mass. As the only such source in the $\\approx0.5$ deg$^2$ field, it implies a space density $rsim2\\times10^{-7}$ Mpc$^{-3}$ for $L\\_{2-10}rsim10^{44}$ erg s$^{-1}$ at $5.5<z<6.5$, consistent with the X-ray luminosity function and $\\sim50$ times below that of fainter JWST broad- line AGN. Growth from a $10^5$-$10^6\\,M\\_\\odot$ seed requires a time-averaged Eddington ratio of 0.5-0.7 for a radiative efficiency of 0.1, and a stellar-mass seed nearly continuous Eddington-limited growth. Had the current Eddington ratio held over the past 200 Myr, most of the black-hole mass would predate the host's recent assembly, consistent with a heavy seed, although the seed mass is not uniquely constrained.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Cappelluti}, Nico'), Person('{Akins}, Hollis B.'), Person('{Carl}, Naomi F.'), Person('{Casey}, Caitlin M.'), Person('{Civano}, Francesca'), Person('{Faisst}, Andreas L.'), Person('{Fujimoto}, Seiji'), Person('{Inayoshi}, Kohei'), Person('{Kaminsky}, Aidan J.'), Person('{Kartaltepe}, Jeyhan S.'), Person('{Lambrides}, Erini'), Person('{Rich}, R. Michael'), Person('{Sterling}, J.'), Person('{Tanaka}, Takumi S.')]",
+      "relevance_score": 5.9,
+      "justification": "This paper is a rigorous multiwavelength study of a high-redshift X-ray-selected broad-line AGN, but it is not an LRD paper. Its LRD relevance comes from explicit comparisons showing that this object differs from LRDs by having a resolved host and X-ray detection, making it useful contextual reading rather than a core LRD reference.",
+      "key_factors": [
+        "Not an LRD target; explicit LRD contrast",
+        "JWST/NIRSpec PRISM spectroscopy",
+        "Chandra X-ray selection and detection",
+        "Black-hole mass and Eddington ratio measurements",
+        "Resolved host unlike many LRDs",
+        "High-z AGN demographics and seeding context"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 4.0,
+          "reasoning": "The paper is not primarily about Little Red Dots. Its target is a Chandra-selected, dust-reddened broad-line AGN at z=5.919, and LRDs enter mainly as an explicit contrast class: the object has a resolved host and is X-ray detected, unlike many JWST-selected broad-line AGN/LRDs. This makes it relevant contextually but not a core LRD study."
+        },
+        "observational_techniques": {
+          "score": 7.5,
+          "reasoning": "The paper uses JWST/NIRSpec PRISM spectroscopy, Chandra X-ray imaging, COSMOS-Web photometry, and joint spectral/photometric fitting. These are highly relevant techniques for LRD follow-up, AGN identification, and black-hole mass estimation, even though the target itself is not an LRD."
+        },
+        "physical_properties": {
+          "score": 6.5,
+          "reasoning": "The paper derives black-hole mass, Eddington ratio, reddening, host size, stellar mass, and star-formation history. These properties are directly relevant to LRD debates over AGN versus stellar contributions, black-hole growth, and host morphology, but the measurements are for a non-LRD comparison object."
+        },
+        "scientific_impact": {
+          "score": 6.0,
+          "reasoning": "The paper provides a rare X-ray-selected broad-line AGN at z~6 and uses it to constrain space density and black-hole seeding scenarios. It offers useful context for LRD demographics and the X-ray weakness of JWST-selected broad-line AGN, but its direct impact on LRD research is limited by being a single non-LRD source."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The analysis is multiwavelength and detailed, including secure spectroscopic redshift, broad-line measurements, X-ray luminosity, reddening correction, joint SED/spectral fitting, and seed-growth constraints. The main limitations are the single-object nature and degeneracies in seed-mass inference, but the methodology is robust."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM: useful as a contextual/contrast paper for LRD AGN debates, but not a core LRD sample study."
+    },
+    {
       "bibtex_key": "2025MNRAS.540.2216P",
       "title": "{Quasar identifications from the slitless spectra: a test from 3D-HST}",
       "abstract": "{Slitless spectroscopy is a traditional method for selecting quasars. In this paper, we develop a procedure for selecting quasars (QSOs) using the 3D-HST G141 slitless spectra. We initially identify over 6000 sources with emission line width broader than typical emission line galaxies (ELGs) by analysing the 1D spectra. These 'broad' emission lines may originate from QSO's broad lines (<inline-formula><tex-math id=``TM0001'' notation=``LaTeX''>$\\rm FWHM\\ge 1200\\textasciitilde \\rm km\\,s^{-1}$</tex-math></inline-formula>) or ELG's convolved narrow lines (<inline-formula><tex-math id=``TM0002'' notation=``LaTeX''>$\\rm FWHM = 200\\sim 300\\,km\\,s^{-1}$</tex-math></inline-formula>) with effective radii <inline-formula><tex-math id=``TM0003'' notation=``LaTeX''>$\\ge$</tex-math></inline-formula>0.3 arcsec (2.5 Kpc at z = 1). We then propose a criterion based on the reliability of the QSO component in the forward modeling results. Using the known QSOs, ELGs, and simulation data, we find that our criterion successfully selects about 90 per cent of known QSOs with H <inline-formula><tex-math id=``TM0004'' notation=``LaTeX''>$\\alpha$</tex-math></inline-formula> or H <inline-formula><tex-math id=``TM0005'' notation=``LaTeX''>$\\beta$</tex-math></inline-formula> line detection and point-like structures, with an ELG contamination rate of about 5 per cent. We apply this method to emission line sources without significant contamination and select 19 QSO candidates at redshift <inline-formula><tex-math id=``TM0006'' notation=``LaTeX''>$z=0.12\\!-\\!1.56$</tex-math></inline- formula>. 12 of these candidates have Chandra X-ray detections. This sample covers a broader range of the rest-frame UV colours and has redder optical slopes compared to the SDSS QSOs, yet it is likely to be composed of normal QSOs rather than little red dots. Through spectral analysis, the estimated black hole masses of the sample are <inline-formula><tex-math id=``TM0007'' notation=``LaTeX''>$10^{6.9}\\!-\\!10^{8.3} \\,{\\rm M}\\_{\\odot }$</tex-math></inline-formula>. Our new candidates improve the completeness of the QSO sample at <inline-formula><tex-math id=``TM0008'' notation=``LaTeX''>$z=0.8\\!-\\!1.6$</tex- math></inline-formula> in the 3D-HST field. The proposed method will also be helpful for QSO selections via slitless spectroscopy in Euclid and the Chinese Space Station Telescope.}",
@@ -25256,10 +25297,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.046411483253598,
+    "average_score": 8.042993630573257,
     "median_score": 8.4,
     "high_relevance_count": 560,
-    "moderate_relevance_count": 45,
+    "moderate_relevance_count": 46,
     "low_relevance_count": 22
   }
 }
