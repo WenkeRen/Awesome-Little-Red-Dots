@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T06:21:29.044767",
-  "total_papers": 628,
-  "successfully_scored": 628,
+  "generated_at": "2026-12-06T06:20:24.117397",
+  "total_papers": 631,
+  "successfully_scored": 631,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -8829,6 +8829,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "The modeling approach is physically motivated and connects multiple spectral features to a self-consistent enshrouded BH scenario. However, it relies on a single source and a specific model configuration, so population-level robustness remains to be demonstrated."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261204417U",
+      "title": "{Little Red Dots are merger-compacted galaxies with enveloped black holes}",
+      "abstract": "{The Little Red Dots (LRDs) discovered by JWST are about ten times smaller than galaxies of comparable stellar mass and redshift, and as we show, are too abundant to arise from the low-spin tail of the galaxy population. We propose that LRDs occur when major mergers remove angular momentum from the gas, allowing it to fall into a compact core where it forms stars and feeds the central black hole. We present a semi-analytic population model where rapid accretion produces an optically thick envelope. Our joint fit to LRD sizes, redshift-dependent abundance, and rest- frame optical and UV luminosity functions places the threshold for envelope formation at $1.2$-$2.9$ times the Eddington accretion rate. The model reproduces the abundance peak at $z\\simeq5.5$ and predicts a V-shaped spectrum, with optical emission dominated by the compact envelope and more extended UV emission from stars. The predicted LRD black hole masses are $10^{5.5}$-$10^{6.7}\\,M\\_\\odot$, which is significantly smaller than the mass estimated from the LRD broad lines, we therefore propose that electron scattering in the envelope is responsible for their width, not virial motion. The upper end of the predicted black hole mass distribution can account for quasars as well as most other broad-line AGNs once survey volumes are taken into account.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Urrutia}, Juan'), Person('{Fairbairn}, Malcolm'), Person('{Vaskonen}, Ville'), Person('{Ellis}, John')]",
+      "relevance_score": 8.6,
+      "justification": "This paper is highly relevant to LRD research because it directly proposes a physical origin model for LRDs and makes predictions for their sizes, abundances, spectra, and black hole masses. Its main strengths are the direct LRD focus and broad engagement with key observables and physical properties; its limitations are that it is a semi-analytic model whose conclusions require observational confirmation and whose methodological details are not visible in the abstract.",
+      "key_factors": [
+        "Direct LRD population model",
+        "Merger-driven compact core scenario",
+        "Optically thick envelope and super-Eddington threshold",
+        "Joint fit to LRD sizes, abundance, and luminosity functions",
+        "Predicted LRD black hole masses",
+        "Alternative electron-scattering interpretation of broad lines"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is directly and centrally about Little Red Dots. Its title and abstract propose an origin scenario for LRDs, model their sizes, abundances, luminosity functions, black hole masses, and broad-line widths. This is not a peripheral LRD reference but a dedicated LRD population model."
+        },
+        "observational_techniques": {
+          "score": 7.5,
+          "reasoning": "The work relies on JWST-relevant observables such as LRD sizes, redshift-dependent abundances, rest-frame optical/UV luminosity functions, and broad-line measurements. However, the abstract indicates a semi-analytic modeling approach rather than new observational data reduction or a novel observational technique, so the observational-technique relevance is strong but indirect."
+        },
+        "physical_properties": {
+          "score": 9.0,
+          "reasoning": "The paper addresses key LRD physical properties: compact sizes, merger-driven angular momentum loss, Eddington-threshold envelope formation, black hole masses of 10^5.5–10^6.7 Msun, V-shaped optical/UV spectra, and electron-scattering broadening of broad lines. These are central to interpreting LRD SEDs, sizes, and AGN/starburst nature."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The proposed model is potentially high-impact because it offers a unified explanation for LRD abundance, compactness, spectral shape, and broad-line widths, and it links LRDs to quasars and broad-line AGNs. Its impact is somewhat tempered by being a model that requires future observational confirmation."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The abstract describes a joint fit to multiple LRD observables, including sizes, redshift-dependent abundance, and optical/UV luminosity functions, which is methodologically appropriate. However, the approach is semi-analytic and model-dependent, and the abstract does not provide details on assumptions, degeneracies, or systematic uncertainties."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -20420,6 +20461,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261203906V",
+      "title": "{Weighing Black Holes in Little Red Dots with LISA}",
+      "abstract": "{The James Webb Space Telescope has uncovered a large population of compact,red, high-redshift sources, the ``Little Red Dots'' (LRDs), whose spectra suggest that many host accreting massive black holes (MBHs). The masses of these MBHs remain highly uncertain: virial estimates from broad Balmer lines place them at 1e6-1e8 solar masses, often well above the local Mbh-Mstar relation, whereas recent interpretations invoking electron scattering or dense gaseous envelopes suggest masses lower by up to two orders of magnitude. Because LRDs are abundant and their MBH masses straddle the sensitivity window of the Laser Interferometer Space Antenna (LISA), their mergers are potential gravitational-wave sources. We compute the cosmological merger rate of MBHs and estimate the rate of events detectable by LISA under three assumptions for the MBH masses: a population following the standard local MBH --stellar-mass relation, an intrinsically overmassive population, and a light population with a MBH mass of about 1e4 solar masses. We find that the relative rates, together with the distributions of masses of high-redshift detected events, can help discriminate among the scenarios, even for populations producing indistinguishable luminosity functions. We also show that the AGN/LRD fraction, coupled with their luminosity functions already provide constraints on the combination of MBH masses and accretion rates.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Volonteri}, Marta'), Person('{Perna}, Rosalba'), Person('{Latzke-Cuadra}, Kienan'), Person('{Habouzit}, Melanie'), Person('{Trebitsch}, Maxime')]",
+      "relevance_score": 7.6,
+      "justification": "This paper is highly relevant to LRD research because it directly targets the uncertain black hole masses in LRDs and proposes LISA merger-rate observations as a way to distinguish between standard, overmassive, and light black hole populations. Its main limitation for an LRD-focused ranking is that it is a theoretical forecast rather than a new observational or spectral analysis, so its observational-technique relevance is moderate. Overall, it is a valuable and timely contribution to the LRD black hole mass debate.",
+      "key_factors": [
+        "Explicit LRD focus",
+        "Black hole mass estimates in LRDs",
+        "LISA gravitational-wave merger forecasts",
+        "Discriminates overmassive vs light black hole scenarios",
+        "Uses LRD luminosity functions and AGN fraction",
+        "Theoretical rather than new observational study"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper is explicitly centered on Little Red Dots and the uncertain masses of their accreting massive black holes. It directly addresses a central open question in LRD research: whether LRDs host overmassive black holes, standard black holes, or lighter black holes, and how LISA merger rates could discriminate among these scenarios."
+        },
+        "observational_techniques": {
+          "score": 5.5,
+          "reasoning": "The work is primarily theoretical and does not present new JWST observations or observational techniques. It relies on existing LRD spectra, luminosity functions, and AGN/LRD fractions, so its relevance to observational methodology is moderate rather than direct."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper focuses on key physical properties of LRDs: black hole mass, accretion rate, AGN fraction, and merger rates. It engages directly with the virial mass estimates from broad Balmer lines and alternative low-mass interpretations, making it highly relevant to understanding LRD physical nature."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "The study has strong potential impact because it proposes a new discriminant among competing LRD black hole mass scenarios using LISA gravitational-wave event rates and mass distributions. It connects LRDs to future gravitational-wave astronomy and could help resolve a major debate if the modeling assumptions hold."
+        },
+        "methodological_rigor": {
+          "score": 7.0,
+          "reasoning": "The methodology appears reasonable, computing cosmological merger rates under three well-motivated black hole mass assumptions and comparing detectable LISA event distributions. However, the abstract does not provide enough detail to fully assess the robustness of the merger-rate modeling, selection effects, or uncertainties in the LRD luminosity function and AGN fraction."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260516485S",
       "title": "{Halo-driven Origin and Suppression of Over-massive Black Holes and Little Red Dots}",
       "abstract": "{We present a theoretical model in which the recently detected over- massive black holes (OBHs), and possibly Little Red Dots (LRDs), arise during a halo-driven transient phase preceding the established coevolution of supermassive black holes (SMBHs) and their host galaxies. In this model, halo gravity drives an early phase of rapid black hole growth, leading to systems in high- redshift haloes that lie above the local scaling relations. As the halo evolves, a transition in halo thermodynamics leads to the onset of a hot, pressure-supported medium that suppresses accretion, reducing the black hole growth rate and driving the system toward the local black hole mass$-$stellar mass relation. LRDs may represent an observational manifestation of the rapid, halo-driven growth phase, while OBHs trace its direct mass signature. Our model thus provides a unified framework in which these systems form and evolve toward the regulated coevolution observed in the local Universe.}",
@@ -22736,6 +22818,48 @@
         "methodological_rigor": {
           "score": 8.5,
           "reasoning": "Demonstrates exceptional rigor with a large sample (1361 galaxies), systematic SED fitting, careful exclusion of multiple contaminant classes (including LRDs), and statistical analysis of morphology and environment. Methods are robust and reproducible for LRD studies."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv260717729K",
+      "title": "{Two Peas in a Pod: The First Confirmed Dual Active Galactic Nucleus within a Green Pea Galaxy System}",
+      "abstract": "{The growth of galaxies in the early Universe is thought to be dominated by compact, intensely star-forming systems, but the growth of supermassive black holes (SMBHs) in these environments remains poorly constrained. Green Pea galaxies are nearby analogs of rapidly assembling galaxies, owing to their compact morphologies, intense star formation, low metallicities, and extreme ionization conditions. Although interactions may trigger rapid SMBH growth, direct evidence for simultaneous accretion onto multiple SMBHs in such systems is lacking. Here we report the first confirmed dual active galactic nucleus (AGN) in a Green Pea galaxy, SDSS\\raisebox{-0.5ex}\\textasciitildeJ162209.41+352107.5. Chandra imaging resolves two luminous hard X-ray sources separated by 8.4\\raisebox{-0.5ex}\\textasciitildekpc in projection, demonstrating simultaneous accretion onto two SMBHs. Keck spectroscopy confirms broad Balmer emission and AGN-like narrow- line ratios in both nuclei. High-ionization emission lines, including [Fe VII] and [Ne V], are also detected in the optical spectra. The unresolved UV-to-optical continuum exhibits a V-shaped spectral energy distribution, with a UV slope within the range commonly reported for Little Red Dots and a positive but relatively shallow optical slope, adding to the phenomenological similarities between this system and compact broad-line AGN populations identified at high redshift. Unlike most known dual AGN, typically found in massive mergers, J162209.41+352107.5 is a compact system with host-galaxy properties resembling those of galaxies in the early stages of assembly. This discovery shows that multiple SMBHs can grow efficiently in such environments and establishes Green Pea galaxies as nearby laboratories for studying the interplay between galaxy interactions, star formation, and black-hole growth.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Kouroumpatzakis}, Konstantinos'), Person('{Boorman}, Peter G.'), Person(\"{Svoboda}, Ji{\\\\v{r}}{\\\\'\\\\i}\"), Person('{Pfeifle}, Ryan'), Person('{Borkar}, Abhijeet'), Person('{Gupta}, Maitrayee'), Person('{Stern}, Daniel'), Person('{Zezas}, Andreas')]",
+      "relevance_score": 6.7,
+      "justification": "This paper is not a direct LRD study, but it provides a well-confirmed nearby Green Pea dual-AGN analog with explicit LRD similarities in SED shape, UV slope, compactness, and broad-line AGN signatures. Its multiwavelength methodology and AGN physics are useful for LRD interpretation, while its core LRD focus and direct high-redshift impact remain limited.",
+      "key_factors": [
+        "Green Pea galaxy analog",
+        "Dual AGN confirmed with Chandra and Keck",
+        "V-shaped UV-to-optical SED",
+        "UV slope consistent with LRD range",
+        "Compact broad-line AGN similarities",
+        "High-ionization lines and broad Balmer emission",
+        "Local laboratory for SMBH growth in compact star-forming systems"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 5.5,
+          "reasoning": "The paper is primarily about a dual AGN in a nearby Green Pea galaxy, not about Little Red Dots. However, it explicitly connects the system to LRDs through a V-shaped UV-to-optical SED, a UV slope within the LRD range, and phenomenological similarities to compact broad-line AGN populations at high redshift. The LRD connection is therefore meaningful but secondary."
+        },
+        "observational_techniques": {
+          "score": 8.0,
+          "reasoning": "The study uses Chandra hard X-ray imaging, Keck optical spectroscopy, and UV-to-optical SED analysis to confirm dual AGN activity. These techniques are highly relevant to LRD research, where X-ray constraints, broad Balmer lines, high-ionization lines, and SED shape are central to distinguishing AGN from starbursts and characterizing compact accreting systems."
+        },
+        "physical_properties": {
+          "score": 7.0,
+          "reasoning": "The paper reports broad Balmer emission, AGN-like narrow-line ratios, high-ionization lines such as [Fe VII] and [Ne V], a compact host, low metallicity, and a V-shaped SED. These properties overlap strongly with LRD phenomenology, especially compact broad-line AGN and black-hole growth in low-metallicity, intensely star-forming environments, though the system is not an LRD itself."
+        },
+        "scientific_impact": {
+          "score": 6.5,
+          "reasoning": "The discovery establishes Green Pea galaxies as nearby laboratories for studying dual SMBH growth and explicitly adds to the phenomenological bridge between local compact AGN and high-redshift LRD populations. Its direct impact on LRD research is moderate because it does not analyze an LRD sample or resolve the LRD nature debate, but it provides useful local analog context."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The dual AGN claim is supported by spatially resolved hard X-ray detections and spectroscopic confirmation of broad Balmer emission and AGN-like line ratios in both nuclei. The multiwavelength approach is robust, although the abstract presents a single system and does not provide detailed sample statistics or systematic uncertainties."
         }
       },
       "notebooklm_recommendation": "Medium priority for NotebookLM"
@@ -25297,10 +25421,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.042993630573257,
+    "average_score": 8.041045958795571,
     "median_score": 8.4,
-    "high_relevance_count": 560,
-    "moderate_relevance_count": 46,
+    "high_relevance_count": 562,
+    "moderate_relevance_count": 47,
     "low_relevance_count": 22
   }
 }
