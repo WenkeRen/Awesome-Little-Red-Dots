@@ -2,7 +2,7 @@
 NOTEBOOKLM PAPER LIST
 ================================================================================
 
-Generated: 2026-12-06T06:20:26.640552
+Generated: 2026-12-07T06:22:13.511648
 Total papers: 250
   - LRD papers: 200
   - Kick_off papers: 50
@@ -547,6 +547,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [9.2] 2026arXiv260404216M
     Wings of little dots: Exponential broad lines from a stratified BLR
 
+[9.1] 2026A&A...716A...8S
+    Paschen jumps in little red dots: Evidence of nebular continua
+
 [9.1] 2026arXiv260719057J
     An (in)complete NIRSpec census of Balmer absorption in Type 1 AGN -- radiation-driven outflows in little red dots, quasars and variable stars
 
@@ -804,6 +807,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [8.5] 2025ApJ...980L..29A
     Strong Rest-UV Emission Lines in a ``Little Red Dot'' Active Galactic Nucleus at z = 7: Early Supermassive Black Hole Growth alongside Compact Massive Star Formation?
+
+[8.4] 2026ApJS..287...71Z
+    Spectroscopy-informed Deep Learning Searches for Photometric Little Red Dots in JWST Surveys
 
 [8.4] 2025arXiv250315323E
     Euclid Quick Data Release (Q1). Extending the quest for little red dots to z<4

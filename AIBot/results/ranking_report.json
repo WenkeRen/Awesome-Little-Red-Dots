@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T06:20:24.117397",
-  "total_papers": 631,
-  "successfully_scored": 631,
+  "generated_at": "2026-12-07T06:22:11.051219",
+  "total_papers": 633,
+  "successfully_scored": 633,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -1537,6 +1537,46 @@
         "methodological_rigor": {
           "score": 8.5,
           "reasoning": "Employs a systematic approach with a substantial sample, stacked spectra to enhance signal-to-noise, correlation analysis, and spectral modeling. The methodology is sound, though details of sample selection and potential biases are not fully assessable from the abstract alone."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026A&A...716A...8S",
+      "title": "{Paschen jumps in little red dots: Evidence of nebular continua}",
+      "abstract": "{Little red dots (LRDs) are broad-line sources at high redshift that were initially identified by their compact morphologies, red colours, and inflection near the Balmer wavelength. The origin of their optical-to-near-infrared continua is debated, with proposed explanations ranging from direct recombination emission to thermalised blackbodies from stellar-like atmospheres. We report evidence of Paschen jumps in a subset of LRDs with a high signal-to-noise ratio, consistent with free-bound recombination to hydrogen n = 3. The Paschen and Brackett continuum shapes in the LRD sample are consistent with minimally reddened nebular emission from low-temperature gas with T$\\_{e}$ {\\ensuremath{\\lesssim}} 10 000 K, while the Paschen jump signatures limits scenarios in which the emission is thermalised. Further, the extreme H{\\ensuremath{\\alpha}} equivalent widths and the tight observed correlation between H{\\ensuremath{\\alpha}} and the continuum follow naturally if both originate in recombination emission. This provides an observational upper limit on the contribution of any direct active galactic nucleus accretion component and any stellar- atmosphere-like component, and also on the fraction of line emission that can be thermalised as it traverses the cocoon. Ultimately, ionised gas emission provide a self-consistent explanation of the continuum, line strengths, and line profiles without requiring multiple separately fitted components.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Sneppen}, Albert'), Person('{Matthews}, James H.'), Person('{Watson}, Darach'), Person('{Cameron}, Alex J.'), Person('{Sim}, Stuart A.'), Person('{Witstok}, Joris'), Person('{Brammer}, Gabriel B.'), Person('{Heintz}, Kasper E.'), Person('{Nikopoulos}, Georgios')]",
+      "relevance_score": 9.1,
+      "justification": "This paper is highly relevant to LRD research because it directly tests the origin of LRD continua using Paschen jumps and related recombination diagnostics. It provides physically meaningful constraints on nebular emission, thermalized components, and AGN contributions, with strong potential impact on the central LRD continuum debate.",
+      "key_factors": [
+        "Directly addresses LRD continuum origin",
+        "Paschen jump evidence for nebular recombination",
+        "Constraints on thermalized and AGN components",
+        "H-alpha and continuum correlation",
+        "Relevant high-SNR LRD spectroscopy"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is directly centered on Little Red Dots and specifically addresses the debated origin of their optical-to-near-infrared continua. Paschen jumps are used as a diagnostic of nebular/recombination emission in LRDs, making this a core LRD study."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The abstract reports evidence from high signal-to-noise LRD spectra, using Paschen and Brackett continuum shapes and H-alpha measurements. These are highly relevant LRD spectroscopic diagnostics, though the abstract does not provide instrument, sample size, or selection details."
+        },
+        "physical_properties": {
+          "score": 9.0,
+          "reasoning": "The paper constrains the physical origin of LRD continua, electron temperature, reddening, nebular versus thermalized emission, and upper limits on AGN accretion and stellar-atmosphere-like components. It also links extreme H-alpha equivalent widths to the continuum via recombination, which is physically substantive."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The work directly addresses a central LRD debate: whether the red continuum arises from nebular recombination, thermalized blackbodies, or AGN-related emission. A self-consistent ionized-gas explanation with limits on alternative components would be influential, though the abstract suggests a subset rather than the full LRD population."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The argument relies on multiple consistent observables: Paschen jumps, Brackett continuum shape, H-alpha equivalent widths, and the H-alpha-continuum correlation. The abstract does not detail sample selection, systematics, or fitting methodology, limiting confidence in assigning a higher rigor score."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -12630,6 +12670,47 @@
         "methodological_rigor": {
           "score": 7.0,
           "reasoning": "Analysis appears statistically robust with stringent upper limits placed on variability, but the sample size is small (5 objects total). While the deep, high-quality data partially compensates, larger samples would strengthen conclusions. The nondetection methodology is well-justified given data depth."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026ApJS..287...71Z",
+      "title": "{Spectroscopy-informed Deep Learning Searches for Photometric Little Red Dots in JWST Surveys}",
+      "abstract": "{Little red dots (LRDs) are a population of compact, red sources discovered at high redshift with JWST that exhibit distinctive V-shaped spectral energy distributions (SEDs). Existing LRD samples are typically identified using a variety of color-based selection criteria, which can lead to differences in the populations recovered by different studies. We develop a cross- modal machine learning framework that combines matched NIRCam imaging and NIRSpec/PRISM spectroscopy to transfer spectroscopic information into imaging-based representations, enabling LRD identification from JWST/NIRCam imaging alone. Applied to spectroscopically observed high-redshift galaxies previously classified as non-LRDs, our model identifies 35 new LRD candidates. The majority satisfy at least one independent LRD color selection criterion, and among the 13 candidates with medium- or high-resolution NIRSpec grating spectra, 10 exhibit broad H{\\ensuremath{\\alpha}} emission---a hallmark of LRDs. We further apply the classifier to public NIRCam imaging from the Dawn JWST Archive and two independent JWST surveys, yielding 357 and 23 additional LRD candidates, respectively. The candidates recovered by our method span broader ranges of observed SED properties than those in existing samples, suggesting that current color-selected samples may not fully capture the diversity of LRD-like systems present in JWST surveys. Our findings highlight the value of spectroscopy-informed photometric classification as a powerful strategy for systematically mining large-area JWST imaging datasets and provide a practical framework for future studies of this emerging population.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Zhang}, Chenxuan'), Person('{Zhang}, Huanian'), Person('{Wu}, Qingwen')]",
+      "relevance_score": 8.4,
+      "justification": "This paper is highly relevant to LRD research because it directly targets photometric LRD identification using JWST imaging and spectroscopy, yielding new candidates and a transferable classification framework. Its main strength is the spectroscopy-informed machine-learning approach applied to large JWST datasets, while its physical-property content is more limited and many candidates remain to be spectroscopically confirmed.",
+      "key_factors": [
+        "Directly focused on Little Red Dots",
+        "JWST NIRCam and NIRSpec data",
+        "Spectroscopy-informed machine learning",
+        "New LRD candidates from public JWST surveys",
+        "Broad H-alpha validation",
+        "Addresses color-selection incompleteness"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is centrally focused on Little Red Dots, specifically developing a machine-learning framework to identify photometric LRD candidates and testing it on JWST data. Its main results are new LRD candidates and implications for LRD sample completeness and diversity."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "The work directly combines JWST/NIRCam imaging with NIRSpec/PRISM and grating spectroscopy, and applies the classifier to public NIRCam imaging from the Dawn JWST Archive and two independent JWST surveys. This is highly relevant to LRD observational methodology."
+        },
+        "physical_properties": {
+          "score": 6.5,
+          "reasoning": "The paper discusses broad H-alpha emission as an LRD hallmark and SED diversity, but its primary aim is photometric classification and candidate recovery rather than detailed physical characterization such as black hole masses, accretion properties, or host-galaxy properties."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "The study identifies hundreds of new LRD candidates and argues that color-selected samples may miss LRD-like systems with broader SED properties. This provides a useful framework for future JWST LRD searches, though many candidates still require spectroscopic confirmation."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The cross-modal spectroscopy-informed machine-learning approach is validated against spectroscopic samples and independent LRD color criteria, and broad H-alpha is found in 10 of 13 candidates with medium- or high-resolution spectra. The abstract suggests a thoughtful methodology, though full details on contamination and selection functions are not available here."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -25421,9 +25502,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.041045958795571,
+    "average_score": 8.043285939968413,
     "median_score": 8.4,
-    "high_relevance_count": 562,
+    "high_relevance_count": 564,
     "moderate_relevance_count": 47,
     "low_relevance_count": 22
   }
