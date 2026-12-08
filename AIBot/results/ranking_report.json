@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T06:22:11.051219",
-  "total_papers": 633,
-  "successfully_scored": 633,
+  "generated_at": "2026-12-08T06:20:43.823163",
+  "total_papers": 635,
+  "successfully_scored": 635,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -1050,6 +1050,48 @@
         "methodological_rigor": {
           "score": 9.0,
           "reasoning": "Employs consistent Bayesian fitting with broad, uninformative priors, then tests sensitivity with enforced priors. The analysis is thorough, acknowledges degeneracies, and uses a robust sample of 52 objects with statistically reliable solutions. Minor limitations include reliance on PRISM-only data."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261205800C",
+      "title": "{Hot-dust obscuration after all: MIRI reveals the nature of the Little Red Dot A2744-20698 at Cosmic Noon}",
+      "abstract": "{Little Red Dots (LRDs) are often modeled as black holes in dense, dust- free gas, whose red continuum arises from a cool pseudo- photosphere (the black hole star scenario; BH$^*$). UNCOVER-A2744-20698 (U20698), an LRD at $z=2.41$, has been proposed as evidence for such a cool continuum. We revisit its NIRSpec/PRISM spectrum independently and find that the data at hand cannot establish whether a cool photosphere is needed at all. However, if it were, the BH$^*$ scenario would make a clear prediction, as the SED should fade along the Rayleigh-Jeans tail beyond the optical peak. We leverage MIRI imaging up to $18,μ$m (rest-frame $5.3,μ$m) and find instead a strong infrared (IR) excess, $9$--$16σ$ above the extrapolated photosphere. This requires hot dust at $T\\_d\\approx846$,K from a region of $\\approx0.1$,pc, comparable to the dust sublimation radius, emitting at least as much as the optical continuum ($L\\_{\\rm d}/L\\_{\\rm MBB}\\approx1.22$) regardless of how the excess is modeled. A pseudo-photosphere cannot power dust as luminous as itself, since this would require the dust to fully cover it and hide it from view. The dust must be heated by a source more luminous than the observed optical continuum. Indeed, we find that U20698 is instead well reproduced by a dust-reddened ($A\\_V>1.9$,mag) super-Eddington accretion disk seen at high inclination, as recently proposed for the local LRD analog J1025+1402. Finally, the IR emission of U20698 follows the MIRI stacks of LRDs and has the same shape as that of local Seyfert 1 galaxies, suggesting that LRDs (or at least some of them) may not be deficient in hot dust after all.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Catone}, Michele'), Person('{Rinaldi}, Pierluigi'), Person('{Iani}, Edoardo'), Person('{Maiolino}, Roberto'), Person('{Madau}, Piero'), Person('{Carniani}, Stefano'), Person('{Rodighiero}, Giulia'), Person('{Ramos Almeida}, Cristina'), Person('{Furtak}, Lukas J.'), Person('{Taylor}, Anthony J.'), Person('{Finkelstein}, Steven L.'), Person('{Chisholm}, John'), Person('{Perez-Gonzalez}, Pablo G.'), Person('{Alberts}, Stacey'), Person('{Alvarez-Marquez}, Javier'), Person('{Barro}, Guillermo'), Person('{Caputi}, Karina I.'), Person('{Chandna}, Saksham'), Person('{Colina}, Luis'), Person('{Crespo Gomez}, Alejandro'), Person('{Delvecchio}, Ivan'), Person(\"{D'Eugenio}, Francesco\"), Person('{Gallerani}, Simona'), Person('{Hainline}, Kevin'), Person('{Ji}, Xihan'), Person('{Juodzbalis}, Ignas'), Person('{Kendrew}, Sarah'), Person('{Kocevski}, Dale D.'), Person('{Li}, Mingyu'), Person('{Loiacono}, Federica'), Person('{Ostlin}, Goran'), Person('{Pacucci}, Fabio'), Person('{Tripodi}, Roberta'), Person('{Vignali}, Cristian')]",
+      "relevance_score": 9.2,
+      "justification": "This paper is highly relevant to LRD research: it directly investigates the nature of a Little Red Dot with JWST NIRSpec and MIRI, tests the leading pseudo-photosphere interpretation, and argues for hot dust plus a dust-reddened super-Eddington accretion disk. Its single-object scope and model-dependent SED interpretation temper the score slightly, but the paper is core LRD literature.",
+      "key_factors": [
+        "Direct LRD target UNCOVER-A2744-20698 at z=2.41",
+        "JWST MIRI imaging out to 18 μm",
+        "Independent NIRSpec/PRISM reanalysis",
+        "Strong 9–16σ infrared excess",
+        "Hot-dust and dust-reddened super-Eddington AGN interpretation",
+        "Challenges black-hole-star/pseudo-photosphere scenario",
+        "Links to local LRD analog J1025+1402 and Seyfert 1 stacks"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is centrally focused on a Little Red Dot, UNCOVER-A2744-20698 at z=2.41, and directly tests competing LRD scenarios: the black-hole-star/pseudo-photosphere model versus a dust-reddened super-Eddington accretion disk. The title and abstract are explicitly framed around LRD nature and hot-dust obscuration."
+        },
+        "observational_techniques": {
+          "score": 9.5,
+          "reasoning": "The study uses JWST NIRSpec/PRISM spectroscopy and MIRI imaging out to 18 μm (rest-frame 5.3 μm), providing key mid-infrared constraints on the LRD SED. The independent reanalysis of NIRSpec data and use of MIRI to test the Rayleigh-Jeans tail prediction are highly relevant observational methods for LRD research."
+        },
+        "physical_properties": {
+          "score": 9.0,
+          "reasoning": "The paper constrains hot-dust temperature, dust luminosity relative to the optical continuum, dust sublimation radius, inclination, and Eddington accretion rate. It addresses the physical origin of the red continuum, AGN versus pseudo-photosphere interpretations, and the presence of hot dust in LRDs."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The result challenges the dust-free black-hole-star scenario for at least one LRD and suggests that some LRDs may not be deficient in hot dust. The connection to the local LRD analog J1025+1402 and Seyfert 1 MIRI stacks increases impact, though the study is based on a single object."
+        },
+        "methodological_rigor": {
+          "score": 8.5,
+          "reasoning": "The analysis reports a strong 9–16σ IR excess, uses independent NIRSpec reanalysis, and compares MIRI photometry with SED models and local analogs. The conclusion is well motivated, but the abstract does not provide full details of systematics, model degeneracies, or sample limitations inherent to a single-object study."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -25422,6 +25464,46 @@
       "notebooklm_recommendation": "Low priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261206906C",
+      "title": "{Can open EFT of inflation generate Supermassive primordial black holes?}",
+      "abstract": "{A brief period of slow roll inflation can induce a large non-Gaussianity in the inflationary perturbations so that they can form primordial black holes (PBHs). Here we consider an open quantum system description of the inflaton perturbations within the Schwinger--Keldysh open effective field theory. In addition to the inflaton dynamics, the effect of an unobserved environment introduces an additional damping and a random noise to the mode function. The closed system is recovered, with identical sound speed, by erasing the environment. We investigate the effects of two templates, one normalised to a value of $10^{-5}$ (closed curve) and another normalised to $10^{-2}$ (open curve), each with their respective spectral peak at $k\\simeq1.7\\times10^{2}\\,\\mathrm{Mpc}^{-1}$. This is equivalent to SMBH seed masses of $10^{8}\\,M\\_\\odot$. We then compare these to the CMB, Lyman-$α$, COBE/FIRAS, FOSSIL, SKA and LISA data. The $μ$-distortion constraint currently represents the main probe and the mass range for the Little Red Dot most appropriately corresponds to this. Under Gaussian statistics, the power spectrum yields $\\log\\_{10}f\\_{\\rm PBH}\\simeq-62$, well beyond the detectable range. The Hawking lifetime of such black holes is of order $2\\times10^{91}$ years.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Choudhury}, Sayantan'), Person('{Das}, Soumen'), Person('{Kaushik}, Bharti'), Person('{Panda}, Sudhakar')]",
+      "relevance_score": 1.9,
+      "justification": "This paper is a theoretical cosmology study of primordial black hole formation and SMBH seeds from open EFT inflation. Its only connection to Little Red Dots is a brief mass-scale comparison, with no direct LRD observations, samples, spectra, or physical diagnostics, so its relevance to LRD research is very low.",
+      "key_factors": [
+        "Theoretical PBH formation",
+        "Open EFT of inflation",
+        "SMBH seed mass scale around 10^8 Msun",
+        "CMB mu-distortion and other cosmological constraints",
+        "Only incidental Little Red Dot mention"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 1.0,
+          "reasoning": "The paper is centrally about primordial black hole formation from open EFT inflation and SMBH seeds, not Little Red Dots. LRDs are mentioned only incidentally as a mass-range comparison; there is no LRD sample, morphology, spectroscopy, or population analysis."
+        },
+        "observational_techniques": {
+          "score": 2.0,
+          "reasoning": "The paper compares theoretical PBH models to CMB, Lyman-alpha, COBE/FIRAS, FOSSIL, SKA, and LISA constraints. These are cosmological/PBH constraints rather than LRD-specific observational techniques such as JWST NIRSpec/prism spectroscopy, photometric selection, or AGN diagnostics."
+        },
+        "physical_properties": {
+          "score": 2.0,
+          "reasoning": "The physical properties discussed are inflationary perturbation statistics, PBH abundance, Hawking lifetimes, and SMBH seed masses. The paper does not address key LRD properties such as compact morphology, red colors, broad Balmer lines, AGN versus starburst nature, or black hole masses from LRD spectra."
+        },
+        "scientific_impact": {
+          "score": 1.5,
+          "reasoning": "Any impact on LRD research would be indirect, via possible SMBH seed formation scenarios. The paper does not resolve or inform the main observational debates surrounding LRDs and is unlikely to be central to LRD-focused literature."
+        },
+        "methodological_rigor": {
+          "score": 5.5,
+          "reasoning": "The open Schwinger-Keldysh EFT and cosmological constraint analysis appear technically substantive, but the rigor is in theoretical cosmology rather than in LRD observational or interpretive methodology. For LRD relevance, this rigor does not compensate for the lack of direct LRD content."
+        }
+      },
+      "notebooklm_recommendation": "Low priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv261140865C",
       "title": "{Hidden $E\\_6$ Portals for Collisionless and Self-Interacting Dark Matter (Vacuum Structure and the Symmetry-Protected Axi-Higgs)}",
       "abstract": "{We study a hidden $E\\_{6,D}\\times U(1)\\_X$ gauge theory coupled to visible matter through a generalized $B-L$ portal. We investigate its large scalar sector by combining an analytic study of the Higgs alignment with numerical tests of the full scalar mass matrix. Ordinary quartic interactions preclude an isolated minimum at the proposed parallel alignment of the antisymmetric Higgs multiplets. Adding a neutral symmetric Higgs multiplet gives a bounded tree-level potential with distinct locally stable vacua. A search outside the symmetry sector of the original benchmark finds a lower-energy vacuum with a different unbroken gauge group and light fermion spectrum. The detailed spectrum, portal rates and cosmological estimates for the original benchmark are conditional on its selection and persistence. The gauge- invariant axi-Higgs combines the relative phase of the two antisymmetric Higgs fields with the St{\\\"u}ckelberg field. An anomaly-free global symmetry keeps this mode massless. An independent interaction that breaks this symmetry can give it an ultralight mass. The broader programme asks whether a small self-interacting component of an effectively collisionless halo can undergo gravothermal collapse through heat transport among its own particles, potentially producing black-hole seeds for Little Red Dots. Testing this connection requires determining the populations of both components and following halo collapse and accretion. The strategy of using symmetry to locate vacuum candidates and testing their stability in the full scalar field space can be extended to other portals with large scalar representations.}",
@@ -25502,10 +25584,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.043285939968413,
+    "average_score": 8.035433070866148,
     "median_score": 8.4,
-    "high_relevance_count": 564,
+    "high_relevance_count": 565,
     "moderate_relevance_count": 47,
-    "low_relevance_count": 22
+    "low_relevance_count": 23
   }
 }
