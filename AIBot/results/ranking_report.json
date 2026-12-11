@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T06:20:43.823163",
-  "total_papers": 635,
-  "successfully_scored": 635,
+  "generated_at": "2026-12-11T06:23:27.639171",
+  "total_papers": 640,
+  "successfully_scored": 640,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -1050,6 +1050,47 @@
         "methodological_rigor": {
           "score": 9.0,
           "reasoning": "Employs consistent Bayesian fitting with broad, uninformative priors, then tests sensitivity with enforced priors. The analysis is thorough, acknowledges degeneracies, and uses a robust sample of 52 objects with statistically reliable solutions. Minor limitations include reliance on PRISM-only data."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261208796W",
+      "title": "{Balmer Degeneracies and Paschen Diagnostics in Little Red Dots}",
+      "abstract": "{Broad Balmer lines in high-redshift JWST ``little red dots'' (LRDs) imply overmassive black holes if broadened by orbital motion, or lighter black holes if broadened by thermal electron scattering. Optical spectra rarely separate these scenarios because ionized cocoons, stratified virial funnels, and detached Balmer-cascade screens all produce broad wings with outwardly flattening H$α$/H$β$ decrements. Using 3D radiative transfer, multilevel hydrogen transport, and native-pixel forward modeling of 40 JWST/NIRSpec LRDs, we test these models and derive conditional Paschen diagnostics. Clumping cannot lower $4π$-averaged core escape at fixed mean optical depth, while tested off-axis cavities trade Rayleigh polarization against excessive thermal widths. Co-spatial $n=2$ H$α$ trapping broadens H$α$ past H$β$ unless the cascade screen is decoupled from the scattering core. Population width-equivalent-width statistics reject cocoons driven solely by optical-depth and temperature scatter at fixed intrinsic line-to-continuum ratio ($p=0.0002$). Viable cocoons require an independent equivalent-width parameter and restrict conditional $τ\\_{\\rm es}$ scatter to $\\le 0.07$ dex for pure-$τ\\_{\\rm es}$ variation, or $\\le 0.12$ dex with compensating $T\\_e$ scatter. Once regulated, ionized cocoons and virial funnels fit Balmer wings equally well at the family level. Near- infrared Paschen lines break this degeneracy: continuum- dominated ionized H I cocoons predict narrow, attenuated Pa$α$ with Pa$α$/H$α$ width ratios $\\simeq 0.7$-$0.8$ (largely censored in the free-free limit), whereas centrally stratified virial funnels yield unattenuated ratios near $1.1$ and single- pass screens give unity ratios with boosted flux. We also quantify shifts from outer-weighted virial emission, cool H$^-$ opacity, and repeated screen resonance.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Wang}, Haoyu')]",
+      "relevance_score": 9.2,
+      "justification": "This paper is highly relevant to LRD research because it directly targets broad Balmer line formation, black hole mass inference, and Paschen diagnostics in 40 JWST/NIRSpec LRDs. Its radiative-transfer and forward-modeling approach is technically strong and addresses a central interpretive debate in the field.",
+      "key_factors": [
+        "Direct LRD focus",
+        "40 JWST/NIRSpec LRDs",
+        "Broad Balmer line degeneracies",
+        "Paschen diagnostics",
+        "3D radiative transfer modeling",
+        "Black hole mass implications"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is explicitly centered on little red dots, their broad Balmer lines, and the implications for black hole mass estimates. The primary sample consists of 40 JWST/NIRSpec LRDs, making LRD science the central subject."
+        },
+        "observational_techniques": {
+          "score": 9.5,
+          "reasoning": "It uses JWST/NIRSpec spectroscopy, native-pixel forward modeling, and derives near-infrared Paschen diagnostics directly relevant to current and future LRD observations."
+        },
+        "physical_properties": {
+          "score": 9.0,
+          "reasoning": "The paper investigates key physical mechanisms in LRDs, including electron scattering, ionized cocoons, virial funnels, Balmer decrements, and broad-line broadening, all tied to black hole mass inference."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "It addresses a central LRD debate—whether broad Balmer lines imply overmassive black holes or alternative broadening mechanisms—and provides testable Paschen diagnostics likely to influence follow-up studies."
+        },
+        "methodological_rigor": {
+          "score": 9.0,
+          "reasoning": "The analysis combines 3D radiative transfer, multilevel hydrogen transport, population statistics, and conditional scatter constraints, giving a rigorous modeling framework for LRD line formation."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -14767,6 +14808,46 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261209829M",
+      "title": "{Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines}",
+      "abstract": "{The broad Balmer emission lines (\\textbackslash(\\textbackslashtext\\{FWHM\\} \\textbackslashsim 100 0\\textbackslashtext\\{--\\}3000\\textbackslash;\\{\\textbackslashrm km\\textbackslash;s\\^\\{-1\\}\\}\\textbackslash)) of JWST's ``Little Red Dots'' (LRDs) are widely attributed to thermal electron (Thomson) scattering in dense gas envelopes around accreting black holes. We systematically compare three basic scattering geometries---backlit, reflection, and intrinsic formation---and show that each exhibits distinct spectral signatures and observational challenges. \\textbackslashtextbf\\{(1)\\}\\raisebox{- 0.5ex}\\textasciitildeBacklit: a narrow line, transmitted through an external scattering screen, acquires an exponential profile \\textbackslash(e\\^\\{-|v|/w\\}\\textbackslash) with a width \\textba ckslash(w\\textbackslashsim0.8{\\ensuremath{\\tau}}v\\_e\\textbacksla sh) (where \\textbackslash(v\\_e\\textbackslash) is the electron thermal speed and \\textbackslash({\\ensuremath{\\tau}}\\textbackslash) is the scattering optical depth); matching observed LRD widths requires fine-tuning the optical depth to \\textbackslash( 1 \\textbackslashlesssim {\\ensuremath{\\tau}}\\textbackslashlesssim 3 \\textbackslash). \\textbackslashtextbf\\{(2)\\}\\raisebox{-0.5ex}\\te xtasciitildeReflection off an optically thick scattering medium avoids the fine-tuning of \\textbackslash({\\ensuremath{\\tau}}\\textbackslash), producing FWHMs of \\textbackslash(\\textbackslashsim 3 v\\_e\\textbackslash) with \\textbackslash(v\\^\\{-2\\}\\textbackslash) wings, and potentially imprinting strong, frequency-dependent linear polarization. In both extrinsic geometries (backlit and reflection), the source must be intrinsically X-ray weak, identical profiles are predicted across all hydrogen transitions (at odds with some observations), and wing symmetry is hard to reconcile with observed outflow velocities. \\textbackslashtextbf \\{(3)\\}\\raisebox{-0.5ex}\\textasciitildeIntrinsic line formation within an optically thick photosphere produces FWHMs of a few \\textbackslash(v\\_e\\textbackslash) in a broken power-law profile rather than an exponential, naturally preserves wing symmetry in outflows, allows transition-dependent line shapes, and completely obscures internal X-rays. Thus, current observations which find a limited range of line widths, wing symmetry, profile differences across hydrogen transitions in the same LRD, and X-ray non-detections favor the geometry of intrinsic line formation.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Modelevsky}, Elisha'), Person(\"{Sari}, Re'em\"), Person('{Quataert}, Eliot')]",
+      "relevance_score": 8.3,
+      "justification": "This paper is highly relevant to LRD research because it directly targets the origin of the broad Balmer lines and compares competing scattering geometries against key observables such as line widths, profile symmetry, X-ray weakness, and polarization. It is a focused theoretical/modeling contribution rather than a new observational study, which moderates the score slightly.",
+      "key_factors": [
+        "Direct LRD geometry focus",
+        "Broad Balmer line scattering models",
+        "Predictions for line profiles and polarization",
+        "Tests using X-ray weakness and outflow symmetry",
+        "No new JWST data or sample analysis"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is entirely dedicated to Little Red Dots, specifically constraining the geometry responsible for their broad Balmer emission lines. It directly addresses a central open question in LRD research."
+        },
+        "observational_techniques": {
+          "score": 6.5,
+          "reasoning": "The study connects model predictions to observed LRD line widths, wing symmetry, transition-dependent profiles, X-ray non-detections, and polarization. However, it does not present new JWST observations or introduce a novel observational technique; it is primarily a theoretical interpretation of existing observables."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper provides detailed physical predictions for scattering geometries, including exponential and power-law line profiles, FWHM scales, optical-depth requirements, X-ray obscuration, polarization signatures, and outflow symmetry. These are highly relevant to interpreting LRD physical conditions."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "The work has strong potential to discriminate among competing LRD emission-line models and influence how JWST spectra are interpreted. Its impact is somewhat limited by being a theoretical/modeling study rather than a new observational analysis."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The abstract describes a systematic comparison of three scattering geometries with distinct spectral signatures and observational challenges. The approach appears analytically rigorous, though the abstract does not demonstrate sample-level statistical validation or new data analysis."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026ApJ...998L...4S",
       "title": "{Evolutionary Tracks and Spectral Properties of Quasi-stars and Their Correlation with Little Red Dots}",
       "abstract": "{JWST has revealed a population of red, compact, high-redshift (z {\\ensuremath{\\sim}} 3─10) objects referred to as ``Little Red Dots'' (LRDs). These objects exhibit unusual spectral features reminiscent of stellar spectra with blackbody-like spectral energy distributions, large hydrogen Balmer breaks, Balmer line absorption, and classical stellar absorption features such as calcium H\\&K and the calcium triplet. Following the recent suggestion that these may be actively accreting direct-collapse black holes in the process of assembly, i.e., quasi-stars, we present evolutionary models of quasi-stars using our recently released, publicly available MESA-QUEST modeling framework. We compute a grid of models spanning a range of black hole masses and predict the luminosities, temperatures, surface gravities, and lifetimes of these objects. We find that these models lie along a Hayashi track once they hit their ``late stage,'' which constitutes the majority of their lives ({\\ensuremath{\\sim}}20 Myr). We present scaling relations for estimating the mass of a quasi-star as a function of the bolometric luminosity, as well as the bolometric luminosity as a function of the effective temperature for the Hayashi track. The short lifetimes in tandem with the observed number density of LRDs imply the possibility that every supermassive black hole detected at these epochs was once a quasi-star. We compare synthetic spectra of our quasi- star models to observations of LRDs, and show that these models are broadly capable of reproducing the continuum spectra of observed LRDs. These results indicate that quasi-stars are promising candidates for the origin of supermassive black holes via direct collapse in the early Universe.}",
@@ -16088,6 +16169,47 @@
         "methodological_rigor": {
           "score": 6.5,
           "reasoning": "The abstract outlines a coherent and testable scenario with clear predictions, but it does not provide quantitative modeling, simulation details, or observational tests. Full methodological rigor cannot be assessed from the abstract alone."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261208195N",
+      "title": "{Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars}",
+      "abstract": "{One of the most surprising discoveries by the James Webb Space Telescope to date are the 'Little Red Dots' (LRDs), an abundant population of bright compact galaxies at $z >$ 4 with unusual V-shaped spectra and little or no X-ray emission. High N/O abundance ratios have now been discovered in some LRDs such as C3PO-46403, GN-2, GN-2004, and COLA1. Recent success in explaining supersolar nitrogen abundances in other high-redshift galaxies such as GN-z11, CEERS 1019 and GS 3073 with supermassive primordial stars (SMSs) raises the question if they too may be the origin of the nitrogen excesses in LRDs. Here we show with a comprehensive collation of 1083 stellar elemental yields from the literature that the high N/O ratios in C3PO-46403, GN-2, GN-2004, and COLA1 can only have come from SMSs with masses $>$ 500 \\textbackslashMs, not asymptotic giant branch (AGB) stars, Wolf-Rayet (WR) stars, or classical massive stars, regardless of IMF. This result firmly establishes at least some LRDs to be sites of SMS formation in the primordial Universe. Our extensive library of stellar abundance yields can be used as a 'Rosetta Stone' to decipher the nature of stellar populations in high- redshift galaxies from their spectra in future studies.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Nandal}, Devesh'), Person('{Whalen}, Daniel J.'), Person('{Latif}, Muhammad A.'), Person('{Torralba}, Alberto'), Person('{Bauer}, Franz E.'), Person('{Chilingarian}, Igor V.'), Person('{Chisholm}, John'), Person('{Loeb}, Abraham')]",
+      "relevance_score": 8.2,
+      "justification": "This paper is highly relevant to LRD research because it directly interprets the unusual N/O ratios in several LRDs as evidence for supermassive star formation. Its main strengths are the clear LRD focus and potentially high scientific impact, while its limitations are the reliance on literature abundances and a small sample of four objects.",
+      "key_factors": [
+        "Directly addresses N/O abundances in named LRDs",
+        "Proposes supermassive stars as origin of LRD nitrogen excess",
+        "Compiles 1083 stellar elemental yields",
+        "Rules out AGB, Wolf-Rayet, and classical massive stars",
+        "Small sample of four LRDs",
+        "Model-dependent interpretation"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper's central claim directly concerns Little Red Dots, specifically explaining the enhanced N/O ratios observed in C3PO-46403, GN-2, GN-2004, and COLA1. It explicitly connects LRD abundance patterns to supermassive star formation, making LRDs the primary subject rather than a peripheral application."
+        },
+        "observational_techniques": {
+          "score": 6.0,
+          "reasoning": "The work is not a new observational study; it relies on previously measured N/O abundances and a literature compilation of 1083 stellar elemental yields. While the spectroscopic abundance diagnostics are relevant to LRD research, the paper does not develop or apply new observational techniques."
+        },
+        "physical_properties": {
+          "score": 8.0,
+          "reasoning": "The paper addresses key physical properties of LRDs, namely chemical abundance ratios and the nature of their stellar populations, and argues for a supermassive star origin. It does not broadly address other important LRD properties such as black hole masses, morphology, variability, or X-ray weakness."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "If correct, the result has major implications for understanding LRDs and early supermassive star formation, and it provides a reusable yield library for future high-redshift spectral interpretation. The impact is somewhat limited by the small sample of four LRDs and the model-dependent nature of the conclusion."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The comprehensive collation of 1083 stellar yields and the IMF-independent comparison against AGB, Wolf-Rayet, and classical massive-star models is a strong approach. However, the conclusion depends on literature yields and abundance measurements, with remaining uncertainties in stellar models and no new independent observational validation."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -21184,6 +21306,48 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261211943D",
+      "title": "{Little red dots and N/O rich AGN: the concomitant evolution of a surrounding Nuclear Star Cluster and its AGB stellar winds and dust}",
+      "abstract": "{Signatures of extreme proton-capture processing in the spectra of high-z systems evoke processing sites similar to those acting during the formation of the second population stars in galactic globular clusters (GC). A high N/O traces these reactions in some galaxies at high redshift and in a fraction of little red dots (LRD), but the recent detection of an Al - Mg anti correlation in four very low metallicity LRDs at z about 7, if confirmed, provides stronger evidence of the connection with nucleosynthesis sites alike those in forming GC. We show that these anomalous abundances are consistent with the nucleosynthesis in the envelopes of massive asymptotic giant branch (AGB) stars at [Fe/H] about -2.5. The coevolution of a nuclear star cluster (NSC) with its central accreting supermassive black hole (SMBH) predicts that these systems collect N-rich gas, processed by hot bottom burning, lost in low velocity winds by the AGB stars of the NSC. This simple scenario helps to identify the source of both the neutral gas and dust necessary to reproduce the spectral shape in models in which LRDs trace a phase of accreting SMBH evolution seen through an equatorial neutral dense gas and dust structure. The evolution of the carbon abundance in the composition of the AGB ejecta in evolving NSC systems may be the key element of the end of the LRDs stage, fixing its whole timescales to about 300 Myr from the last star formation burst.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person(\"{D'Antona}, F.\"), Person(\"{Dell'Agli}, F.\"), Person('{Ventura}, P.'), Person('{Maiolino}, R.'), Person('{Gilli}, R.'), Person('{Calura}, F.'), Person('{Ji}, X.'), Person('{Milone}, A. P.'), Person('{Tailo}, M.'), Person('{Vesperini}, E.'), Person('{Marino}, A. F.')]",
+      "relevance_score": 7.5,
+      "justification": "This paper is highly relevant to LRD research because it directly interprets LRD abundance anomalies and proposes a physical connection between AGB nucleosynthesis in a nuclear star cluster, SMBH accretion, and the gas/dust structure producing the LRD spectral shape. Its score is tempered by its primarily theoretical and somewhat speculative nature, with limited new observational or methodological content.",
+      "key_factors": [
+        "Direct LRD focus",
+        "N/O and Al-Mg abundance interpretation",
+        "AGB nucleosynthesis in nuclear star clusters",
+        "SMBH-NSC coevolution scenario",
+        "Gas and dust origin for LRD spectral shape",
+        "~300 Myr LRD lifetime prediction",
+        "Speculative and needs confirmation"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper is explicitly centered on Little Red Dots, their N/O-rich abundance patterns, possible Al-Mg anti-correlations, and the origin of their gas/dust and characteristic timescales. It directly addresses the nature and evolution of LRDs rather than treating them as a peripheral comparison sample."
+        },
+        "observational_techniques": {
+          "score": 5.5,
+          "reasoning": "The work is primarily theoretical/interpretive and does not present new observational data or a novel JWST analysis technique. It relies on existing spectral abundance detections, especially N/O and the tentative Al-Mg anti-correlation in four z~7 LRDs, so its relevance to observational methods is moderate."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper provides a detailed physical scenario linking LRD abundance anomalies to massive AGB nucleosynthesis at low metallicity, nuclear star cluster evolution, SMBH accretion, N-rich gas, dust, and a ~300 Myr timescale. These are central physical properties for understanding LRDs."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "The proposed NSC-AGB wind scenario is potentially important for unifying LRD abundance patterns with their gas/dust properties and lifetimes. However, the impact is somewhat limited by its speculative nature and dependence on confirmation of the Al-Mg anti-correlation in very low-metallicity LRDs."
+        },
+        "methodological_rigor": {
+          "score": 6.5,
+          "reasoning": "The paper outlines a simple, physically motivated scenario and connects it to observed abundance patterns, but the abstract does not indicate a fully quantitative model, statistical analysis, or extensive confrontation with independent LRD datasets. The argument is plausible but requires further testing."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260512141M",
       "title": "{Non-LTE atmosphere models of very luminous sources and their applicability to Little Red Dots, quasi-stars, and similar objects}",
       "abstract": "{We investigate whether atmosphere models traditionally used for massive stars with strong winds can produce synthetic spectra morphologically similar to those of Little Red Dots (LRDs). We compute atmosphere models and synthetic spectra with the code CMFGEN. The models assume a thermalized radiation field at the inner boundary, parameterized by a temperature varying between 5000 and 12000\\raisebox{-0.5ex}\\textasciitildeK. We adopt a typical luminosity of 1e10 Lsun. The models are spherical, assume an expanding atmosphere, and are computed under non-LTE conditions and for several metallicities. The spectral energy distribution (SED) is different from a blackbody, with a blue optical spectrum. Broad hydrogen emission lines are produced, their wings being formed by electron scattering. The SED near the Balmer and Paschen limit is rather continuous. A Balmer break is predicted for the coolest temperature models provided the wind density is reduced. The SED and Balmer decrement of most LRDs is reproduced by the models, provided they are dust- attenuated with Av\\raisebox{-0.5ex}\\textasciitilde1.9-2.7. Assuming the absorbed luminosity is re-radiated in the infrared, the energy output at these wavelengths is consistent with observational constraints. The models predict FeII, oxygen and calcium lines. OI lines at 8446 A and 1.129 um are produced mostly by Lybeta fluorescence. The strength of emission lines from metals depends on input temperature, metallicity, and details of the radiative transfer models. CMFGEN atmosphere models predict a large number of spectral properties observed in many LRDs. They struggle to simultaneously produce a genuine Balmer break and strong emission lines. Whether they are more relevant or not to explain LRDs' spectra compared to alternative models is unclear, leaving open the question of the physical conditions in LRDs.}",
@@ -23625,6 +23789,46 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261213562I",
+      "title": "{Excluding not-quite-primordial black holes as seeds of Little Red Dots}",
+      "abstract": "{It has recently been proposed that the Little Red Dots (LRDs) seen by JWST could originate from not-quite-primordial black holes (NQPBHs) formed at $zrsim200$ in the halos of an enhanced small- scale curvature spectrum. Going beyond some simplifying assumptions of the original proposal, we show that placing a black hole in most LRD hosts requires an enhancement that exceeds the bounds from early reionisation and ultrafaint-dwarf heating. Only a very narrow log-normal peak is close to the bounds, while the broader broken power laws typical of enhanced spectra are firmly excluded.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Iovino}, Antonio J.'), Person('{Perna}, Gabriele'), Person('{Urrutia}, Juan')]",
+      "relevance_score": 6.1,
+      "justification": "The paper is directly relevant to LRD origins because it tests and largely excludes a proposed not-quite-primordial black hole seeding scenario. However, it is purely theoretical, uses no JWST observations, and does not analyze LRD observables, which limits its practical relevance for observational LRD research.",
+      "key_factors": [
+        "Directly tests a proposed LRD origin scenario",
+        "Theoretical constraints from reionization and ultrafaint-dwarf heating",
+        "No new observations or LRD spectral/observable analysis",
+        "Rules out broad NQPBH parameter space",
+        "Narrow log-normal peak remains close to bounds"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 8.0,
+          "reasoning": "The paper directly addresses a proposed origin scenario for Little Red Dots, testing whether not-quite-primordial black holes can seed LRDs. This is a core LRD theory question, though it focuses on one specific seed model rather than the broader LRD population."
+        },
+        "observational_techniques": {
+          "score": 2.5,
+          "reasoning": "The work is theoretical and does not present or analyze JWST observations, spectra, or photometry of LRDs. Its constraints come from early reionization and ultrafaint-dwarf heating bounds rather than observational LRD techniques."
+        },
+        "physical_properties": {
+          "score": 5.5,
+          "reasoning": "It discusses black hole seed formation, host halos, small-scale curvature spectra, and astrophysical bounds relevant to LRD physical origins. However, it does not characterize LRD observables such as colors, sizes, spectral shapes, or BH masses."
+        },
+        "scientific_impact": {
+          "score": 6.5,
+          "reasoning": "The paper is useful for narrowing the LRD origin debate by excluding broad broken-power-law enhanced curvature spectra for NQPBH seeding. Its impact is moderate because it rules out a specific scenario rather than establishing the dominant LRD origin."
+        },
+        "methodological_rigor": {
+          "score": 7.0,
+          "reasoning": "The abstract indicates a theoretical analysis that goes beyond simplifying assumptions of the original proposal and applies independent astrophysical bounds. The approach appears rigorous, though the abstract provides limited methodological detail."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260823498Z",
       "title": "{The Road to Normalcy: Environment-Driven Evolutionary Pathways for Primordial Black Holes}",
       "abstract": "{We investigate how cosmological environment regulates the evolution of primordial black hole (PBH) seeds in the early universe using a suite of hydrodynamical simulations. Unlike traditional seeding channels, PBHs provide early BH seeds without the need of special conditions for gas collapse/fragmentation that favor overdense regions, thus covering diverse large-scale environments. We find that PBHs follow distinct evolutionary pathways depending on the gas supply and halo assembly history. In underdense regions, limited inflow suppresses both accretion and star formation, producing faint, metal-poor systems, while in overdense environments, sustained gas inflow drives rapid BH growth and the formation of compact, centrally concentrated stellar components. These differences lead to large variations in BH-to-stellar mass ratio, metallicity, and morphology, collectively bracketing a range of possible evolutionary pathways for PBH-seeded systems. We show that compact, BH- dominated sources resembling recently observed Little Red Dots naturally arise as one phase within these evolutionary pathways before evolving into more extended galaxy--AGN systems. Our results suggest that both the initial seed properties and cosmological environment jointly shape early BH--galaxy co- evolution, while subsequent environmental regulation can erase the memory of the initial seeding channel.}",
@@ -25584,10 +25788,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.035433070866148,
+    "average_score": 8.034062500000006,
     "median_score": 8.4,
-    "high_relevance_count": 565,
-    "moderate_relevance_count": 47,
+    "high_relevance_count": 569,
+    "moderate_relevance_count": 48,
     "low_relevance_count": 23
   }
 }
