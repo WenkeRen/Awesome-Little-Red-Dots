@@ -2,7 +2,7 @@
 NOTEBOOKLM PAPER LIST
 ================================================================================
 
-Generated: 2026-12-11T06:23:31.253147
+Generated: 2026-12-12T06:20:55.642278
 Total papers: 250
   - LRD papers: 200
   - Kick_off papers: 50

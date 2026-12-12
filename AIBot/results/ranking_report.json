@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T06:23:27.639171",
-  "total_papers": 640,
-  "successfully_scored": 640,
+  "generated_at": "2026-12-12T06:20:53.497968",
+  "total_papers": 642,
+  "successfully_scored": 642,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -14289,6 +14289,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261215003A",
+      "title": "{Nuclear X-ray--Balmer coupling and parsec-scale radio decoupling in local little red dot analogs}",
+      "abstract": "{Little red dots (LRDs) discovered by the James Webb Space Telescope may trace early black hole growth shrouded by dense gas, yet most remain undetected in X-rays and radio. Using 44 local analogs, nine with pointed X-ray observations, we probe nuclear gas and outflows from the $10^{-5}$ pc corona and $10^{-2}$ pc broad- line region (BLR) to $>1$ pc radio plasma. Across seven analogs with broad-line Balmer decrement constraints, rest-frame 2--10 keV output relative to expectation drops from a 0.33 dex excess to a $\\ge 2.28$ dex deficit as the decrement rises, matching the Balmer-break trend. Radio efficiency shows no monotonic trend with Balmer diagnostics or X-ray weakness. Instead, the moderately obscured, X-ray-weak J0923+4157 and J1200+3312 are the most radio-efficient of eight detections, consistent with compact free--free absorption, parsec-scale breakout, and fading. Their rest-frame 190 MHz emitters exceed 1 pc in radius, persist for decades in J0923+4157, and carry minimum leptonic energies of $(1\\text{--}7)\\times 10^{51}$ erg, comparable to or exceeding BLR gas binding energy. These sizes, lifetimes, and energies require either non-spherical or patchy covering (leaving an escape path away from the X-ray sight line), or continual rebuilding of a closed shell on dynamical timescales, implying super-Eddington mass supply in J0923+4157 and either circulating flows or 1--2 dex revisions to nominal $L\\_{\\rm bol}$ or $M\\_{\\rm BH}$ in sub-Eddington J1200+3312. Radio-undetected analogs remain compatible with envelope confinement.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{An}, Tao'), Person('{Chen}, Shi-Jiang')]",
+      "relevance_score": 8.4,
+      "justification": "This paper is highly relevant to LRD research because it uses local analogs to test the X-ray and radio weakness that defines many LRDs, tying Balmer decrements, obscuration, and parsec-scale radio properties to black hole growth scenarios. The multiwavelength approach is directly useful for interpreting JWST LRD populations, though the local analog sample and small key subsamples prevent it from being a core high-redshift LRD study.",
+      "key_factors": [
+        "Local LRD analogs",
+        "X-ray weakness",
+        "Radio emission and efficiency",
+        "Balmer decrement and broad lines",
+        "Obscuration and covering geometry",
+        "Super-Eddington accretion constraints"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 8.5,
+          "reasoning": "The paper is explicitly framed around local little red dot analogs and directly addresses the central LRD puzzle of X-ray and radio weakness. It does not analyze high-redshift JWST LRDs directly, but the analog approach is highly relevant to interpreting LRD demographics and physical nature."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The study combines pointed X-ray observations, rest-frame 190 MHz radio data, broad-line Balmer decrement constraints, and multiwavelength diagnostics. These are directly applicable to LRD follow-up and to testing AGN versus starburst scenarios, though the sample is local rather than high-redshift."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper probes obscuration, corona/BLR/radio-plasma coupling, covering geometry, radio efficiency, and Eddington-related accretion constraints. These properties are central to understanding why LRDs are X-ray and radio faint and whether they host obscured black hole growth."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "The results provide a useful local benchmark for LRD X-ray weakness, radio nondetections, and possible free-free absorption or patchy covering. Impact is somewhat limited by the analog nature and modest number of objects with the key X-ray and Balmer constraints."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The analysis uses a reasonably sized sample of 44 local analogs with focused X-ray and radio follow-up, but several conclusions rest on seven to nine objects and on model-dependent inferences about covering geometry, lifetimes, and energetics."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260117416S",
       "title": "{The rest ultraviolet to infrared spectral energy distributions of heavily reddened quasars are ``V-shaped'' and hot-dust poor}",
       "abstract": "{We present a rest-ultraviolet to infrared spectral energy distribution (SED) analysis of 63 heavily reddened quasars (HRQs) at redshifts z=0.7-2.7 and with dust extinctions E(B-V)=0.4-1.8. Our analysis demonstrates that SEDs with red optical and blue UV continua are very common in HRQs, with more than 82 per cent of the sample showing a UV-excess relative to the reddened quasar continuum. We model the SEDs by combining a reddened quasar and an unobscured scattered light component, though contributions from a star-forming host galaxy cannot be ruled out. The average scattering fraction is small (0.3 per cent). Higher scattering fractions are ruled out by the (i-K)=2.5 colour-cut used to select HRQs which pre-dates the discovery of the JWST ``Little Red Dot'' (LRD) population. Hence, LRDs generally have bluer UV continua. Nevertheless, four HRQs satisfy the LRD UV/optical continuum slope selections and are therefore massive, cosmic noon analogues of LRDs. Analysis of the near-infrared SEDs of HRQs reveals a deficit of hot dust relative to blue quasars, similar to what is observed in LRDs. This suggests HRQs trace a phase where strong AGN feedback processes eject dust from the inner torus. The UV scattering fraction of HRQs is weakly correlated with the amount of hot dust emission and anti- correlated with the line-of-sight extinction, E(B-V). This is consistent with the hot dust acting as the scattering medium, and the line-of-sight extinction being dominated by dust on interstellar medium scales in the host galaxy.}",
@@ -22950,6 +22991,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261215183L",
+      "title": "{The 1.4 {\\ensuremath{\\mu}}m Absorption Feature in X-ray-selected AGN and LRDs: Establishing a Stellar-population Baseline}",
+      "abstract": "{We search for the broad rest-frame 1.4 {\\ensuremath{\\mu}}m absorption feature, ascribed to water, CN, and other molecular transitions, in a JWST/NIRSpec PRISM sample of 126 X-ray-selected Active Galactic Nucleus (AGN) at 0.3 < z < 2.3. The measured Equivalent Widths (EWs) span a broad range (-20 < W1.4 < 90{\\r{A}}) and correlate strongly with Dn4000, with a median EW reaching W1.4 \\raisebox{-0.5ex}\\textasciitilde 60--70 {\\r{A}} among sources with the strongest optical breaks. Simple stellar-population (SSP) models are sufficient to reproduce both the characteristic absorption strength and the broad spectral profile observed in the X-ray-selected sample. We further compare the X-ray-selected sample with a set of quiescent galaxies. These stellar-dominated systems exhibit similar absorption strengths and spectral shapes, supporting a predominant stellar origin for the feature and establishing an empirical characteristic value of W1.4 \\raisebox{-0.5ex}\\textasciitilde 60--70 {\\r{A}}. We apply the same measurement to five published intermediate redshift Little Red Dots (LRDs) with rest-frame coverage of the 1.4 {\\ensuremath{\\mu}}m feature. Three of them show no significant absorption feature. The remaining two LRDs appear affected by instrumental artifacts or systematics from data reduction. Based on the X-ray AGN, SSP, and quiescent galaxies, we conclude that the 1.4 {\\ensuremath{\\mu}}m absorption is a feature predominantly associated with evolved stellar populations in X-ray AGN hosts, providing insights into the evolutionary stage of these AGN. Current LRD spectra do not provide robust evidence for absorption that requires an additional exceptionally cool envelope, beyond ordinary stellar populations or a standard AGN continuum.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Liu}, Yixiao'), Person('{Maiolino}, Roberto'), Person('{Dai}, Y. Sophia'), Person('{Rinaldi}, Pierluigi'), Person('{Dahmer-Hahn}, L. G.'), Person('{Maraston}, Claudia'), Person('{Duan}, Qiao'), Person('{Huang}, Jia-Sheng')]",
+      "relevance_score": 7.0,
+      "justification": "This paper is moderately to highly relevant to LRD research because it establishes an empirical baseline for the 1.4 μm absorption feature and tests whether LRDs require unusually cool envelopes beyond ordinary stellar populations or AGN continua. Its main limitation for LRD relevance is that LRDs are a small secondary sample of five published objects, with no robust new LRD detection.",
+      "key_factors": [
+        "JWST/NIRSpec PRISM spectroscopy",
+        "126 X-ray-selected AGN baseline",
+        "Rest-frame 1.4 μm absorption feature",
+        "Five published LRDs reanalyzed",
+        "Tests cool-envelope interpretation in LRDs",
+        "SSP models and quiescent-galaxy comparison"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 6.0,
+          "reasoning": "LRDs are a secondary component of the paper: the main sample is 126 X-ray-selected AGN, while only five published LRDs are reanalyzed for the 1.4 μm absorption feature. The work directly informs LRD interpretation but is not a dedicated LRD survey or discovery paper."
+        },
+        "observational_techniques": {
+          "score": 8.0,
+          "reasoning": "The study uses JWST/NIRSpec PRISM spectroscopy and applies a consistent equivalent-width measurement to X-ray AGN, quiescent galaxies, and published LRDs. This is highly relevant to LRD spectral analyses, though the LRD data are archival and limited to five objects."
+        },
+        "physical_properties": {
+          "score": 7.0,
+          "reasoning": "The paper addresses the origin of the rest-frame 1.4 μm absorption feature, testing stellar-population versus exceptionally cool envelope interpretations and discussing AGN continuum and evolved stellar populations in LRD contexts."
+        },
+        "scientific_impact": {
+          "score": 7.0,
+          "reasoning": "It provides an empirical stellar-population baseline and cautions that current LRD spectra do not robustly require an exotic cool envelope. This is useful for the LRD debate, but the impact is moderated by the small LRD sample and nondetections or artifacts in the available spectra."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The methodology is strengthened by a large X-ray AGN sample, SSP model comparison, and quiescent-galaxy controls. However, the LRD application is based on only five published objects, two of which appear affected by systematics, so LRD-specific conclusions are necessarily cautious."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2024NatRP...6..713C",
       "title": "{JWST sees little red dots}",
       "abstract": "{With its capability to observe faint objects from the distant past, JWST is discovering objects that were thought to be rare; for example, compact objects that appear as little red dots are more than they seem.}",
@@ -25788,9 +25870,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.034062500000006,
+    "average_score": 8.033021806853585,
     "median_score": 8.4,
-    "high_relevance_count": 569,
+    "high_relevance_count": 571,
     "moderate_relevance_count": 48,
     "low_relevance_count": 23
   }
