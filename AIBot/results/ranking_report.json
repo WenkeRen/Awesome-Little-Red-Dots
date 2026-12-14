@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T06:20:53.497968",
-  "total_papers": 642,
-  "successfully_scored": 642,
+  "generated_at": "2026-12-14T06:46:30.079413",
+  "total_papers": 648,
+  "successfully_scored": 648,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -80,6 +80,47 @@
         "methodological_rigor": {
           "score": 9.0,
           "reasoning": "The study is based on a large sample of 146 LRDs with empirical correlations and clear selection criteria. The abstract does not detail uncertainties or completeness, but the systematic construction and multiple cross-checks indicate strong methodological rigor."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026A&A...716A..31S",
+      "title": "{Inside the cocoon: A comprehensive explanation of the spectra of little red dots}",
+      "abstract": "{The James Webb Space Telescope (JWST) has revealed a new population of compact galaxies, the `little red dots' (LRDs), whose nature remains unclear. We assemble grating spectra for 53 LRD-like objects and use self-consistent radiative-transfer calculations to show that a supermassive black hole embedded in a dense gas cocoon reproduces the spectra in detail, without requiring a stellar-like photosphere. The near-symmetric, electron- scattering-broadened emission line-shapes can be reproduced by cocoons with comparable inflowing and outflowing mass-fluxes. The same cocoon structure also simultaneously accounts for the continuum shapes, H and He line equivalent widths, and absorption features, and predicts metal-line absorption, X-ray weakness, and muted variability. We predict correlations should exist between Balmer break strength, Balmer line absorption, and scattering line width, and confirm their presence in the observed sample. Typical LRDs have black holes of order {}10$^{6}$ M$\\_{{\\ensuremath{\\odot}}}$ inside ionised cocoons of tens of M$\\_{{\\ensuremath{\\odot}}}$, likely fed by a much larger cold-gas reservoir.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Sneppen}, A.'), Person('{Watson}, D.'), Person('{Matthews}, J. H.'), Person('{Nikopoulos}, G.'), Person('{Allen}, N.'), Person('{Brammer}, G.'), Person('{Damgaard}, R.'), Person('{Heintz}, K. E.'), Person('{Knigge}, C.'), Person('{Long}, K. S.'), Person('{Rusakov}, V.'), Person('{Sim}, S. A.'), Person('{Witstok}, J.')]",
+      "relevance_score": 9.6,
+      "justification": "This paper is highly relevant to LRD research because it directly models the spectra of 53 LRD-like objects and proposes a comprehensive physical explanation involving a supermassive black hole inside a dense gas cocoon. It combines a large spectral sample, radiative-transfer modeling, physical property estimates, and confirmed testable predictions, making it central to current LRD debates.",
+      "key_factors": [
+        "Dedicated LRD spectral modeling",
+        "Sample of 53 LRD-like objects",
+        "Self-consistent radiative-transfer cocoon model",
+        "Supermassive black hole mass estimates (~10^6 Msun)",
+        "Confirmed predicted correlations",
+        "Addresses AGN versus stellar-photosphere debate"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is entirely dedicated to explaining the nature and spectra of little red dots, using a sample of 53 LRD-like objects. Its central goal is to resolve the physical origin of the LRD population."
+        },
+        "observational_techniques": {
+          "score": 9.5,
+          "reasoning": "The study assembles grating spectra for 53 LRD-like objects and compares model predictions with observed line shapes, equivalent widths, continuum shapes, absorption features, and correlations. This is a substantial observational sample for LRD spectral analysis."
+        },
+        "physical_properties": {
+          "score": 9.5,
+          "reasoning": "The paper derives key LRD physical properties, including black hole masses of order 10^6 solar masses, dense ionized gas cocoons, inflowing/outflowing mass fluxes, Balmer breaks, Balmer absorption, and predictions for X-ray weakness and muted variability."
+        },
+        "scientific_impact": {
+          "score": 9.5,
+          "reasoning": "It offers a comprehensive and potentially unifying explanation for LRD spectra without invoking a stellar-like photosphere, directly addressing a major open debate in high-redshift galaxy and black hole evolution."
+        },
+        "methodological_rigor": {
+          "score": 9.0,
+          "reasoning": "The analysis uses self-consistent radiative-transfer calculations, a large spectral sample, and confirms several model-predicted correlations in the observed data. The abstract does not provide full methodological details, but the approach is strong and well motivated."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -9160,6 +9201,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2027MNRAS.554g2131J",
+      "title": "{An (in)complete NIRSpec census of Balmer absorption in Type 1 AGN - radiation-driven outflows in little red dots, quasars, and variable stars}",
+      "abstract": "{A notable achievement of the first generation of James Webb Space Telescope (JWST) surveys was the discovery of an abundance of faint high-redshift () broad-line active galactic nuclei (AGNs) in the erg s regime, previously only accessible at . The high prevalence of absorption features in their broad hydrogen lines is one of the peculiarities of a significant fraction of this new population. In this paper, we conduct a broad census of Balmer absorption in a sample of 47 Type-1 AGN spanning . Accounting for incompleteness of JWST spectroscopic data, we estimate that per cent of little red dots (LRDs) have absorption in H, while the incidence rate is per cent (at 2) in little blue dots. Additionally, R1000 JWST/NIRSpec data are strongly resolution limited, implying an inability to disentangle Doppler broadening in the absorption from optical depth effects. This is alleviated with R2700 observations, although some degeneracies remain. We find a significant correlation between the velocity of the Balmer absorption and the [O III]5007 narrow-line luminosity, suggesting a common driving mechanism. We do not find any other significant correlations (and do not confirm previously claimed correlations) between Balmer absorption and other spectral properties of LRDs (except for the expected correlation between H and H absorption velocities). Comparing LRDs, quasars, and stellar H absorbers, we establish that absorption in both LRDs and broad absorption line quasars is consistent with radiatively driven outflows, echoing the physics of variable stars yet occurring at vastly different scales.}",
+      "existing_tags": "",
+      "year": "2027",
+      "authors": "[Person('{Juod{\\\\v{z}}balis}, Ignas'), Person('{Ji}, Xihan'), Person(\"{D'Eugenio}, Francesco\"), Person('{Scholtz}, Jan'), Person('{Maiolino}, Roberto'), Person('{Stoffers}, Amanda'), Person('{Geris}, Sophia'), Person('{Marconi}, Alessandro'), Person('{Bertola}, Elena'), Person('{Bunker}, Andrew J.'), Person('{Carniani}, Stefano'), Person('{Cresci}, Giovanni'), Person('{Curtis-Lake}, Emma'), Person('{Ma}, Zheng'), Person('{Marconcini}, Cosimo'), Person('{Parlanti}, Eleonora'), Person('{Rinaldi}, Pierluigi'), Person('{Robertson}, Brant'), Person('{{\\\\\"U}bler}, Hannah'), Person('{Venturi}, Giacomo'), Person('{Zhang}, Junyu')]",
+      "relevance_score": 8.6,
+      "justification": "This paper is highly relevant to LRD research because it directly investigates Balmer absorption in LRDs using JWST/NIRSpec and interprets the absorption as radiation-driven outflows. It provides incidence-rate estimates, resolution caveats, and population comparisons that are central to ongoing LRD spectral and physical-property discussions. The main limitations are the moderate sample size and abstract-level lack of full methodological details.",
+      "key_factors": [
+        "Direct LRD focus",
+        "JWST/NIRSpec Balmer absorption census",
+        "LRD absorption incidence estimates",
+        "Radiation-driven outflow interpretation",
+        "Comparison of LRDs, quasars, and variable stars",
+        "R1000/R2700 resolution and incompleteness treatment"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper directly targets Little Red Dots, presenting a NIRSpec census of Balmer absorption in Type-1 AGN and explicitly comparing LRDs with quasars and stellar H absorbers. Its central question—the nature and prevalence of Balmer absorption/outflows in LRDs—is highly aligned with core LRD research."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "The study uses JWST/NIRSpec spectroscopy, including R1000 and R2700 data, to conduct a census of Balmer absorption across a 47-object Type-1 AGN sample. The abstract explicitly discusses resolution limitations and incompleteness corrections, indicating strong use of relevant high-redshift spectroscopic techniques."
+        },
+        "physical_properties": {
+          "score": 8.0,
+          "reasoning": "The paper addresses key physical properties of LRDs, including Balmer absorption incidence, absorption velocities, radiatively driven outflows, and correlations with [O III]5007 luminosity. It does not appear to provide broad multiwavelength or detailed black hole mass measurements from the abstract, but it strongly connects absorption signatures to outflow physics."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The work has high relevance because it tackles a peculiar feature of LRDs—broad hydrogen absorption—and offers a unified outflow interpretation linking LRDs, BAL quasars, and variable stars. The census and incidence-rate estimates are likely to inform the AGN-versus-starburst debate and future LRD spectroscopic studies."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The abstract describes a broad census with incompleteness corrections, resolution-limit caveats, and correlation analysis across spectral properties. It also notes degeneracies between Doppler broadening and optical depth effects. The sample size is moderate, and full systematic details are not available from the abstract alone, limiting a higher score."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2025arXiv251007376J",
       "title": "{The $M\\_{\\rm BH}-M\\_{*}$ Relationship at $3<z<7$: Big Black Holes in Little Red Dots}",
       "abstract": "{JWST has identified a large population of faint, broad-line active galactic nuclei (AGN) in the early universe that are powered by black holes (BHs) that often appear overmassive relative to their host galaxies. In this study, we examine the relationship between BH mass and galaxy stellar mass at $3<z<7$ using a sample of 70 broad-line AGN identified using NIRSpec/G395M spectroscopy from the CEERS, JADES, and RUBIES surveys. Roughly half (43\\textbackslash\\%) of our sample appear heavily reddened and are classified as little red dots (LRDs). We estimate BH masses ($M\\_{\\rm BH}$) using single-epoch virial techniques, while host stellar masses ($M\\_{\\star}$) are inferred using a combination of two-dimensional surface brightness profile fitting and spectral energy distribution modeling. We find that a majority of our sources (50/70) have $M\\_{\\rm BH}/M\\_{\\star}$ ratios that are 1-2 dex higher than that observed in AGN locally. Using a forward-modeling Bayesian framework that accounts for uncertainties, intrinsic scatter, and selection effects, we infer a $M\\_{\\rm BH}-M\\_{\\star}$ relationship that is $>3σ$ above the relationship measured for local broad-line AGN. We derive an intrinsic scatter in this relationship of $0.9$ dex, which does not vary over the redshift range of our sample. We also find that the $M\\_{\\rm BH}/M\\_{\\star}$ ratio increases by $2.3$ dex from $z = 3.5$ and $z = 6.5$ with a confidence level of $ > 3σ$. We attribute this trend with the increasing fraction of LRDs in our sample at $z>4$ as their host masses are $\\sim1$ dex lower than the non-LRD AGN in our sample. These results support a picture in which the BHs powering JWST's broad-line AGN are genuinely overmassive and become increasingly so with redshift. We discuss the implications of our findings on early BH growth relative to that of their host galaxies and the constraints it places on BH seeding models.}",
@@ -16856,6 +16938,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026A&A...716A..15G",
+      "title": "{Unsupervised selection and characterisation of little red dots in JWST surveys with manifold learning}",
+      "abstract": "{Little red dots (LRDs) are compact, red sources discovered at high redshifts by JWST, and their physical nature and selection function remain a topic of debate. Here, we investigate whether an unsupervised machine-learning approach applied to multi-band photometry has the capacity to identify LRD-like objects, along with other populations, without relying on predefined colour- cuts. Using UMAP, a manifold-learning (dimensionality-reduction) method, we placed \\raisebox{-0.5ex}\\textasciitilde242 000 isolated, well-measured sources from the ASTRODEEP-JWST catalogue on a 2D map, where objects with similar broadband colours, morphology, and photometric redshift lie close together. We then used spectroscopically confirmed LRDs to identify where LRD-like objects lie within this map. We compared the resulting areas with published colour cuts and validated our data-driven selection against archival NIRSpec spectra from the DJA. We find that the spectroscopically selected LRDs are concentrated in two well-defined regions with no colour-cut imposed, tracing populations that differ mainly in redshift; a difference that is imprinted on their broadband colours. The main region reaches a purity of ≃0.78 at ≃0.82 completeness on the spectroscopically classified subset. This result is competitive with (or cleaner than) literature colour-cuts, and yields \\raisebox{-0.5ex}\\textasciitilde100 additional candidates. We also tested the method as a general tool for population discovery: the manifold recovers the locations of brown dwarfs and broad-line active galactic nuclei with no explicit criterion and isolates rare pathological outliers. Overall, unsupervised manifolds, anchored by sparse high- confidence spectroscopic labels, provide an efficient, assumption-light framework for characterising populations, comparing selection methods on a common basis, and discovering rare objects in large photometric datasets.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Ginolfi}, Michele'), Person('{Mannucci}, Filippo'), Person('{Marconi}, Alessandro'), Person(\"{D'Eugenio}, Francesco\"), Person('{Venturi}, Giacomo'), Person('{Belfiore}, Francesco'), Person('{Cresci}, Giovanni'), Person('{Bracci}, Caterina'), Person('{Carniani}, Stefano'), Person('{Cozzi}, Alessandra'), Person('{Maiolino}, Roberto'), Person('{Risaliti}, Guido')]",
+      "relevance_score": 8.2,
+      "justification": "This paper is highly relevant to LRD research because it directly develops and validates an unsupervised JWST photometric selection method for LRD-like objects, compares it with published color cuts, and yields additional candidates. It is methodologically robust and useful for LRD population studies, though it does not itself provide detailed physical property measurements of LRDs.",
+      "key_factors": [
+        "Direct LRD selection and characterization",
+        "UMAP manifold learning on JWST multiband photometry",
+        "Large ASTRODEEP-JWST sample of ~242,000 sources",
+        "Validation with archival NIRSpec/DJA spectra",
+        "Purity and completeness comparison to color cuts",
+        "Additional LRD candidates and population-discovery framework"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper is directly centered on Little Red Dots, aiming to identify and characterize LRD-like objects in JWST surveys without predefined color cuts. It uses spectroscopically confirmed LRDs as anchors and compares the resulting selection to published LRD color cuts, making LRD selection the primary scientific target."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The study applies UMAP manifold learning to multiband JWST photometry from the ASTRODEEP-JWST catalogue and validates the data-driven selection against archival NIRSpec spectra from the DJA. The combination of large photometric samples with sparse spectroscopic labels is highly relevant to current LRD observational methodology."
+        },
+        "physical_properties": {
+          "score": 6.5,
+          "reasoning": "The paper addresses LRD selection, redshift-dependent color behavior, and population characterization rather than directly measuring detailed physical properties such as black hole masses, Eddington ratios, or stellar populations. Its physical-property relevance is therefore indirect but still useful for understanding LRD demographics and selection biases."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "The work provides an assumption-light framework for LRD selection, reports competitive purity and completeness relative to color cuts, and identifies additional candidates. It also offers a common basis for comparing selection methods and demonstrates the method's ability to recover other populations, which is valuable for LRD follow-up and population studies."
+        },
+        "methodological_rigor": {
+          "score": 8.5,
+          "reasoning": "The methodology is strong: a large sample of about 242,000 isolated, well-measured sources; anchoring with spectroscopically confirmed LRDs; validation against archival NIRSpec spectra; and explicit purity/completeness metrics. The unsupervised approach is appropriately presented as assumption-light, though its dependence on label choice and manifold interpretation introduces some caveats."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260910319L",
       "title": "{Extending the Little Red Dot population at intermediate redshift with VIPERS}",
       "abstract": "{Little red dots (LRDs) are a recently identified population of compact, red sources characterised by a distinctive V-shaped UV-to- optical continuum and broad emission lines. Their physical structure and evolution remain uncertain, while their properties at intermediate redshifts are largely unexplored. We identify and characterise LRD-like sources at 0.5<z<1.75 using the VIMOS Public Extragalactic Redshift Survey (VIPERS), extending observational studies to a previously poorly explored cosmic epoch. We select candidates from their UV and optical slopes measured from broadband photometry and refine the sample using broad emission lines in VIPERS spectroscopy. We investigate their photometric, spectroscopic, and morphological properties, constrain their physical sizes with HSC imaging, measure their comoving number density and evolution, and characterise their local environments using the VIPERS galaxy density field. We also model the multi-wavelength emission of the unique X-ray- detected source with CIGALE, including X-ray and AGN emission. We identify 14 LRD-like sources, including one X-ray-detected object, whose HSC morphology remains unresolved. We measure their number density in two redshift bins, 0.5<z<1 and 1<z<1.75, and combine our results with literature measurements. We find a rapid decline in number density after cosmic noon. The two sources with sufficiently constrained environments are located in underdense regions. The SED of the X-ray-detected source is best reproduced by a radiatively efficient accretion disk viewed at low inclination. Our results demonstrate that LRD-like sources are present at z>0.5, bridging local and high-redshift studies. Their abundance, compact morphology, environmental properties, and multi-wavelength emission provide new constraints on the evolution and physical origin of this population.}",
@@ -18534,6 +18657,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "Employs careful IFU data analysis, decomposition of line profiles, assessment of dust extinction, and spatial-kinematic mapping. The correlation analysis using both new and previously reported SHELLQs objects strengthens the findings. Small sample size is a limitation, but the analysis is thorough and robust."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026PASJ...78.2095S",
+      "title": "{Transient signatures of star-envelope collisions in little red dots}",
+      "abstract": "{Little red dots (LRDs) are compact high-redshift objects, newly discovered by the James Webb Space Telescope. Although LRDs exhibit broad Balmer emission lines suggestive of the presence of active galactic nuclei (AGN), their spectral features differ significantly from those of ordinary AGN. Recent studies suggest that their characteristics can be explained if accreting supermassive black holes (SMBHs) are embedded within dense gaseous envelopes and surrounded by compact stellar clusters. In this scenario, stars in the cluster can scatter onto plunging orbits that intersect the envelope and collide with its surface. Here, we investigate the observational properties of such star-- envelope collisions as luminous transient events. We find that collisions involving red supergiants with radii of , together with gaseous envelopes whose masses are comparable to those of the central SMBHs, are the most promising targets due to their high luminosities and long durations. For compact clusters with sizes of , such massive stars can participate in star--envelope collisions within their lifetimes at event rates reaching per LRD. We show that these transients are detectable with future wide-field surveys such as the Nancy Grace Roman Space Telescope if they occur at relatively low redshifts () corresponding to --100 detectable events during the nominal Roman mission, based on the estimated space density of LRDs. Detection of such transients would provide strong evidence for the envelope+stellar-cluster scenario of LRDs and offer a unique probe of the envelope mass, which is otherwise difficult to constrain from LRD spectra alone.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Suzuguchi}, Tomoya'), Person('{Inayoshi}, Kohei')]",
+      "relevance_score": 8.0,
+      "justification": "This paper is highly relevant to LRD research because it directly proposes an observational test of a leading LRD scenario involving accreting SMBHs embedded in dense envelopes and compact stellar clusters. Its main strength is a clear, testable prediction for future transient surveys, but it is theoretical and lacks new observational data, limiting its immediate observational and methodological relevance.",
+      "key_factors": [
+        "Directly addresses little red dots",
+        "Proposes star-envelope collision transients as an LRD test",
+        "Connects to envelope-plus-stellar-cluster scenario",
+        "Predicts Roman Space Telescope detectability",
+        "Provides a potential probe of LRD envelope mass",
+        "Theoretical/modeling study without new observations"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is centrally focused on little red dots, specifically testing the proposed envelope-plus-stellar-cluster scenario by predicting transient signatures from star-envelope collisions. LRDs are the primary subject rather than a secondary application."
+        },
+        "observational_techniques": {
+          "score": 6.0,
+          "reasoning": "The work does not present new JWST or other observations; it predicts detectability with future wide-field surveys such as Roman. It relies on estimated LRD space densities and transient light-curve properties, so its observational-technique relevance is moderate rather than direct."
+        },
+        "physical_properties": {
+          "score": 8.0,
+          "reasoning": "The paper addresses key LRD physical properties, including SMBH masses, dense gaseous envelope masses, compact stellar cluster sizes, red supergiant collisions, and event rates. These are directly relevant to understanding LRD structure, though the results are model-dependent."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "The proposed transients offer a potentially unique test of the envelope-plus-cluster interpretation of LRDs and a way to constrain envelope mass, which is difficult from spectra alone. However, the impact is speculative and contingent on future survey detections."
+        },
+        "methodological_rigor": {
+          "score": 7.0,
+          "reasoning": "The abstract indicates rate calculations, luminosity and duration estimates, and detectability forecasts, which are appropriate for a theoretical prediction paper. The available abstract does not provide enough detail to fully assess assumptions about stellar evolution, cluster dynamics, or envelope structure."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -21221,6 +21385,47 @@
         "methodological_rigor": {
           "score": 7.5,
           "reasoning": "JADES survey represents gold-standard observational program with rigorous data reduction. Photometric redshift methods are robust with F115W dropout validation. Analysis accounts for field expectations and statistical significance. Standard limitations of photometric redshifts at z≈10.5 are acknowledged."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026A&A...716A.107I",
+      "title": "{JWST reveals two overmassive black hole candidates in dwarf galaxies at z {\\ensuremath{\\approx}} 0.7: Pushing black hole searches into the dwarf-galaxy regime}",
+      "abstract": "{We report the discovery and characterisation of two compact galaxies, Pelias and Neleus, at z {\\ensuremath{\\approx}} 0.71 and z {\\ensuremath{\\approx}} 0.75, identified in MACS J0416.1-2403 and GOODS-North. Both exhibit unusual spectral energy distributions (SEDs), with very blue rest-frame ultraviolet (UV)--optical emission and a steep rise towards near-infrared (NIR) and mid- infrared (MIR) wavelengths. Spectroscopy from the JWST Near Infrared Imager and Slitless Spectrograph (NIRISS) and Near Infrared Spectrograph (NIRSpec) shows strong rest-frame optical lines ([O III]{\\ensuremath{\\lambda}}{\\ensuremath{\\lambda}}4959,5007, H{\\ensuremath{\\alpha}}) that have extreme equivalent widths ({\\ensuremath{\\gtrsim}}1000 {\\r{A}}), indicating young, burst- dominated populations with low metallicities (Z {\\ensuremath{\\approx}} 0.1 - 0.4 Z$\\_{{\\ensuremath{\\odot}}}$), low dust attenuation (A$\\_{V}$ {\\ensuremath{\\approx}} 0.2 mag), and stellar masses of M$\\_{★}$ {\\ensuremath{\\approx}} {}10$^{7}$ M$\\_{{\\ensuremath{\\odot}}}$. Nonetheless, the JWST Mid-Infrared Instrument (MIRI) photometry revealed a strong MIR excess that cannot be explained by stellar populations or star-formation-- heated dust alone. Indeed, it requires the presence of a hot- dust component that is most naturally associated with a deeply embedded active galactic nucleus (AGN). Modelling of the SED yielded L$\\_{bol}$ {\\ensuremath{\\approx}} 10$^{43.7 - 44.0}$ erg s$^{-1}$, implying M$\\_{{\\ensuremath{\\bullet}}}$ {\\ensuremath{\\approx}} 10$^{5.7 - 6.7}$ M$\\_{{\\ensuremath{\\odot}}}$ (assuming Eddington-limited accretion {\\ensuremath{\\lambda}}$\\_{Edd}$ <= 1). Given the very low M$\\_{★}$ of the hosts, this corresponds to black hole--to--stellar mass ratios of {\\ensuremath{\\approx}}4 - 60\\%, well above the extrapolation of local scaling relations. The lack of X-ray detections suggests the accretion may either be heavily obscured or intrinsically X-ray weak. Moreover, the overall SED of Pelias and Neleus shows similarities to those of blue excess hot dust obscured galaxies, suggesting that short-lived phases of buried X-ray--weak AGN activity, where rapid black hole growth dominates the MIR emission, can occur even in much lower mass systems. Finally, their SEDs also show the characteristic ``V-shaped'' continuum seen in little red dots (LRDs), though the inflection occurs at significantly redder wavelengths compared to classic LRDs, consistent with recently proposed scenarios in which the turnover shifts to longer wavelengths for systems with bluer optical slopes.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Iani}, E.'), Person('{Rinaldi}, P.'), Person('{Torralba}, A.'), Person('{Lyu}, J.'), Person('{Navarro-Carrera}, R.'), Person('{Rieke}, G. H.'), Person('{Sun}, F.'), Person('{Willott}, C.'), Person('{Zhu}, Y.'), Person('{Alonso-Herrero}, A.'), Person('{Annunziatella}, M.'), Person('{Bergamini}, P.'), Person('{Caputi}, K.'), Person('{Catone}, M.'), Person('{Colina}, L.'), Person('{Cooper}, R.'), Person('{Costantin}, L.'), Person(\"{Crespo G{\\\\'o}mez}, A.\"), Person('{Desprez}, G.'), Person('{Di Cesare}, C.'), Person('{Hayes}, M. J.'), Person('{Jermann}, I.'), Person('{Kotiwale}, G.'), Person('{Kramarenko}, I.'), Person('{Langeroodi}, D.'), Person('{Mascia}, S.'), Person('{Matthee}, J.'), Person('{Melinder}, J.'), Person('{Muzzin}, A.'), Person('{Navarrete}, B.'), Person('{Noirot}, G.'), Person('{{\\\\\"O}stlin}, G.'), Person('{Pacucci}, F.'), Person('{Rodighiero}, G.'), Person('{Sawicki}, M.'), Person('{Sun}, Y.'), Person('{Wu}, Z.'), Person('{Yang}, G.')]",
+      "relevance_score": 7.6,
+      "justification": "This paper is highly relevant to LRD research because it identifies low-mass, overmassive black hole candidates with V-shaped SEDs and discusses implications for LRD turnover scenarios, but it is not a dedicated LRD study and uses only two objects at z~0.7. Its JWST NIRSpec/NIRISS/MIRI dataset and physical-property modeling make it valuable for comparative LRD work, while the small sample and indirect BH mass estimates temper its overall impact.",
+      "key_factors": [
+        "JWST NIRSpec/NIRISS spectroscopy",
+        "MIRI photometry and hot-dust AGN modeling",
+        "Overmassive black hole candidates in low-mass hosts",
+        "V-shaped SED connection to LRDs",
+        "Turnover wavelength shift for bluer optical slopes",
+        "Small two-object sample"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 6.5,
+          "reasoning": "The paper is not primarily an LRD study, but it explicitly connects the two dwarf-galaxy AGN candidates to LRDs through their V-shaped SEDs and discusses how the turnover wavelength shifts for bluer optical slopes. Its focus on overmassive black holes in low-mass hosts at z~0.7 is closely related to LRD phenomenology, though it does not analyze a classic high-z LRD sample."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "The work uses JWST NIRISS and NIRSpec spectroscopy plus MIRI photometry, which are central facilities for LRD characterization. The combination of rest-frame optical emission lines, NIR/MIR SED modeling, and multi-band photometry is highly relevant to ongoing LRD observational studies."
+        },
+        "physical_properties": {
+          "score": 8.0,
+          "reasoning": "The paper derives stellar masses, black hole masses, BH-to-stellar mass ratios, metallicities, dust attenuation, and AGN bolometric luminosities. These properties directly inform LRD debates about overmassive black holes, AGN versus starburst powering, and hot-dust emission, although the sample is small and the BH masses rely on Eddington-limited assumptions."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "The results are relevant to LRD interpretation by extending LRD-like SED features and overmassive BH candidates to lower-mass dwarf systems at z~0.7. However, the small sample and lack of X-ray detections limit immediate impact on the broader LRD population, making the contribution important but not definitive."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The analysis is grounded in JWST spectroscopy and multiwavelength SED fitting, with careful consideration of stellar, star-formation, and AGN contributions. The main limitations are the two-object sample, reliance on SED-derived BH masses, and ambiguous X-ray non-detections, which weaken conclusive AGN identification."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -24072,6 +24277,46 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM"
     },
     {
+      "bibtex_key": "2027MNRAS.554g2138C",
+      "title": "{A two-phase model of galaxy formation: IV. Seeding and growing supermassive black holes in dark matter haloes}",
+      "abstract": "{We present a theoretical framework for seeding and growing supermassive black holes (SMBHs) in dark matter haloes along their assembly histories. Seeds are bred out of Pop-III stars formed during the first collapse of pristine gas in minihaloes that have reached the -cooling limit, modulated by ultraviolet radiation from star formation and dynamical heating from fast halo assembly. Such breeding persists until the enrichment of the intergalactic medium (IGM) enables Pop-II stars to form. Post-seeding growth of black holes (BHs) is driven by distinct channels, starting with episodic super-Eddington accretion associated with nuclear bursts induced by global disturbances of galaxies, followed by sustained sub-Eddington accretion via capturing subclouds formed in self-gravitating gas clouds (SGCs) in haloes of fast assembly, and ending with merger-dominated, quiescent growth. We implement the model in subhalo merger trees to build a coherent framework to follow SMBH--galaxy--halo co-evolution across the whole history and structural hierarchy. BH seeds are bred with a broad mass spectrum of -- at --30 in minihaloes with masses of --. Nuclear bursts provide the key condition for seeds to grow into SMBHs. The -- relation is a multipiece, redshift-dependent function shaped by the interplay among different growth channels. Our model predictions are broadly consistent with existing observations; in particular, a population of BHs reminiscent of `little red dots' discovered by James Webb Space Telescope naturally results from the seeding and growing processes. Potential future tests of the model are discussed.}",
+      "existing_tags": "",
+      "year": "2027",
+      "authors": "[Person('{Chen}, Yangyao'), Person('{Mo}, Houjun'), Person('{Wang}, Huiyuan')]",
+      "relevance_score": 6.0,
+      "justification": "This is a relevant theoretical paper for LRD research because it predicts a population of black holes reminiscent of little red dots from SMBH seeding and growth physics. However, LRDs are not the central focus, and the paper presents no new LRD observations or observational techniques, so its overall LRD relevance is moderate rather than high.",
+      "key_factors": [
+        "Theoretical SMBH seeding and growth framework",
+        "Predicts LRD-like black hole population",
+        "BH mass and accretion physics relevant to LRDs",
+        "No new JWST or LRD observations",
+        "LRDs are a secondary prediction, not the main focus"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 6.0,
+          "reasoning": "The paper is primarily a broad theoretical model of SMBH seeding and growth across halo assembly histories, not an LRD-focused study. However, the abstract explicitly states that the model naturally produces a population of black holes reminiscent of JWST little red dots, making LRDs a direct prediction rather than the central subject."
+        },
+        "observational_techniques": {
+          "score": 2.5,
+          "reasoning": "The work is theoretical and does not present new JWST or other observational data, nor does it develop observational techniques for LRD identification or follow-up. It compares model predictions broadly with existing observations, so its relevance to LRD observational methodology is limited."
+        },
+        "physical_properties": {
+          "score": 7.5,
+          "reasoning": "The paper addresses key physical properties relevant to LRDs, including BH seed masses, super-Eddington accretion bursts, sustained sub-Eddington accretion via self-gravitating clouds, merger-driven growth, and BH-galaxy-halo co-evolution. It also predicts a redshift-dependent BH mass relation that can inform LRD black hole mass and accretion interpretations."
+        },
+        "scientific_impact": {
+          "score": 6.5,
+          "reasoning": "The framework could provide useful theoretical context for interpreting LRD-like black holes and the AGN versus starburst debate, especially regarding seeding and rapid growth. Its impact on LRD research is indirect, however, because LRDs are one prediction of a broader SMBH formation model rather than the main observational target."
+        },
+        "methodological_rigor": {
+          "score": 7.0,
+          "reasoning": "The model is implemented in subhalo merger trees to follow SMBH-galaxy-halo co-evolution and includes multiple physically motivated growth channels. The approach is coherent and broadly consistent with existing observations, though as a theoretical model it relies on assumptions that require future observational validation."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM: useful for theoretical context on LRD black hole seeding and growth, but not a primary LRD observational or review paper."
+    },
+    {
       "bibtex_key": "2026arXiv261122487M",
       "title": "{Dual and Binary AGN at Cosmic Dawn: The need for a JWST Program to resolve the merger channel of Early Black Hole Growth}",
       "abstract": "{The discovery with JWST of accreting black holes (BHs) at z=4-9 in numbers far exceeding pre-JWST expectations, many of them overmassive relative to their hosts and linked to the enigmatic Little Red Dots (LRDs), raises the question of how early BHs form and grow. Hierarchical assembly predicts that galaxy mergers drive gas to galactic nuclei and bring BHs together, leaving a direct observational signature: dual AGN at tens of kpc separations and sub-kpc to few-kpc ``duets'' in post-merger galaxies, which are the progenitors of the low-frequency GW sources targeted by pulsar timing arrays and LISA. JWST has opened the window to study these systems at z>3. However, these early discoveries are very limited number and come from heterogeneous, largely serendipitous samples, so these systems can hardly be used for robust statistical studies. Within the Genesis initiative We propose a uniformly selected census of dual AGN and their hosts from cosmic noon to cosmic dawn, as a science case for the Genesis initiative. Our tiered strategy uses the survey imaging and spectroscopy for candidate selection at no extra cost, followed by NIRSpec IFU confirmation, multi- band NIRCam (and MIRI/ALMA) host characterisation, and multi- epoch revisits. Confirming and characterising about 100 pairs requires of order 1000 hr, well beyond the ceiling of standard TAC programs, and demands multi-cycle continuity. The census will deliver pair fractions as functions of redshift, separation and luminosity, BH masses and mass ratios, host properties and environments, and the empirical anchor needed to turn merger models into realistic LISA rate forecasts.}",
@@ -25870,10 +26115,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.033021806853585,
+    "average_score": 8.03271604938272,
     "median_score": 8.4,
-    "high_relevance_count": 571,
-    "moderate_relevance_count": 48,
+    "high_relevance_count": 576,
+    "moderate_relevance_count": 49,
     "low_relevance_count": 23
   }
 }

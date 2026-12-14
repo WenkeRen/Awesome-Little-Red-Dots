@@ -2,7 +2,7 @@
 NOTEBOOKLM PAPER LIST
 ================================================================================
 
-Generated: 2026-12-12T06:20:55.642278
+Generated: 2026-12-14T06:47:14.911390
 Total papers: 250
   - LRD papers: 200
   - Kick_off papers: 50
@@ -529,6 +529,9 @@ HIGH-SCORING PAPERS WITHOUT ARXIV ID (score >= 7.0)
 These papers have high relevance scores but lack arXiv eprint field.
 They were excluded from NotebookLM list but may be worth adding manually.
 
+[9.6] 2026A&A...716A..31S
+    Inside the cocoon: A comprehensive explanation of the spectra of little red dots
+
 [9.4] 2026arXiv260328335T
     A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7
 
@@ -721,6 +724,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [8.7] 2025arXiv251203239B
     (Re)solving the complex multi-scale morphology and V-shaped SED of a newly discovered strongly-lensed Little Red Dot in Abell 383
 
+[8.6] 2027MNRAS.554g2131J
+    An (in)complete NIRSpec census of Balmer absorption in Type 1 AGN - radiation-driven outflows in little red dots, quasars, and variable stars
+
 [8.6] 2025arXiv250512719Z
     The Composite Spectrum of the Little Red Dots from an Inner Standard Disk and an Outer Gravitationally Unstable Disk
 
@@ -892,14 +898,14 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [8.2] 2026arXiv260621105Z
     Little Red Dots as Supermassive Analogs of SS 433
 
-[8.2] 2026arXiv260529895S
-    Transient Signatures of Star-Envelope Collisions in Little Red Dots
-
 [8.2] 2025arXiv251107578D
     From Feedback-Free Star Clusters to Little Red Dots via Compaction
 
 [8.2] 2025arXiv251219666D
     A cosmologist's take on Little Red Dots
+
+[8.2] 2026A&A...716A..15G
+    Unsupervised selection and characterisation of little red dots in JWST surveys with manifold learning
 
 [8.2] 2025arXiv250408032M
     Counting Little Red Dots at $z<4$ with Ground-based Surveys and Spectroscopic Follow-up
@@ -952,6 +958,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [7.9] 2025arXiv251214066Z
     Primordial Black Holes as Seeds for Extremely Overmassive AGN Observed by JWST
 
+[7.9] 2026PASJ..tmp..208S
+    Transient signatures of star-envelope collisions in little red dots
+
 [7.9] 2026arXiv260416539C
     Classifying Supermassive Black Hole Growth Regimes to Observables Across Cosmological Simulations with Forecasts for LSST
 
@@ -1000,6 +1009,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [7.6] 2026arXiv260115960W
     JADES: A Prominent Galaxy Overdensity Candidate within the First 500 Myr
 
+[7.6] 2026A&A...716A.107I
+    JWST reveals two overmassive black hole candidates in dwarf galaxies at z {\ensuremath{\approx}} 0.7: Pushing black hole searches into the dwarf-galaxy regime
+
 [7.5] 2026arXiv260512141M
     Non-LTE atmosphere models of very luminous sources and their applicability to Little Red Dots, quasi-stars, and similar objects
 
@@ -1017,9 +1029,6 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [7.3] 2026arXiv260401684Z
     Smoluchowski Coagulation Equation and the Evolution of Primordial Black Hole Clusters
-
-[7.3] 2025arXiv250903283C
-    A two-phase model of galaxy formation: IV. Seeding and growing supermassive black holes in dark matter halos
 
 [7.3] 2024Conve2024....1P
     Tiny, compact galaxies are masters of disguise in the distant universe
