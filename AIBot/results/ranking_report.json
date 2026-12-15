@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T06:46:30.079413",
-  "total_papers": 648,
-  "successfully_scored": 648,
+  "generated_at": "2026-12-15T06:21:08.170802",
+  "total_papers": 650,
+  "successfully_scored": 650,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -1621,6 +1621,48 @@
         "methodological_rigor": {
           "score": 9.0,
           "reasoning": "Employs a large, systematically selected sample of 227 BLAGNs, careful multi-component line fitting, and a direct comparison of Gaussian vs exponential profiles. The analysis is thorough and addresses potential systematics in LRD mass measurements."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261217552S",
+      "title": "{MIDIS: Probing Little Red Dots at the Highest Redshifts}",
+      "abstract": "{JWST has revealed a population of compact sources in the early universe known as Little Red Dots (LRDs). Their V-shaped continua show features common to both active galactic nuclei (AGN) and non-AGN sources. The observed number density of LRDs declines sharply beyond $z=7$. Whether this decline is intrinsic or reflects limitations of NIRCam colour selection remains unclear. This work develops three redshift-optimised NIRCam-MIRI colour and compactness cuts to select LRDs at $z>6$ across 7.6 square arcminutes of JADES and MIDIS/MIDIS-Red imaging. Three continuum models are fitted to the photometry using Prospector, representing star formation (SF), a dust-obscured AGN (DOA), and a gas-obscured AGN (GOA). The selection yields six LRDs at $6.3\\leq z\\leq8.5$. The adopted LRD templates satisfy the colour cuts out to $z=12$. Model comparison disfavours the SF model relative to the best-fitting AGN model for all six sources ($Δ\\mathrm{BIC}>9$). Four sources favour GOA over DOA, while the two models are degenerate for the remaining two. The UV luminosity function is flat across $-19\\leq M\\_{\\mathrm{UV}}\\leq-17$ and is consistent with the UV-integrated number density. The number density integrated above the optical luminosity threshold shows little or no evolution over $6<z<10$ compared with NIRCam-only studies, reflecting MIRI's ability to recover LRDs. For all six sources, the GOA black hole mass estimates are 1-2 dex lower than both the DOA estimates and published single-epoch virial estimates. The GOA masses are consistent with electron-scattering-corrected estimates of $10^5$ to $10^7\\,M\\_\\odot$. The inferred cocoon radii are comparable to the characteristic sizes of broad-line regions in local AGN.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Senthil Kumar}, Gaurav'), Person('{Melinder}, Jens'), Person('{Maulick}, Soumil'), Person('{{\\\\\"O}stlin}, G{\\\\\"o}ran'), Person('{Poojar}, Monish A.'), Person('{Rinaldi}, Pierluigi'), Person(\"{P{\\\\'e}rez-Gonz{\\\\'a}lez}, Pablo G.\"), Person('{Bollo}, Victoria'), Person('{Hamed}, Mahmoud'), Person('{Grimstrup}, Kaj'), Person('{Belling Fuglsang}, Laura'), Person('{Colina}, Luis'), Person('{Alonso-Herrero}, Almudena'), Person('{Harish}, Santosh'), Person(\"{{\\\\'A}lvarez-M{\\\\'a}rquez}, J.\"), Person('{Arya}, Aayush'), Person('{Bik}, Arjan'), Person('{Caputi}, Karina I.'), Person(\"{Crespo G{\\\\'o}mez}, Alejandro\"), Person('{Gangopadhyay}, Anjasha'), Person('{Singh}, Avinash'), Person('{van der Werf}, Paul P.'), Person('{Walter}, Fabian')]",
+      "relevance_score": 9.1,
+      "justification": "This paper is highly relevant to LRD research because it directly selects and models high-redshift LRDs, tests AGN versus star-formation interpretations, and evaluates whether MIRI improves LRD recovery and number-density estimates. Its small sample and some model degeneracies limit the methodological score slightly, but the work is central to current LRD debates.",
+      "key_factors": [
+        "Direct LRD selection at z>6",
+        "JWST NIRCam plus MIRI imaging",
+        "JADES and MIDIS/MIDIS-Red data",
+        "Prospector SED fitting with SF, DOA, and GOA models",
+        "AGN versus starburst model comparison",
+        "Black hole mass and cocoon radius constraints",
+        "Number density and UV luminosity function analysis"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10,
+          "reasoning": "The paper is directly and centrally focused on Little Red Dots, explicitly selecting and modeling LRDs at z>6 and addressing their nature, number density evolution, and black hole mass estimates."
+        },
+        "observational_techniques": {
+          "score": 9,
+          "reasoning": "It combines JWST NIRCam and MIRI imaging from JADES and MIDIS/MIDIS-Red, develops redshift-optimized color and compactness cuts, and uses Prospector SED fitting with BIC model comparison across three continuum models."
+        },
+        "physical_properties": {
+          "score": 9,
+          "reasoning": "The work constrains LRD UV luminosity functions, number densities, AGN versus star-formation dominance, DOA versus GOA scenarios, black hole masses, and inferred cocoon radii, providing substantial physical characterization."
+        },
+        "scientific_impact": {
+          "score": 9,
+          "reasoning": "It directly addresses key LRD debates: whether the z>7 number-density decline is intrinsic or selection-driven, whether LRDs are AGN or starbursts, and how MIRI observations recover LRDs missed by NIRCam-only studies."
+        },
+        "methodological_rigor": {
+          "score": 8.5,
+          "reasoning": "The analysis uses multiple optimized selection cuts, three physically motivated continuum models, BIC comparison, and template tests to z=12, but the final sample is small (six sources) and two sources remain degenerate between DOA and GOA models."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -24598,6 +24640,46 @@
       "notebooklm_recommendation": "Moderate priority for NotebookLM; useful for theoretical context on LRD black hole seeding and growth, but not a primary LRD observational reference."
     },
     {
+      "bibtex_key": "2026arXiv261217577T",
+      "title": "{The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between}",
+      "abstract": "{The shape of broad emission lines encodes the kinematics of the broad line region (BLR), yet single-epoch profiles are routinely reduced to simple analytical forms whose physical meaning is rarely tested. We present a systematic study of broad H$α$ and H$β$ profiles in $\\sim$1000 high signal-to-noise spectra of quasars from SDSS at $z<0.35$, which we fit with Gaussian, Lorentzian, Voigt, double-Gaussian, and Gaussian$\\ast$Exponential profiles. Gaussian and Lorentzian profiles are preferred respectively at the high and low ends of the FWHM distribution, while the other profiles cluster at intermediate widths, with little dependence on luminosity. A more robust, model-independent descriptor is the ratio of FWHM to line dispersion, FWHM/$σ$. Narrower lines have lower FWHM/$σ$, suggesting that isotropic motions carry more weight relative to rotation. While this trend could align with decreasing black hole masses (i.e. higher Eddington ratios at fixed luminosity), a simple projection argument shows that inclination alone can reproduce a similar trend. Quasars with high [OIII] equivalent widths, preferentially observed at higher inclinations, show higher FWHM/$σ$ (at $\\sim4\\,σ$): this supports the inclination interpretation, but an Eddington-ratio origin of this trend cannot be excluded. Finally, the exponential profile, recently invoked as a signature of electron scattering in the \\textbackslashtextit\\{JWST\\}-discovered `little red dots' (LRDs), is statistically preferred in $\\sim$20\\textbackslash\\% of our quasars, although the exact fraction depends on the details of the spectral decomposition. Yet, sources where an exponential profile is statistically preferred across all our fitting runs show blue continua, weak Balmer breaks, no Balmer absorption, and normal X-ray emission. Altogether, these results caution against over-interpreting the physical meaning of simple analytical line profiles.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Trefoloni}, Bartolomeo'), Person('{Carniani}, Stefano'), Person('{Maiolino}, Roberto'), Person(\"{D'Eugenio}, Francesco\"), Person('{Ji}, Xihan'), Person('{Marconi}, Alessandro'), Person('{Marconcini}, Cosimo'), Person('{Mazzolari}, Giovanni'), Person('{Parlanti}, Eleonora'), Person('{Risaliti}, Guido'), Person('{Sacchi}, Andrea'), Person('{Scholtz}, Jan'), Person('{Signorini}, Matilde'), Person('{Zamora}, Sandra')]",
+      "relevance_score": 5.5,
+      "justification": "This paper is only peripherally focused on LRDs, but it provides a useful empirical caution about interpreting exponential broad Balmer profiles as electron-scattering signatures. Its large low-redshift quasar sample and systematic profile fitting are methodologically strong, while its direct LRD applicability is limited to the final comparison with JWST-discovered LRDs.",
+      "key_factors": [
+        "Tests exponential broad-line profiles invoked for JWST LRDs",
+        "Large sample of ~1000 SDSS quasar spectra",
+        "Systematic comparison of Gaussian, Lorentzian, Voigt, double-Gaussian, and Gaussian*Exponential fits",
+        "Cautions against over-interpreting simple analytical line profiles",
+        "Low-redshift quasar sample rather than JWST LRD observations"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 4.0,
+          "reasoning": "The paper is primarily a low-redshift SDSS quasar broad-line study, not an LRD sample. LRDs are discussed only in the final portion, where the exponential profile invoked as an electron-scattering signature in JWST LRDs is tested against quasar spectra. This makes the work relevant as a cautionary comparison but not as a core LRD investigation."
+        },
+        "observational_techniques": {
+          "score": 6.0,
+          "reasoning": "The study uses a large sample of ~1000 high-S/N SDSS quasar spectra and systematically fits multiple broad Hα and Hβ profile models. However, it does not use JWST observations, LRD spectroscopy, or LRD-specific emission-line diagnostics; the techniques are standard optical quasar spectroscopy."
+        },
+        "physical_properties": {
+          "score": 6.0,
+          "reasoning": "The paper addresses BLR kinematics, inclination, Eddington-ratio/BH-mass degeneracies, and the physical interpretation of broad-line shapes. These are relevant to interpreting broad Balmer lines in LRDs, but the analysis is framed around quasars rather than LRD physical properties such as compactness, red continua, or Balmer breaks."
+        },
+        "scientific_impact": {
+          "score": 5.5,
+          "reasoning": "The key LRD-relevant result is a caution: exponential line profiles are statistically preferred in ~20% of low-z quasars, but those sources have blue continua, weak Balmer breaks, no Balmer absorption, and normal X-ray emission. This directly informs, but does not resolve, the debate over electron scattering and broad-line origins in LRDs."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The analysis is systematic, uses a large high-S/N sample, compares several profile families, introduces the model-independent FWHM/σ descriptor, and explicitly notes sensitivity to spectral decomposition. The conclusions are appropriately conservative about over-interpreting analytical line profiles."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv261141581K",
       "title": "{Inflationary Origins of Not-Quite-Primordial Black Holes}",
       "abstract": "{Primordial Black Holes (PBHs) provide compelling motivation to study an enhanced primordial power spectrum ($∆\\_{\\mathcal{R}}^2$) on scales much smaller than a megaparsec. In single-field inflation models, these enhancements can be generated from extremely flat regions in the potential, often requiring substantial tuning of parameters. The recently proposed Not-Quite-Primordial Black Hole (NQPBH) scenario, motivated by observations of high redshift black holes by the James Webb Space Telescope, instead considers more moderate enhancements of the primordial scalar power spectrum, $∆\\_{\\mathcal{R}}^2\\sim10^{-7}$. By focusing on two inflationary mechanisms, we show that these moderate enhancements can be generated with significantly reduced parameter fine tuning. First, we consider a Gaussian feature superimposed on an otherwise smooth background potential, while also providing a microscopic realization of the feature from a two-field model. Second, we investigate a heavy particle- production mechanism in which non-adiabatic production of an additional scalar field sources enhanced $∆\\_{\\mathcal{R}}^2$. For the first scenario, we find ${\\cal O}(10\\%)$ tuning of parameters, while for the second essentially no fine tuning is required. Both scenarios can explain the observed abundance of `Little Red Dots' for plausible choices of astrophysical parameters. More generally, these mechanisms provide a way to generate supermassive black hole seeds in the early universe, with possible imprints on dark matter substructure.}",
@@ -26115,10 +26197,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.03271604938272,
+    "average_score": 8.030461538461541,
     "median_score": 8.4,
-    "high_relevance_count": 576,
-    "moderate_relevance_count": 49,
+    "high_relevance_count": 577,
+    "moderate_relevance_count": 50,
     "low_relevance_count": 23
   }
 }
