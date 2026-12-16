@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T06:21:08.170802",
-  "total_papers": 650,
-  "successfully_scored": 650,
+  "generated_at": "2026-12-16T06:20:45.203965",
+  "total_papers": 653,
+  "successfully_scored": 653,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -17943,6 +17943,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM inclusion"
     },
     {
+      "bibtex_key": "2026ApJ..1013...98S",
+      "title": "{Faint Active Galactic Nuclei Supplied 31\\%-75\\% of Hydrogen-ionizing Photons at z > 5}",
+      "abstract": "{The origin of the ionizing photons that completed hydrogen reionization remains debated. Using recent JWST and ground-based surveys at 4.5 <= z <= 6.5, we construct a unified rest-UV active galactic nucleus (AGN) luminosity function that separates unobscured Type I and obscured Type II populations, and find that ``little red dots'' and X-ray-selected sources are consistent with being magnitude-filtered subsets of Type I AGN with mixture fraction {\\ensuremath{\\eta}} = 0.10 {\\ensuremath{\\pm}} 0.02. We anchor the Lyman-continuum (LyC) escape fraction to outflow incidence and geometric clearing rather than assuming quasar-like values for all classes, and propagate uncertainties through a joint fit. Integrating over -27 < M$\\_{UV}$ < -17, AGN inject ṄionAGN=(3.77-0.95+1.08){\\texttimes}1051s-1Mpc-3, nearly twice earlier estimates and comparable to the Ly{\\ensuremath{\\alpha}}-inferred requirement at z ≃ 6. When combined with the JWST galaxy UV luminosity function and a harder stellar ionizing efficiency of {\\ensuremath{\\Psi}}ion=log10{\\ensuremath{\\xi}}ion=25.7, AGN contribute 31\\%--75\\% of the total ionizing photons for representative escape fractions fescgal=0.03--0.20. The resulting hydrogen photoionization rate, {\\ensuremath{\\Gamma}}$\\_{HI}$ ≃ (0.5--2) {\\texttimes} 10$^{-12}$ s$^{-1}$ at z ≃ 5--6, lies squarely within the Ly{\\ensuremath{\\alpha}}-forest constraints once mean free paths and intergalactic medium clumpiness are accounted for, remaining consistent for combined AGN--galaxy models up to fescgal=5\\%. These results suggest that AGN and galaxies jointly sustained the ionizing background during the final stages of reionization, with AGN remaining a major---but not exclusive---contributor.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Singha}, Mainak'), Person('{Malhotra}, Sangeeta'), Person('{Rhoads}, James Ely')]",
+      "relevance_score": 8.2,
+      "justification": "This paper is highly relevant to LRD research because it explicitly links LRDs and X-ray-selected sources to magnitude-filtered Type I AGN and quantifies AGN ionizing output during reionization. Its JWST/ground-based luminosity-function analysis and joint AGN-galaxy reionization modeling are scientifically impactful, though the paper is broader than a dedicated LRD study.",
+      "key_factors": [
+        "Explicit LRD-Type I AGN connection",
+        "Mixture fraction eta = 0.10 +/- 0.02",
+        "JWST and ground-based surveys at z = 4.5-6.5",
+        "Unified Type I/II rest-UV AGN luminosity function",
+        "AGN ionizing emissivity and 31%-75% contribution",
+        "Ly-alpha forest consistency constraints"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 8.0,
+          "reasoning": "The paper directly addresses Little Red Dots by testing whether they are magnitude-filtered subsets of Type I AGN, with a quoted mixture fraction eta = 0.10 +/- 0.02. However, its primary focus is the AGN contribution to hydrogen reionization rather than a dedicated LRD demographic or spectroscopic study."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "It combines recent JWST and ground-based surveys at 4.5 <= z <= 6.5, constructs a rest-UV AGN luminosity function, separates Type I and Type II populations, and incorporates X-ray-selected sources and Ly-alpha forest constraints. These are highly relevant techniques for connecting LRDs to AGN populations."
+        },
+        "physical_properties": {
+          "score": 8.0,
+          "reasoning": "The paper constrains key physical properties relevant to LRDs, including their Type I AGN nature, mixture fraction, LyC escape fraction tied to outflow incidence and geometric clearing, ionizing emissivity, and photoionization rate. The LRD-specific physical interpretation is meaningful but embedded in a broader reionization analysis."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The results have high impact for both LRD research and reionization studies: they support an AGN interpretation for LRDs and find that faint AGN supplied 31%-75% of ionizing photons at z > 5, roughly doubling earlier emissivity estimates and remaining consistent with Ly-alpha forest constraints."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The approach is rigorous in constructing a unified Type I/II AGN luminosity function, anchoring LyC escape to outflow incidence and geometric clearing, and propagating uncertainties through a joint fit. The abstract-level description does not allow full assessment of systematics or sample completeness, so the score is strong but not maximal."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026ApJ..1006..106S",
       "title": "{NEXUS: A Search for Nuclear Variability with the First Two JWST NIRCam Epochs}",
       "abstract": "{The multicycle JWST Treasury program NEXUS will obtain cadenced imaging and spectroscopic observations around the north ecliptic pole over 2024─2028. Here, we report a systematic search for nuclear variability among {\\ensuremath{\\sim}}25,000 sources covered by NIRCam (F200W+F444W) imaging using the first two NEXUS epochs separated by 9 months in the observed frame. Difference imaging techniques reach a 1{\\ensuremath{\\sigma}} variability sensitivity of 0.18 mag (F200W) and 0.15 mag (F444W) at 28th magnitude (within 0.″2 diameter aperture), improved to 0.01 mag and 0.02 mag at <25th magnitude, demonstrating the superb performance of NIRCam photometry. The difference imaging results represent a significant improvement over aperture photometry on individual epochs (by >30\\%). We identify 465 high-confidence variable sources among the parent sample, with a two-epoch flux difference at >3{\\ensuremath{\\sigma}} from the fiducial variability sensitivity. Essentially, all these variable sources are of extragalactic origin, based on preliminary photometric classifications, and follow a similar photometric redshift distribution as the parent sample up to z$\\_{phot}$ > 10. While the majority of these variability candidates are likely normal unobscured active galactic nuclei, some of them may be rare nuclear stellar transients and tidal disruption events that await confirmation with spectroscopy and continued photometric monitoring. We also constrain the photometric variability of 10 spectroscopically confirmed broadline Little Red Dots (LRDs) at 3 {\\ensuremath{\\lesssim}} z {\\ensuremath{\\lesssim}} 7, and find none of them show detectable variability in either band. We derive stringent 3{\\ensuremath{\\sigma}} upper limits on the F444W variability of {\\ensuremath{\\sim}}3\\%{\\ensuremath{-}}10\\% for these LRDs, with a median value of {\\ensuremath{\\sim}}5\\%. These constraints imply weak variability in the rest-frame optical continuum of LRDs.}",
@@ -23358,6 +23399,46 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261219264C",
+      "title": "{DIVER: Nitrogen Enrichment and High-density Ionized Gas across Galaxies, AGNs and LRDs}",
+      "abstract": "{JWST has uncovered a growing population of high-redshift galaxies with unusually strong rest-frame ultraviolet (UV) nitrogen emission, whose origin remains uncertain. We present five nitrogen- emitters (N-emitters) at 5<z<9 uniformly selected from DIVER, a deep JWST/NIRSpec rest-frame UV spectroscopic survey, using 20.6 hours per mask of G140M/F070LP observations. The sample comprises two star-forming galaxies, two broad-line active galactic nuclei (AGNs), and a Little Red Dot. Spanning -20.6$\\lesssim M\\_{1500}\\lesssim$-19.3, our sample extends detailed UV-line studies to fainter systems. Their N/O ratios lie 0.7--1.5 dex above those of local metal-poor H II regions at comparable O/H, while four of them also show elevated N/C without enhanced C/O, consistent with CNO-processed enrichment. Four sources have $\\log(n\\_{\\rm e}/{\\rm cm^{-3}})=$4.9--5.6, and UV diagnostics indicate hard ionizing radiation fields associated with AGN activity or star formation. The two star- forming galaxies have $\\log(M\\_\\star/M\\_\\odot)\\sim$8 and recent starbursts with $\\mathrm{SFR}\\_{10\\,\\mathrm{Myr}}/\\mathrm{SFR}\\_{1 00\\,\\mathrm{Myr}}\\simeq$7--10, with one reaching a stellar-mass surface density of $\\sim10^{2.5}\\textasciitilde M\\_\\odot\\textasciitilde {\\rm pc^{-2}}$. The N-emitter incidence tentatively increases with redshift and is higher among broad-H$α$ AGNs than star-forming galaxies, although limited by small-number statistics. Although the specific stellar polluters remain uncertain, our results favor massive-star enrichment in dense ionized gas environments, with AGN activity potentially linked through shared nuclear conditions and enhanced nitrogen-line visibility.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Cai}, Sijia'), Person('{Cai}, Zheng'), Person('{Lin}, Xiaojing'), Person('{Zhu}, Yongda'), Person('{Sun}, Fengwu'), Person('{Egami}, Eiichi'), Person('{Fan}, Xiaohui'), Person('{Bian}, Fuyan'), Person('{Bunker}, Andrew J.'), Person('{Hainline}, Kevin'), Person('{Ikeda}, Ryota'), Person('{Li}, Mingyu'), Person('{Lyu}, Jianwei'), Person('{Maiolino}, Roberto'), Person('{Nakajima}, Kimihiko'), Person('{Robertson}, Brant'), Person('{Wang}, Xiaohan'), Person('{Wu}, Yunjing'), Person('{Zhang}, Junyu')]",
+      "relevance_score": 6.8,
+      "justification": "This paper is relevant to LRD research because it includes one LRD among five high-redshift nitrogen emitters and uses deep JWST/NIRSpec rest-UV spectroscopy to study nitrogen enrichment, high-density ionized gas, and AGN/starburst diagnostics. However, it is not a dedicated LRD study, with only one LRD in a small sample, so its direct LRD impact is moderate while its contextual and methodological value is high.",
+      "key_factors": [
+        "Includes one Little Red Dot among five N-emitters at 5<z<9",
+        "Deep JWST/NIRSpec G140M/F070LP rest-frame UV spectroscopy",
+        "N/O, N/C, C/O, and high-density ionized gas diagnostics",
+        "Connects N-emitters to AGN/starburst and LRD contexts",
+        "Small sample with only one LRD and limited statistics"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 5.0,
+          "reasoning": "The paper explicitly includes LRDs in its title and sample, but only one of five N-emitters is an LRD. The primary focus is nitrogen-enriched galaxies and AGNs across 5<z<9, so LRD science is contextual rather than central."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "Uses deep JWST/NIRSpec rest-frame UV spectroscopy with G140M/F070LP and 20.6 hours per mask, uniformly selected from DIVER. These techniques are directly relevant to LRD rest-UV line studies and high-density gas diagnostics."
+        },
+        "physical_properties": {
+          "score": 7.5,
+          "reasoning": "Provides N/O, N/C, C/O, electron density, ionizing-field diagnostics, stellar mass, SFR ratios, and stellar-mass surface density. These are valuable for interpreting LRD emission and enrichment, though LRD-specific measurements are limited to one object."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "Addresses the origin of elevated nitrogen, high-density ionized gas, and AGN versus starburst contributions, all relevant to LRD physics. The small sample and tentative redshift/AGN incidence trends limit immediate impact."
+        },
+        "methodological_rigor": {
+          "score": 7.0,
+          "reasoning": "The sample is uniformly selected and observed with deep JWST spectroscopy, with multiple UV diagnostics. However, the sample contains only five objects and one LRD, and several conclusions are explicitly limited by small-number statistics."
+        }
+      },
+      "notebooklm_recommendation": "Medium-high priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026A&A...709A..46A",
       "title": "{The AGN nature of strong C III] emitters in the early Universe with JWST}",
       "abstract": "{The semi-forbidden C III] {\\ensuremath{\\lambda}}{\\ensuremath{\\lambda}}1907,1909 doublet is a key tracer of high-ionisation emission in the early Universe. We present a study of C III] emission in galaxies at z = 5 {\\ensuremath{-}} 7, using publicly available JWST/NIRSpec prism data from programmes including CEERS, JADES, and RUBIES, along with data from the ongoing CAPERS survey. We built a sample of 61 C III]-emitting galaxies, and we classified them as star- forming galaxies (SFGs) or active galactic nucleus (AGN) host galaxies using (1) rest-frame UV and optical emission-line diagnostic diagrams, and (2) the presence or absence of broad Balmer emission lines. The UV diagnostics are based on the combination of the rest-frame equivalent width (EW) of C III] versus the ratio C III]/He II{\\ensuremath{\\lambda}}1640, and the EW of C IV versus the ratio C IV/He II{\\ensuremath{\\lambda}}1640. For optical diagnostics, we used the OHNO diagram, which combines four optical emission lines that span a range in ionization potential: [O III] {\\ensuremath{\\lambda}}5008, H{\\ensuremath{\\beta}}, [Ne III] {\\ensuremath{\\lambda}}3869, and [O II] {\\ensuremath{\\lambda}}{\\ensuremath{\\lambda}}3726,3729. We find that it separates AGNs from SFGs with low efficiency. Half of the sources in our sample (29 out of 61 galaxies) exhibit at least one secure indication of AGN activity, while 13 are potential AGNs based on the C III] diagnostic. We derived physical properties, including stellar mass and star formation rate, through spectral energy distribution modelling with BAGPIPES. Our analysis shows that JWST is uncovering a population of strong C III] emitters at high redshift (5 < z < 7) with a median EW of 22.8 {\\r{A}} (16th─84th percentile: 12.5─51.5 {\\r{A}}). This EW exceeds than that of a control sample of C III] emitters at intermediate redshift (3 < z < 4), which have a median EW of 4.7 {\\r{A}}. For the same range of M$\\_{UV}$, the C III] EW increases by {\\ensuremath{\\sim}}0.67 dex from 3 < z < 4 to 5 < z < 7, indicating strong redshift evolution in the line strength. We also find that C III] emitters span the full range of the star-forming main sequence, where the majority of galaxies below the sequence have a high C III] EW. Finally, we identify five sources in our sample as little red dots (LRDs) according to the selection criteria in the literature; four of these have already been identified as LRDs, while one is presented here for the first time.}",
@@ -23479,6 +23560,46 @@
         }
       },
       "notebooklm_recommendation": "Medium priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261218864R",
+      "title": "{Radio Properties of BBQSORS: an Object in Advanced Transition from Little Red Dot to Quasar}",
+      "abstract": "{We present an analysis of the radio emission of the source BBQSORS from 0.144 to 3.0 GHz. The source has a radio luminosity orders of magnitude larger than that inferred from the upper limits to the cosmological Little Red Dots. In the evolutionary sequence Little Red Dot - (U)LIRG - ordinary unobscured quasar, BBQSORS represents a more advanced stage than the source J2048. The radio spectrum shows a turnover at 0.188 GHz that cannot be accounted in terms of synchrotron self- absorption or free-free absorption.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Rodriguez}, Luis F.'), Person('{Mirabel}, I. Felix')]",
+      "relevance_score": 6.6,
+      "justification": "This paper is relevant to LRD research because it explicitly examines an object interpreted as transitioning from a Little Red Dot toward a quasar and compares its radio luminosity with LRD upper limits. However, it is a single-source radio study of an advanced transition object rather than a direct multiwavelength characterization of an LRD population, limiting its overall priority.",
+      "key_factors": [
+        "Explicit LRD-to-quasar evolutionary framing",
+        "Multi-frequency radio observations from 0.144 to 3.0 GHz",
+        "Comparison to cosmological LRD radio upper limits",
+        "Radio spectral turnover at 0.188 GHz",
+        "Single-source case study"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 8.0,
+          "reasoning": "The paper is explicitly framed around an object in transition from a Little Red Dot to a quasar, directly engaging LRD evolutionary pathways. However, BBQSORS is presented as a more advanced transition stage rather than an LRD itself, so the focus is adjacent rather than squarely on the LRD population."
+        },
+        "observational_techniques": {
+          "score": 6.5,
+          "reasoning": "The study uses multi-frequency radio observations from 0.144 to 3.0 GHz and analyzes the radio spectrum and turnover. This is relevant for constraining radio emission in LRD-related transition objects, but it is radio-only and does not employ the JWST/optical/IR techniques central to most LRD characterization."
+        },
+        "physical_properties": {
+          "score": 6.5,
+          "reasoning": "The paper constrains radio luminosity, spectral shape, and a low-frequency turnover at 0.188 GHz, and places the source in an LRD-(U)LIRG-quasar sequence. It does not provide broad multiwavelength physical properties such as black hole mass, stellar mass, or host-galaxy demographics."
+        },
+        "scientific_impact": {
+          "score": 6.0,
+          "reasoning": "The work can inform whether LRD-related transition objects produce radio emission consistent with quasar or starburst pathways and tests turnover mechanisms. Its impact is limited by being a single-source case study and by the lack of a larger statistical sample."
+        },
+        "methodological_rigor": {
+          "score": 6.0,
+          "reasoning": "The analysis uses multi-frequency radio data and evaluates synchrotron self-absorption and free-free absorption for the spectral turnover. The abstract does not demonstrate extensive modeling, variability checks, or broad multiwavelength validation, so rigor appears adequate but not exceptional."
+        }
+      },
+      "notebooklm_recommendation": "Medium-high priority for NotebookLM; high priority for radio and LRD-transition topics, but lower priority for general LRD population studies"
     },
     {
       "bibtex_key": "2026MNRAS.546ag124K",
@@ -26197,10 +26318,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.030461538461541,
+    "average_score": 8.02664624808576,
     "median_score": 8.4,
-    "high_relevance_count": 577,
-    "moderate_relevance_count": 50,
+    "high_relevance_count": 578,
+    "moderate_relevance_count": 52,
     "low_relevance_count": 23
   }
 }

@@ -2,7 +2,7 @@
 NOTEBOOKLM PAPER LIST
 ================================================================================
 
-Generated: 2026-12-15T06:21:59.154700
+Generated: 2026-12-16T06:21:02.482151
 Total papers: 250
   - LRD papers: 200
   - Kick_off papers: 50
@@ -13,35 +13,35 @@ LRD PAPERS (Top 200 by relevance score)
 
   1. 2508.21748  (score: 9.7, key: 2026Natur.653.1017J)
   2. 2511.21820  (score: 9.6, key: 2026MNRAS.551g1567D)
-  3. 2604.13000  (score: 9.5, key: 2026arXiv260413000L)
-  4. 2606.09721  (score: 9.5, key: 2026arXiv260609721P)
-  5. 2606.09970  (score: 9.5, key: 2026arXiv260609970J)
-  6. 2606.23778  (score: 9.5, key: 2026arXiv260623778S)
-  7. 2602.20247  (score: 9.4, key: 2026ApJ..1012..226P)
-  8. 2606.31515  (score: 9.4, key: 2026arXiv260631515N)
-  9. 2508.20177  (score: 9.4, key: 2026ApJ..1003..234R)
- 10. 2607.26269  (score: 9.4, key: 2026arXiv260726269Y)
- 11. 2511.07515  (score: 9.4, key: 2026ApJ..1004..153K)
- 12. 2503.16595  (score: 9.4, key: 2026Natur.649..574R)
- 13. 2611.37914  (score: 9.3, key: 2026arXiv261137914Z)
- 14. 2610.18968  (score: 9.3, key: 2026arXiv261018968P)
- 15. 2512.15853  (score: 9.3, key: 2026ApJ..1003...96B)
- 16. 2505.04609  (score: 9.3, key: 2025ApJ...989L...7T)
- 17. 2611.00202  (score: 9.3, key: 2026arXiv261100202J)
- 18. 2606.23683  (score: 9.3, key: 2026arXiv260623683R)
- 19. 2605.21574  (score: 9.3, key: 2026ApJ..1012...75L)
- 20. 2512.02096  (score: 9.3, key: 2026NatAs..10.1372F)
- 21. 2607.09647  (score: 9.3, key: 2026arXiv260709647I)
- 22. 2604.09177  (score: 9.2, key: 2026MNRAS.550g1220I)
- 23. 2612.08796  (score: 9.2, key: 2026arXiv261208796W)
- 24. 2612.05800  (score: 9.2, key: 2026arXiv261205800C)
- 25. 2602.02702  (score: 9.2, key: 2026ApJ..1002L...4B)
- 26. 2610.34552  (score: 9.2, key: 2026arXiv261034552C)
- 27. 2503.11752  (score: 9.2, key: 2026MNRAS.547ag401D)
- 28. 2609.22623  (score: 9.2, key: 2026arXiv260922623W)
- 29. 2609.10803  (score: 9.2, key: 2026arXiv260910803G)
- 30. 2609.00112  (score: 9.2, key: 2026arXiv260900112K)
- 31. 2601.18864  (score: 9.2, key: 2026arXiv260118864S)
+  3. 2601.18864  (score: 9.6, key: 2026A&A...716A..31S)
+  4. 2604.13000  (score: 9.5, key: 2026arXiv260413000L)
+  5. 2606.09721  (score: 9.5, key: 2026arXiv260609721P)
+  6. 2606.09970  (score: 9.5, key: 2026arXiv260609970J)
+  7. 2606.23778  (score: 9.5, key: 2026arXiv260623778S)
+  8. 2602.20247  (score: 9.4, key: 2026ApJ..1012..226P)
+  9. 2606.31515  (score: 9.4, key: 2026arXiv260631515N)
+ 10. 2508.20177  (score: 9.4, key: 2026ApJ..1003..234R)
+ 11. 2607.26269  (score: 9.4, key: 2026arXiv260726269Y)
+ 12. 2511.07515  (score: 9.4, key: 2026ApJ..1004..153K)
+ 13. 2503.16595  (score: 9.4, key: 2026Natur.649..574R)
+ 14. 2611.37914  (score: 9.3, key: 2026arXiv261137914Z)
+ 15. 2610.18968  (score: 9.3, key: 2026arXiv261018968P)
+ 16. 2512.15853  (score: 9.3, key: 2026ApJ..1003...96B)
+ 17. 2505.04609  (score: 9.3, key: 2025ApJ...989L...7T)
+ 18. 2611.00202  (score: 9.3, key: 2026arXiv261100202J)
+ 19. 2606.23683  (score: 9.3, key: 2026arXiv260623683R)
+ 20. 2605.21574  (score: 9.3, key: 2026ApJ..1012...75L)
+ 21. 2512.02096  (score: 9.3, key: 2026NatAs..10.1372F)
+ 22. 2607.09647  (score: 9.3, key: 2026arXiv260709647I)
+ 23. 2604.09177  (score: 9.2, key: 2026MNRAS.550g1220I)
+ 24. 2612.08796  (score: 9.2, key: 2026arXiv261208796W)
+ 25. 2612.05800  (score: 9.2, key: 2026arXiv261205800C)
+ 26. 2602.02702  (score: 9.2, key: 2026ApJ..1002L...4B)
+ 27. 2610.34552  (score: 9.2, key: 2026arXiv261034552C)
+ 28. 2503.11752  (score: 9.2, key: 2026MNRAS.547ag401D)
+ 29. 2609.22623  (score: 9.2, key: 2026arXiv260922623W)
+ 30. 2609.10803  (score: 9.2, key: 2026arXiv260910803G)
+ 31. 2609.00112  (score: 9.2, key: 2026arXiv260900112K)
  32. 2512.03281  (score: 9.2, key: 2026ApJ..1006..165B)
  33. 2612.17552  (score: 9.1, key: 2026arXiv261217552S)
  34. 2606.03522  (score: 9.1, key: 2026arXiv260603522A)
@@ -273,6 +273,7 @@ ARXIV IDs ONLY (for automated processing)
 
 2508.21748
 2511.21820
+2601.18864
 2604.13000
 2606.09721
 2606.09970
@@ -301,7 +302,6 @@ ARXIV IDs ONLY (for automated processing)
 2609.22623
 2609.10803
 2609.00112
-2601.18864
 2512.03281
 2612.17552
 2606.03522
@@ -529,9 +529,6 @@ HIGH-SCORING PAPERS WITHOUT ARXIV ID (score >= 7.0)
 These papers have high relevance scores but lack arXiv eprint field.
 They were excluded from NotebookLM list but may be worth adding manually.
 
-[9.6] 2026A&A...716A..31S
-    Inside the cocoon: A comprehensive explanation of the spectra of little red dots
-
 [9.4] 2026arXiv260328335T
     A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7
 
@@ -552,6 +549,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [9.2] 2026arXiv260404216M
     Wings of little dots: Exponential broad lines from a stratified BLR
+
+[9.2] 2026arXiv260118864S
+    Inside the cocoon: a comprehensive explanation of the spectra of Little Red Dots
 
 [9.1] 2026arXiv260719057J
     An (in)complete NIRSpec census of Balmer absorption in Type 1 AGN -- radiation-driven outflows in little red dots, quasars and variable stars
@@ -859,6 +859,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [8.4] 2026arXiv260117416S
     The rest ultraviolet to infrared spectral energy distributions of heavily reddened quasars are ``V-shaped'' and hot-dust poor
 
+[8.4] 2026arXiv260317967I
+    JWST Reveals Two Overmassive Black Hole Candidates in Dwarf Galaxies at z $\approx$ 0.7: Pushing Black Hole Searches into the Dwarf-Galaxy Regime
+
 [8.3] 2026arXiv261106026Z
     Spectroscopy-informed Deep Learning Searches for Photometric Little Red Dots in JWST Surveys
 
@@ -876,6 +879,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [8.3] 2025arXiv250703230R
     Little Red Dots from Ultra-Strongly Self-Interacting Dark Matter
+
+[8.3] 2026arXiv260722835G
+    Unsupervised selection and characterisation of Little Red Dots in JWST surveys with manifold learning
 
 [8.3] 2026arXiv260122213M
     Little Red Dots on FIRE: The Ability of Bursty Galaxies to Host an Abundant Population of High-Redshift AGN
@@ -898,14 +904,14 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [8.2] 2026arXiv260621105Z
     Little Red Dots as Supermassive Analogs of SS 433
 
+[8.2] 2026arXiv260529895S
+    Transient Signatures of Star-Envelope Collisions in Little Red Dots
+
 [8.2] 2025arXiv251107578D
     From Feedback-Free Star Clusters to Little Red Dots via Compaction
 
 [8.2] 2025arXiv251219666D
     A cosmologist's take on Little Red Dots
-
-[8.2] 2026A&A...716A..15G
-    Unsupervised selection and characterisation of little red dots in JWST surveys with manifold learning
 
 [8.2] 2025arXiv250408032M
     Counting Little Red Dots at $z<4$ with Ground-based Surveys and Spectroscopic Follow-up
@@ -930,6 +936,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [8.2] 2026arXiv260104955C
     Rapid emergence of overmassive black holes in the early Universe
+
+[8.2] 2026ApJ..1013...98S
+    Faint Active Galactic Nuclei Supplied 31\%-75\% of Hydrogen-ionizing Photons at z > 5
 
 [8.1] 2025arXiv250400075S
     Massive Black Holes Seeded by Dark Matter -- Implications for Little Red Dots and Gravitational Wave Signatures
@@ -1009,9 +1018,6 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [7.6] 2026arXiv260115960W
     JADES: A Prominent Galaxy Overdensity Candidate within the First 500 Myr
 
-[7.6] 2026A&A...716A.107I
-    JWST reveals two overmassive black hole candidates in dwarf galaxies at z {\ensuremath{\approx}} 0.7: Pushing black hole searches into the dwarf-galaxy regime
-
 [7.5] 2026arXiv260512141M
     Non-LTE atmosphere models of very luminous sources and their applicability to Little Red Dots, quasi-stars, and similar objects
 
@@ -1029,6 +1035,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [7.3] 2026arXiv260401684Z
     Smoluchowski Coagulation Equation and the Evolution of Primordial Black Hole Clusters
+
+[7.3] 2025arXiv250903283C
+    A two-phase model of galaxy formation: IV. Seeding and growing supermassive black holes in dark matter halos
 
 [7.3] 2024Conve2024....1P
     Tiny, compact galaxies are masters of disguise in the distant universe

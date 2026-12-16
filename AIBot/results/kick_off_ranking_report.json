@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T06:21:57.783830",
-  "total_papers": 265,
-  "successfully_scored": 265,
+  "generated_at": "2026-12-16T06:21:01.529337",
+  "total_papers": 266,
+  "successfully_scored": 266,
   "papers": [
     {
       "bibtex_key": "2026NatAs..10..868L",
@@ -10481,6 +10481,47 @@
       "notebooklm_recommendation": "Peripheral contextual reference; useful for early-galaxy boundary conditions but not a critical foundation for LRD-focused NotebookLM."
     },
     {
+      "bibtex_key": "2022PASP..134b5002W",
+      "title": "{The Near-infrared Imager and Slitless Spectrograph for the James Webb Space Telescope. II. Wide Field Slitless Spectroscopy}",
+      "abstract": "{We present the wide field slitless spectroscopy mode of the NIRISS instrument on the James Webb Space Telescope. This mode employs two orthogonal low-resolution (resolving power {\\ensuremath{\\approx}}150) grisms in combination with a set of six blocking filters in the wavelength range 0.8--2.3 {\\ensuremath{\\mu}}m to provide a spectrum of almost every source across the field-of-view. When combined with the low background, high sensitivity and high spatial resolution afforded by the telescope, this mode will enable unprecedented studies of the structure and evolution of distant galaxies. We describe the performance of the as-built hardware relevant to this mode and expected imaging and spectroscopic sensitivity. We discuss operational and calibration procedures to obtain the highest quality data. As examples of the observing mode usage, we present details of two planned Guaranteed Time Observations programs: The Canadian NIRISS Unbiased Cluster Survey and The NIRISS Survey for Young Brown Dwarfs and Rogue Planets.}",
+      "lrdIndex": 9,
+      "existing_tags": "",
+      "year": "2022",
+      "authors": "[Person('{Willott}, Chris J.'), Person(\"{Doyon}, Ren{\\\\'e}\"), Person('{Albert}, Loic'), Person('{Brammer}, Gabriel B.'), Person('{Dixon}, William V.'), Person('{Muzic}, Koraljka'), Person('{Ravindranath}, Swara'), Person('{Scholz}, Aleks'), Person('{Abraham}, Roberto'), Person(\"{Artigau}, {\\\\'E}tienne\"), Person('{Brada{\\\\v{c}}}, Maru{\\\\v{s}}a'), Person('{Goudfrooij}, Paul'), Person('{Hutchings}, John B.'), Person('{Iyer}, Kartheik G.'), Person('{Jayawardhana}, Ray'), Person('{LaMassa}, Stephanie'), Person('{Martis}, Nicholas'), Person('{Meyer}, Michael R.'), Person('{Morishita}, Takahiro'), Person('{Mowla}, Lamiya'), Person('{Muzzin}, Adam'), Person('{Noirot}, Ga{\\\\\"e}l'), Person('{Pacifici}, Camilla'), Person('{Rowlands}, Neil'), Person('{Sarrouh}, Ghassan'), Person('{Sawicki}, Marcin'), Person('{Taylor}, Joanna M.'), Person('{Volk}, Kevin'), Person('{Zabl}, Johannes')]",
+      "relevance_score": 4.6,
+      "justification": "This is a useful JWST/NIRISS WFSS instrument reference with moderate LRD-community citation frequency (lrdIndex=9), but it has no direct LRD, AGN, or black hole-evolution content. Its value is primarily technical: as-built performance, sensitivity, calibration, and operational details for NIRISS slitless spectroscopy that LRD studies may use when analyzing high-z spectra.",
+      "key_factors": [
+        "lrdIndex=9",
+        "No direct LRD or AGN content",
+        "Authoritative NIRISS WFSS as-built performance and calibration reference",
+        "Relevant for high-z emission-line/slitless spectroscopy methods",
+        "Generic distant-galaxy evolution framing only"
+      ],
+      "category_scores": {
+        "direct_lrd_connection": {
+          "score": 3.0,
+          "reasoning": "The paper is a JWST/NIRISS Wide Field Slitless Spectroscopy instrument paper and contains no direct discussion of Little Red Dots, high-z AGN, or black hole growth. Its relevance to LRD research is indirect: NIRISS WFSS can provide low-resolution slitless spectroscopy of high-z sources and emission-line candidates, but the paper itself does not connect to LRD physics or phenomenology."
+        },
+        "citation_frequency": {
+          "score": 6.5,
+          "reasoning": "lrdIndex=9 indicates moderate citation by LRD researchers. This is consistent with use as a technical/instrument reference for NIRISS WFSS observations or calibration rather than as a conceptual LRD science paper. It is not among the most heavily cited LRD foundational works, but the citation count confirms practical utility to the community."
+        },
+        "foundational_value": {
+          "score": 6.0,
+          "reasoning": "The paper provides authoritative as-built hardware description, sensitivity expectations, operational procedures, and calibration context for NIRISS WFSS. That is foundational for interpreting or reducing NIRISS grism data, including high-z galaxy spectra. However, it is not foundational for LRD theory, AGN accretion physics, or black hole-galaxy coevolution."
+        },
+        "methodological_innovation": {
+          "score": 5.0,
+          "reasoning": "The methodological value lies in documenting the NIRISS WFSS mode, orthogonal low-resolution grisms, blocking filters, and calibration/operations strategy. It is an instrument and survey-methodology reference rather than a new LRD-specific analysis technique. AI models may know the general NIRISS WFSS concept, but not the detailed as-built performance and operational caveats presented here."
+        },
+        "evolutionary_context": {
+          "score": 2.0,
+          "reasoning": "The abstract mentions enabling studies of distant galaxy structure and evolution, but the paper does not develop high-z galaxy evolution, AGN demographics, or black hole growth context relevant to LRDs. Its evolutionary framing is generic and instrumental rather than LRD-specific."
+        }
+      },
+      "notebooklm_recommendation": "Include as an instrument/methods reference for NIRISS WFSS data interpretation, not as a core LRD science or black hole evolution source."
+    },
+    {
       "bibtex_key": "2023LRR....26....2A",
       "title": "{Astrophysics with the Laser Interferometer Space Antenna}",
       "abstract": "{The Laser Interferometer Space Antenna (LISA) will be a transformative experiment for gravitational wave astronomy, and, as such, it will offer unique opportunities to address many key astrophysical questions in a completely novel way. The synergy with ground-based and space-born instruments in the electromagnetic domain, by enabling multi-messenger observations, will add further to the discovery potential of LISA. The next decade is crucial to prepare the astrophysical community for LISA's first observations. This review outlines the extensive landscape of astrophysical theory, numerical simulations, and astronomical observations that are instrumental for modeling and interpreting the upcoming LISA datastream. To this aim, the current knowledge in three main source classes for LISA is reviewed; ultra-compact stellar-mass binaries, massive black hole binaries, and extreme or interme-diate mass ratio inspirals. The relevant astrophysical processes and the established modeling techniques are summarized. Likewise, open issues and gaps in our understanding of these sources are highlighted, along with an indication of how LISA could help making progress in the different areas. New research avenues that LISA itself, or its joint exploitation with upcoming studies in the electromagnetic domain, will enable, are also illustrated. Improvements in modeling and analysis approaches, such as the combination of numerical simulations and modern data science techniques, are discussed. This review is intended to be a starting point for using LISA as a new discovery tool for understanding our Universe.}",
@@ -10894,11 +10935,11 @@
     }
   ],
   "statistics": {
-    "average_score": 7.3352830188679325,
+    "average_score": 7.325000000000008,
     "median_score": 7.8,
     "critical_count": 119,
     "high_value_count": 100,
-    "moderate_value_count": 43,
+    "moderate_value_count": 44,
     "low_priority_count": 3
   }
 }
