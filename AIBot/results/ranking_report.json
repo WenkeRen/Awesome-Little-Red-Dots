@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T06:20:45.203965",
-  "total_papers": 653,
-  "successfully_scored": 653,
+  "generated_at": "2026-12-17T06:21:47.044873",
+  "total_papers": 657,
+  "successfully_scored": 657,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -282,6 +282,46 @@
         "methodological_rigor": {
           "score": 9.0,
           "reasoning": "Analyzes a sample of ~20 LRDs with high-quality spectra, uses multiple independent line diagnostics, and provides statistical assessments (e.g., 40% show high ionization). The approach is thorough and well-suited to testing the proposed models."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261223282G",
+      "title": "{Skyfire: An Extreme Balmer-break Little Red Dot at $z = 3.72$ with Dense-gas Absorption and Near-infrared Dust Emission}",
+      "abstract": "{We present a panchromatic JWST study of the Red Cliff, a little red dot (LRD) at $z\\_{\\mathrm{spec}} = 3.721$ in the CEERS field, using HST and JWST/NIRCam and MIRI photometry (rest-frame 0.1-4.5 $μ$m) and JWST/NIRSpec G235M and G395M spectroscopy (0.37-1.1 $μ$m). Its photometry shows a strong Balmer break characterized by $f\\_{ν,\\mathrm{F200W}}/f\\_{ν,\\mathrm{F150W}} = 5.09 \\pm 0.73$, and a rest-frame NIR excess detected by MIRI. We model the spectral energy distribution with a nearly flat UV component, a blackbody component at $T\\_{\\mathrm{opt}} \\simeq 4150$ K modified by the Balmer break, and warm dust emission at $T\\_{\\mathrm{NIR}} \\simeq 590$ K. The NIR component carries a subdominant portion (28\\%) of the observed luminosity integrated from rest-frame UV to NIR bands. Broad H$α$, H$β$, and Pa$γ$ emission lines yield consistent single-epoch virial estimates of the black hole mass, $M\\_{\\mathrm{BH}} \\simeq 10^{7.7 \\pm 0.3}\\,M\\_\\odot$. The strong Balmer break and enhanced Balmer decrements of broad H$α$/H$β$ constrain the column and volume densities of the broad-line region gas to $N\\_{\\mathrm{H}} \\simeq 10^{24}\\,\\mathrm{cm}^{-2}$ and $n\\_{\\mathrm{H}} \\simeq 10^{10}\\,\\mathrm{cm}^{-3}$. Its H$α$ line absorption with a modest width and redshifted absorption center further suggests the presence of dense absorbers kinematically decoupled from the nuclear region. The Red Cliff thus offers a unique view of an LRD with typical rest-frame UV- to-optical spectral features but an additional NIR excess, potentially representing a transitional stage toward obscured active galactic nuclei with warm dust emission on $\\sim 0.1$ pc scales.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Guo}, Jingsong'), Person('{Inayoshi}, Kohei'), Person('{Onoue}, Masafusa'), Person('{Kocevski}, Dale D.'), Person('{Fujimoto}, Seiji'), Person('{Taylor}, Anthony J.'), Person('{Finkelstein}, Steven L.'), Person('{Kirkpatrick}, Allison'), Person('{Backhaus}, Bren E.'), Person('{Barro}, Guillermo'), Person('{Davis}, Kelcey'), Person('{Grogin}, Norman A.'), Person('{Hathi}, Nimish P.'), Person('{Kartaltepe}, Jeyhan S.')]",
+      "relevance_score": 9.4,
+      "justification": "This is an exceptionally relevant LRD paper: it provides a direct, panchromatic JWST/HST case study of a named LRD at z = 3.72 with strong constraints on its Balmer break, NIR excess, black hole mass, BLR gas density, and absorber kinematics. The combination of NIRSpec spectroscopy and NIRCam/MIRI photometry makes it highly valuable for LRD research, with only the single-object sample size and limited abstract-level methodological detail preventing a perfect score.",
+      "key_factors": [
+        "Direct LRD case study at z = 3.721",
+        "Panchromatic HST + JWST NIRCam/MIRI/NIRSpec data",
+        "Extreme Balmer break and MIRI NIR excess",
+        "Black hole mass and BLR gas density constraints",
+        "Transitional obscured-AGN interpretation with warm dust"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is directly and centrally about a Little Red Dot: it presents a detailed case study of the Red Cliff, an LRD at z_spec = 3.721, and focuses on its extreme Balmer break, NIR excess, broad-line AGN signatures, and possible transitional obscured-AGN nature."
+        },
+        "observational_techniques": {
+          "score": 10.0,
+          "reasoning": "It uses a comprehensive panchromatic dataset: HST plus JWST/NIRCam and MIRI photometry covering rest-frame 0.1-4.5 μm, and JWST/NIRSpec G235M/G395M spectroscopy covering 0.37-1.1 μm, including broad Hα, Hβ, and Paγ. This is exactly the multi-band JWST approach central to current LRD research."
+        },
+        "physical_properties": {
+          "score": 9.5,
+          "reasoning": "The abstract reports strong constraints on key LRD physical properties: a Balmer break with F200W/F150W = 5.09 ± 0.73, a T_opt ≈ 4150 K blackbody component, warm dust at T_NIR ≈ 590 K, a 28% NIR luminosity contribution, M_BH ≈ 10^7.7±0.3 M_sun, BLR gas N_H ≈ 10^24 cm^-2 and n_H ≈ 10^10 cm^-3, and redshifted Hα absorption indicating dense, kinematically decoupled absorbers."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The Red Cliff is a unique LRD with typical rest-frame UV-to-optical features plus a MIRI-detected NIR excess, potentially representing a transitional stage toward an obscured AGN with warm dust on ~0.1 pc scales. This is high-impact for LRD interpretation, though the single-object nature limits broad statistical generalizability."
+        },
+        "methodological_rigor": {
+          "score": 8.5,
+          "reasoning": "The study combines multi-component SED modeling with multiple broad emission lines yielding consistent single-epoch virial black hole mass estimates, and uses Balmer decrements to constrain BLR gas conditions. The abstract does not detail all systematic uncertainties or model degeneracies, and the analysis is based on one object, which slightly tempers the rigor score."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -1985,6 +2025,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "Introduces a novel continuous metric and applies it to a large, well-defined sample. The statistical approach is sound, but the reliance on photometric selection and limited spectroscopy may introduce some uncertainties. The conclusions are well-supported by the data."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261223124J",
+      "title": "{Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins}",
+      "abstract": "{We present a systematic study of the rest-frame near- and mid-infrared (MIR) emission of individual Little Red Dots (LRDs), assembling all publicly available JWST/MIRI imaging covering 87 spectroscopically confirmed LRDs from A. de Graaff et al. 2026 across seven extragalactic fields. The median spectral energy distribution (SED) in $νFν$ declines slightly from rest-frame 1 $μ$m to 1.5 $μ$m and remains approximately flat to $\\sim4$ $μ$m, but substantial variations are observed across the sample. LRDs with larger EW([OIII]), bluer UV continua, weaker Balmer breaks, and lower $L\\_{5100}$ exhibit stronger MIR emission relative to optical light, with little dependence on EW(H$α$). Partial- correlation analyses identify EW([OIII]) as the strongest independent correlate of the MIR-to-optical ratio. Subtraction of the continua estimated using four different prescriptions, including a model-independent one, reveals an additional emission component rising from $\\sim1.5$ $μ$m toward $\\sim5$ $μ$m that also correlates with EW([OIII]). Its spectral shape is consistent with both $\\sim1000$ K thermal dust emission and free-free emission from a dense envelope at $\\sim6000$-$8000$ K, whereas a star-formation-dominated origin is disfavored by ALMA constraints and comparisons with [OIII]-matched non-LRD galaxies. Decomposition of H$α$ for a subsample with NIRSpec grating spectroscopy reveals that [OIII] closely follows the narrow rather than the broad H$α$ component, with the narrow- line luminosities following the same scaling relation as non-LRD galaxies. The MIR excess and [OIII] emission likely arise on markedly different physical scales. Their strong correlation may reflect a connection between the material surrounding the LRD central engine and the physical conditions on its host scales.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Ji}, Zhiyuan'), Person('{Giavalisco}, Mauro'), Person('{Gentile}, Fabrizio'), Person('{Rieke}, George H.'), Person('{Williams}, Christina C.'), Person('{Alberts}, Stacey'), Person('{Sun}, Yang'), Person('{Daddi}, Emanuele'), Person('{Elbaz}, David'), Person('{Davis}, Kelcey'), Person('{Lyu}, Jianwei'), Person('{Rieke}, Marcia')]",
+      "relevance_score": 9.0,
+      "justification": "This paper is highly relevant to LRD research because it directly analyzes MIR emission from 87 spectroscopically confirmed LRDs and uses that emission to test their physical origins. Its combination of JWST/MIRI imaging, NIRSpec spectroscopy, ALMA constraints, and multiple continuum-subtraction methods provides strong observational and methodological value. The main limitations are the interpretive degeneracy between dust and free-free explanations and reliance on publicly available heterogeneous data.",
+      "key_factors": [
+        "Directly studies 87 spectroscopically confirmed Little Red Dots",
+        "JWST/MIRI rest-frame near- and mid-infrared SED analysis",
+        "NIRSpec grating spectroscopy of H-alpha and [OIII]",
+        "Tests dust, free-free, and star-formation origins",
+        "Uses ALMA constraints and [OIII]-matched non-LRD comparisons",
+        "Large sample across seven extragalactic fields"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is centrally and explicitly about Little Red Dots, presenting a systematic study of 87 spectroscopically confirmed LRDs and directly addressing their MIR SED diversity and physical origins."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "It combines all publicly available JWST/MIRI imaging across seven extragalactic fields with NIRSpec grating spectroscopy for a subsample and ALMA constraints, plus SED decomposition and partial-correlation analysis."
+        },
+        "physical_properties": {
+          "score": 9.0,
+          "reasoning": "The study measures MIR-to-optical ratios, correlates them with EW([OIII]), UV slope, Balmer break, and L5100, identifies an additional MIR excess component, and tests thermal dust, free-free, and star-formation origins while connecting [OIII] to narrow H-alpha."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "A large, homogeneous LRD sample with MIR constraints can strongly inform the AGN-versus-starburst debate and the nature of LRD central engines, though the conclusions remain partly interpretive and based on public heterogeneous data."
+        },
+        "methodological_rigor": {
+          "score": 8.5,
+          "reasoning": "The analysis is systematic and includes four continuum-subtraction prescriptions, a model-independent check, partial-correlation controls, ALMA constraints, and [OIII]-matched non-LRD comparisons; limitations include heterogeneous public MIRI coverage and degeneracy between dust and free-free interpretations."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -23880,6 +23961,47 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261223169H",
+      "title": "{Little Red Dots and Other Overmassive Black Holes from Primordial Black Hole Seeds: A Two-Stage Model for Structure Formation}",
+      "abstract": "{JWST has revealed a population of compact, red sources at $z \\sim 4$-$10$, the Little Red Dots (LRDs), many hosting broad-line active galactic nuclei with black holes overmassive relative to their stellar hosts. Other JWST broad-line AGN, including Little Blue Dots and GN-z11, host similarly overmassive black holes, while compact stellar systems of comparable baryonic mass show little evidence of an overmassive central black hole. We propose that this dichotomy arises from two-stage structure formation seeded by primordial black holes (PBHs). In Stage I, PBHs of $10^3$-$10^4\\,M\\_\\odot$ accrete dark matter linearly during matter domination, forming minihaloes in which gas can collapse onto the PBH at $z rsim 20$, hundreds of Myr before typical $Λ$CDM haloes of the same final baryon mass assemble. This head start, combined with the high seed mass, allows Eddington- limited growth, if sustained, to produce overmassive black holes by $z \\sim 6$-$10$. The disappearance of LRDs below $z \\sim 4$ would reflect the growth of their hosts in Stage II, which disrupts the compact accretion environment that sustains the LRD phase, while inhomogeneous reionization impedes the entry of late-joining seeds. The model offers a common origin for overmassive black holes, compact stellar systems and the most massive black holes of the first billion years.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Haehnelt}, Martin G.')]",
+      "relevance_score": 6.4,
+      "justification": "The paper is highly relevant to LRD research because it proposes a direct theoretical origin for LRDs and related overmassive black holes, including their redshift evolution and disappearance. However, it is a speculative model with no new observations and limited quantitative methodology or explicit testable predictions in the abstract, reducing its immediate empirical impact.",
+      "key_factors": [
+        "Directly addresses LRD origin and overmassive black holes",
+        "Proposes primordial black hole seeds and two-stage formation",
+        "Explains LRD disappearance below z~4",
+        "Connects LRDs to Little Blue Dots and GN-z11",
+        "Purely theoretical with no new observational analysis",
+        "Speculative and lacks detailed quantitative predictions in abstract"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper directly targets Little Red Dots, proposing a primordial-black-hole-seeded two-stage formation model to explain their overmassive broad-line AGN, compact nature, and disappearance below z~4. It also connects LRDs to other overmassive black holes such as Little Blue Dots and GN-z11."
+        },
+        "observational_techniques": {
+          "score": 2.0,
+          "reasoning": "This is a theoretical/modeling paper with no new JWST observations, data reduction, or observational analysis. It uses existing JWST LRD and broad-line AGN findings only as motivation."
+        },
+        "physical_properties": {
+          "score": 7.5,
+          "reasoning": "The model addresses key physical properties including BH seed mass, Eddington-limited growth, host baryonic mass, compact accretion environments, delayed structure formation, and reionization effects. However, the abstract does not provide detailed quantitative predictions for LRD luminosities, sizes, or black-hole-to-stellar mass ratios."
+        },
+        "scientific_impact": {
+          "score": 7.0,
+          "reasoning": "The paper tackles a central LRD debate—the origin of overmassive black holes and their relation to compact stellar systems—and offers a unifying, potentially testable scenario. Its impact is somewhat limited by the speculative nature of primordial black hole seeding and the lack of explicit observational predictions in the abstract."
+        },
+        "methodological_rigor": {
+          "score": 5.0,
+          "reasoning": "The two-stage PBH-seeded scenario is physically motivated and internally coherent at the level described, but the abstract suggests a largely qualitative argument. It does not demonstrate detailed calculations, PBH abundance constraints, merger/formation rates, or statistical comparison with JWST LRD demographics."
+        }
+      },
+      "notebooklm_recommendation": "Medium-high priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260906926Z",
       "title": "{Little Red Dot Cosmology: A Matter-Era Baryon Acoustic Oscillations Probe of $Λ$CDM}",
       "abstract": "{The discovery of Little Red Dots (LRDs) with JWST provides a new source population for cosmology in a largely unmapped period of cosmic history. LRDs are most numerous at $4\\lesssim z\\lesssim9$, thereby bridging existing low-redshift large-scale-structure measurements and the cosmic microwave background. In this epoch, the Universe is deep in the matter-dominated era, where dark energy is dynamically negligible and the expansion history is tightly predicted in $Λ$CDM, making these redshifts a clean test of the standard cosmological model. Recent measurements indicate that LRDs have number densities of $\\bar n\\sim10^{-4}$ $h^3$ Mpc$^{-3}$, a bias rising from $b\\sim 3$ to $\\sim8$ over this interval, and distinctive spectrophotometric signatures -- a remarkably favorable combination for baryon acoustic oscillation (BAO) measurements. Using a Fisher forecast with these fiducial inputs, we find that a wide-field spectroscopic survey of LRDs over a DESI-like (14,000 deg$^2$) footprint delivers a percent- level isotropic distance scale measurement of $D\\_V/r\\_d$ across four bins spanning $4\\lesssim z\\lesssim9$. LRDs are therefore a compelling target for future wide-field near- to mid-infrared spectroscopy aimed at mapping large-scale structure deep into the matter-dominated era.}",
@@ -25322,6 +25444,47 @@
       "notebooklm_recommendation": "Low-to-moderate priority; include only as a speculative extension linking LRDs to astrobiology, not as core LRD literature."
     },
     {
+      "bibtex_key": "2026arXiv261223485S",
+      "title": "{Expedited growth of intermediate-mass black holes fed by repeated tidal disruption of stars}",
+      "abstract": "{Intermediate-mass black holes (IMBHs) at high redshift are candidate ``seeds'' of supermassive black holes (SMBHs). Dense globular clusters can be the environment for IMBH formation, where runaway stellar and black hole collisions may ultimately produce a central IMBH. We investigate how efficiently such an IMBH can grow through repeated tidal disruption events (TDEs), and how this growth is affected by a gaseous envelope built up from the debris of disrupted stars. We perform loss-cone calculations of the rate at which stars feed the IMBH, considering the self- built gaseous envelope. Gas friction and tidal capture dominate over two-body relaxation for tightly bound orbits. For a $10^3$--$10^4\\,\\rm M\\_\\odot$ IMBH in our fiducial cluster model, the mass-feeding rate is $\\sim 10^{-4}\\,\\rm M\\_\\odot\\,yr^{-1}$ without gas and increases by a factor of $\\sim 3$--5 when the envelope mass is comparable to the IMBH mass. Stars more massive than the mean stellar mass dominate the mass supply. Strong mass segregation and binaries can raise the mass-feeding rate. The resulting accretion is super-Eddington for $M\\_{\\rm BH}\\lesssim 10^4\\,\\rm M\\_\\odot$ but sub-Eddington for $M\\_{\\rm BH}\\sim 10^7\\,\\rm M\\_\\odot$. If stars captured by the envelope are ablated, the observable TDE rate is suppressed by a factor of $\\sim 3$--6. Repeated TDEs, aided by a self-built gaseous envelope, can grow IMBHs rapidly in dense high-redshift nuclear star clusters without any external gas supply, but this channel is inefficient for the later growth of SMBHs. The resulting dense, optically thick, quasi-spherical envelope around a super- Eddington IMBH resembles some proposed models of the JWST ``little red dots.''}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Shi}, Yanlong')]",
+      "relevance_score": 4.1,
+      "justification": "This is a solid theoretical paper on IMBH seed growth through repeated tidal disruption events in dense star clusters, with a well-constructed loss-cone plus gaseous-envelope calculation. Its relevance to LRD research is peripheral: LRDs appear only in a single closing sentence as a phenomenological analogy to the predicted dense, optically thick, quasi-spherical envelope around a super-Eddington IMBH. It provides useful theoretical background for gas-poor LRD formation channels but contains no LRD observations, sample analysis, or quantitative comparison to LRD data.",
+      "key_factors": [
+        "LRDs mentioned only in the final sentence as a speculative analogy",
+        "No JWST or other observational data; purely theoretical loss-cone modeling",
+        "Predicts optically thick quasi-spherical envelope around super-Eddington IMBH — relevant to LRD structure models",
+        "Super-Eddington accretion only for M_BH <~ 1e4 Msun; sub-Eddington by ~1e7 Msun",
+        "Self-consistent treatment of gaseous envelope enhancing mass-feeding by 3-5x",
+        "Relevant to BH seeding and compact-source formation channels, not LRD demographics"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 3.0,
+          "reasoning": "The paper's central subject is intermediate-mass black hole (IMBH) growth via repeated tidal disruption events in dense globular/nuclear star clusters — a black-hole seed-formation problem, not an LRD study. LRDs are invoked only in the final sentence of the abstract as a speculative phenomenological parallel ('resembles some proposed models of the JWST little red dots'). There is no sample of LRDs, no LRD photometry or spectroscopy, and no dedicated analysis of LRD demographics, redshifts, or spectral shapes. The connection is a one-line interpretive remark rather than a research focus."
+        },
+        "observational_techniques": {
+          "score": 2.0,
+          "reasoning": "The work is entirely theoretical/numerical, based on loss-cone calculations of stellar feeding rates with a self-consistently built gaseous envelope. No JWST (NIRCam/NIRSpec/MIRI) data, no imaging or spectroscopic techniques, and no observational sample selection are involved. The only observational quantities touched are predicted TDE rates (suppressed by a factor of ~3-6 if captured stars are ablated) and predicted envelope properties, which are not compared against any LRD dataset."
+        },
+        "physical_properties": {
+          "score": 5.5,
+          "reasoning": "The paper does derive physical properties directly germane to LRD phenomenology: super-Eddington accretion for M_BH <~ 1e4 Msun, sub-Eddington behavior at ~1e7 Msun, mass-feeding rates of ~1e-4 Msun/yr enhanced by factors of 3-5 from a self-built envelope, and — most relevantly — a dense, optically thick, quasi-spherical envelope around a super-Eddington IMBH, which is precisely the structural ingredient invoked in several LRD models (compact red sources with broad Balmer lines and hot dust). However, these properties are computed for cluster IMBHs rather than for the actual LRD population, and no LRD observables (SED shape, line widths, sizes, BH masses) are modeled or matched."
+        },
+        "scientific_impact": {
+          "score": 4.5,
+          "reasoning": "The paper addresses a live question — whether repeated TDEs can grow IMBH seeds rapidly without external gas supply — and its conclusion that this channel is efficient for IMBH growth but inefficient for later SMBH growth is a useful constraint for seeding scenarios. Its relevance to LRDs is indirect but non-trivial: it offers a gas-poor, cluster-based formation pathway that could produce compact super-Eddington sources with optically thick envelopes, which is one of several competing LRD interpretations (versus e.g. dusty starbursts or massive compact galaxies). Impact on LRD research specifically is limited because the prediction is not tied to LRD number densities, luminosity functions, or redshift evolution."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The methodology appears well developed for its stated problem: loss-cone calculations with explicit treatment of gas friction and tidal capture dominating over two-body relaxation on tightly bound orbits, a fiducial cluster model, exploration of mass segregation and binary hardening, and ablation of captured stars to derive an observable TDE rate. The self-consistent inclusion of the gaseous envelope built from prior debris is a genuine methodological advance over gas-free treatments. Limitations for our purposes are that the modeling is idealized (fiducial cluster, no radiation-hydrodynamics of the envelope) and that the LRD connection is asserted rather than tested quantitatively."
+        }
+      },
+      "notebooklm_recommendation": "Low-to-moderate priority for NotebookLM — include as theoretical background on super-Eddington IMBH envelopes and gas-poor formation channels that could underlie some LRD interpretations, but do not treat as a core LRD reference."
+    },
+    {
       "bibtex_key": "2026arXiv260920022R",
       "title": "{Rapid Dark Growth of Seed Black Holes in Self-Interacting Dark Matter}",
       "abstract": "{The rapid emergence of massive black holes in the early Universe, possibly related to Little Red Dots, challenges conventional growth from light seeds. Dark-matter accretion offers a distinct route, and self-interacting dark matter (SIDM) makes it possible by behaving as a collisional fluid. We show that gas inflow can drive strong local contraction of an SIDM halo, assembling a dense reservoir around a pre-existing black-hole seed. The seed then enters a rapid dark-growth phase and can gain several orders of magnitude in mass within less than $1$ Myr before transitioning to slower accretion. We self-consistently follow this process by solving the spherical Euler equations with SIDM self-gravity, collisional heat transport, and an absorbing black-hole sink, rather than imposing an accretion history. The growth depends most strongly on halo mass, with weaker sensitivity to inflowing gas fraction, nuclear size, and seed mass. Gas-inflow-driven SIDM accretion therefore provides an efficient pathway for producing massive black holes in the early Universe.}",
@@ -26318,10 +26481,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.02664624808576,
+    "average_score": 8.021765601217655,
     "median_score": 8.4,
-    "high_relevance_count": 578,
-    "moderate_relevance_count": 52,
+    "high_relevance_count": 580,
+    "moderate_relevance_count": 54,
     "low_relevance_count": 23
   }
 }
