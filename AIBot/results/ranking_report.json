@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T06:21:47.044873",
-  "total_papers": 657,
-  "successfully_scored": 657,
+  "generated_at": "2026-12-18T06:22:59.164092",
+  "total_papers": 658,
+  "successfully_scored": 658,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -7376,6 +7376,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "The method is well motivated: normalizing local Sy1 spectra by broad H-alpha and 5100 A continuum and stacking to reproduce LRD NIR/MIR emission. The paper acknowledges limitations such as factor-of-three agreement, modest extinction assumptions, and the need for a more reddened disc and lower torus efficiency than local Sy1s."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261225810Z",
+      "title": "{Multi-band Extended Emission in CEERS Little Red Dots}",
+      "abstract": "{Little Red Dots (LRDs) may represent an early phase of black hole growth, with inferred black hole masses often exceeding expectations from local black hole--stellar mass relations. However, the stellar emission from their host galaxies remains poorly constrained. In this work, we investigate extended emission around 46 LRDs in the CEERS field using JWST/NIRCam imaging in six bands from F115W to F444W. We stack the residual images after subtracting the best-fit point sources and measure the extended-component photometry through two-dimensional image decomposition. The stacked residuals reveal extended emission in all six bands, with annular signal-to-noise ratios of approximately 4--15 and the strongest detection in F356W. The stacked extended-to-total flux ratio decreases monotonically from 0.57 in F115W to 0.26 in F444W. Fitting the stacked extended-component photometry at an adopted redshift of $z=6.11$ with a galaxy model yields $\\log\\_{10}(M\\_*/M\\_\\odot)=8.76^{+0.13}\\_{-0.19}$ and $A\\_V=0.53^{+0.25}\\_{-0.22}$. The galaxy model provides a better fit to the six-band photometry than the tested pure-nebular models constructed using the mean point-source spectral energy distribution (SED) of the CEERS LRDs, with a total $χ^2$ of 0.7 compared with 14.65--17.95 for the pure-nebular models. Our results favor a substantial contribution from stellar populations in the host galaxies of LRDs, although photoionized gas may also contribute to the extended emission.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Zhao}, Xiaohan'), Person('{Ding}, Xuheng'), Person('{Zhang}, Yiyang'), Person('{Battisti}, A. J.'), Person('{Chen}, Chang-Hao'), Person('{Cox}, Isa G.'), Person('{Faisst}, Andreas'), Person('{Gozaliasl}, Ghassem'), Person('{Ho}, Luis C.'), Person('{Jin}, Shuowen'), Person('{Kartaltepe}, Jeyhan'), Person('{Liao}, Kai'), Person('{Li}, Zi-Jian'), Person('{Tanaka}, Takumi S.'), Person('{You}, Bei')]",
+      "relevance_score": 8.7,
+      "justification": "This paper is highly relevant to LRD research because it directly measures extended host emission around a sizable sample of CEERS LRDs using multi-band JWST/NIRCam imaging. It provides useful constraints on host stellar mass, dust, and the stellar versus nebular origin of LRD emission, with solid stacking and model-comparison methodology. The main limitations are the stacked analysis and adopted redshift, which prevent object-by-object host characterization.",
+      "key_factors": [
+        "46 CEERS Little Red Dots",
+        "JWST/NIRCam six-band imaging",
+        "Residual stacking and 2D decomposition",
+        "Host stellar mass and dust attenuation constraints",
+        "Stellar versus pure-nebular host emission test",
+        "Relevance to black-hole--stellar mass relation"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "Directly investigates 46 CEERS Little Red Dots and their host-galaxy extended emission, addressing a central open question in LRD research."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "Uses JWST/NIRCam imaging in six bands from F115W to F444W, with residual stacking after point-source subtraction and two-dimensional image decomposition."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "Constrains host stellar mass, dust attenuation, extended-to-total flux ratios, and the relative contribution of stellar populations versus photoionized gas."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "Addresses the important LRD host-galaxy and black-hole--stellar mass relation debate by favoring substantial stellar host emission over purely nebular models."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The stacking and model-comparison approach is strong, though reliance on a stacked adopted redshift and point-source subtraction systematics limits individual-object constraints."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -26481,9 +26522,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.021765601217655,
+    "average_score": 8.022796352583587,
     "median_score": 8.4,
-    "high_relevance_count": 580,
+    "high_relevance_count": 581,
     "moderate_relevance_count": 54,
     "low_relevance_count": 23
   }
