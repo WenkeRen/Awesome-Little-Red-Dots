@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T06:22:59.164092",
-  "total_papers": 658,
-  "successfully_scored": 658,
+  "generated_at": "2026-12-19T06:21:09.782414",
+  "total_papers": 663,
+  "successfully_scored": 663,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -2470,6 +2470,46 @@
         "methodological_rigor": {
           "score": 8.5,
           "reasoning": "The analysis uses a large sample, statistical lower limits, 95% confidence incidence limits, local comparisons, and multiple model tests; the abstract does not provide full details on selection or systematics."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261227346I",
+      "title": "{Iron before its time: prompt Type Ia supernova enrichment in rapidly growing black hole hosts}",
+      "abstract": "{The JWST has uncovered a population of compact, abundant, high-redshift sources, known as little red dots (LRDs), likely associated with fast-growing black holes in small developing galaxies. Understanding their assembly is key to revealing the early coevolution of black holes and galaxies, but their faint and compact host galaxies are difficult to study directly. Chemical enrichment instead offers a unique probe of their stellar populations and assembly histories. In particular, the substantial iron enrichment observed in LRDs could arise from either Type Ia supernovae (SNe), implying prior star formation and delayed enrichment, or pair-instability supernovae (PISNe), pointing to a massive, young stellar population. The stable nickel-to-iron ratio is a powerful tool to distinguish the enrichment processes, as Type Ia SNe produce significantly more stable nickel relative to iron than PISNe. Here we report the first simultaneous detections of [Fe II]$\\lambda7155$ and [Ni II]$\\lambda7379$ in two individual LRDs at $2<z<4$, yielding [Ni/Fe] abundance ratios consistent with Type-Ia enrichment. We further detect both lines in a stacked spectrum of an independent LRD sample at $4<z<6$, extending this abundance pattern across the broader LRD population to the higher redshifts. A similar [Ni/Fe] abundance ratio is also found in a local LRD analog. These measurements imply that star formation in LRD host galaxies began sufficiently early for Type Ia SNe to contribute by the observed epochs, linking the chemical enrichment of LRDs to the formation environments of massive black hole seeds.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Inayoshi}, Kohei'), Person('{Tanaka}, Takumi'), Person('{Akins}, Hollis'), Person('{Harikane}, Yuichi'), Person('{Fujimoto}, Seiji'), Person('{Kokubo}, Mitsuru'), Person('{Onoue}, Masafusa'), Person('{Chen}, Changhao'), Person('{Fei}, Qinyue'), Person('{Ho}, Luis C.'), Person('{Hoshi}, Atsushi'), Person('{Jiang}, Linhua'), Person('{Lin}, Xiaojing'), Person('{Zhang}, Zijian'), Person('{Carl}, Naomi'), Person('{Casey}, Caitlin M.'), Person('{Ding}, Xuheng'), Person('{Faisst}, Andreas L.'), Person('{Silverman}, John D.'), Person('{Kartaltepe}, Jeyhan'), Person('{Kokorev}, Vasily'), Person('{Toft}, Sune')]",
+      "relevance_score": 9.0,
+      "justification": "This paper is highly relevant to LRD research because it directly probes the chemical enrichment and assembly histories of LRD host galaxies using JWST spectroscopy of [Fe II] and [Ni II]. The detection of Type Ia-like [Ni/Fe] ratios in individual and stacked LRD samples provides a novel constraint on early star formation and black hole seed environments, with strong implications for LRD formation models.",
+      "key_factors": [
+        "Direct LRD focus across multiple redshift bins",
+        "JWST spectroscopic detections of [Fe II] and [Ni II]",
+        "Individual LRD detections plus stacked high-redshift sample",
+        "Type Ia versus pair-instability supernova discrimination",
+        "Implications for early star formation and black hole seed environments"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is centrally focused on little red dots, using chemical enrichment in LRD hosts to infer their star-formation histories and connection to rapidly growing black holes. It analyzes individual LRDs at 2<z<4, a stacked LRD sample at 4<z<6, and a local LRD analog, making LRDs the primary subject rather than a secondary application."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "The study reports simultaneous detections of [Fe II] λ7155 and [Ni II] λ7379 in individual high-redshift LRDs and in a stacked spectrum, a technically demanding JWST-era spectroscopic measurement. The use of stacking extends the analysis to a broader, higher-redshift LRD population, and comparison with a local analog strengthens the observational approach."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper derives [Ni/Fe] abundance ratios to discriminate Type Ia supernova enrichment from pair-instability supernova enrichment, directly constraining the stellar populations, enrichment timescales, and assembly histories of LRD host galaxies. It links these chemical properties to early black-hole–galaxy coevolution and massive black hole seed environments."
+        },
+        "scientific_impact": {
+          "score": 9.0,
+          "reasoning": "The result addresses a key open question in LRD research: whether their iron enrichment arises from delayed Type Ia supernovae or prompt pair-instability supernovae. Evidence for Type Ia enrichment implies earlier star formation in LRD hosts and provides a new chemical diagnostic for connecting LRDs to massive black hole seed formation."
+        },
+        "methodological_rigor": {
+          "score": 8.5,
+          "reasoning": "The analysis combines detections in two individual LRDs, a stacked independent sample at higher redshift, and a local LRD analog, providing multiple lines of consistency. The [Ni/Fe] ratio is a physically motivated diagnostic, though the abstract alone does not detail line-fitting systematics, sample selection, or abundance uncertainties."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -8193,6 +8233,47 @@
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM - This paper provides a foundational theoretical framework that directly addresses the core mysteries of LRDs and should be central to any synthesis of the current state of LRD research."
+    },
+    {
+      "bibtex_key": "2026arXiv261227591M",
+      "title": "{Do little red dots evolve into little blue dots? On the hunt for transitioning objects}",
+      "abstract": "{The discovery of little blue dots (LBDs) adds another layer of complexity to the ongoing debate surrounding the physical nature of little red dots (LRDs). Both populations share their compactness, X-ray and radio weakness, and blue UV continua, but LBDs lack the characteristic red optical slopes of LRDs. Their similarities raise the question of whether these populations are physically connected. Within the black hole star (BH*) scenario, LBDs would represent a later evolutionary stage of LRDs, emerging as the column density of the gaseous envelope decreases and the underlying accretion disk becomes progressively exposed. This scenario predicts the existence of transitional objects (tLRDs) with characteristic blackbody-like continua, temperatures evolving from $\\sim6,000$ to $16,000$ K, and lifetimes potentially comparable to those of LRDs. This suggests that tLRDs could be as numerous as LRDs under comparable selection completeness. To test this evolutionary scenario, we conduct a search for such missing-link objects. However, we identify only three tLRD candidates in the spectroscopic DAWN JWST Archive, spanning a redshift range of $2<z<5$. We also develop a photometric diagnostic to identify further candidates, although its effectiveness is severely limited by degeneracies with galaxies exhibiting Balmer breaks and quiescent galaxies. Remarkably, all three spectroscopically identified candidates exhibit significant X-ray emission, and two show substantially higher dust masses than those typically inferred for LRDs. Their low number density and contrasting physical properties question whether LRDs evolve into LBDs through such a transitional phase.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person(\"{M{\\\\'e}rida}, Rosa M.\"), Person('{Sawicki}, Marcin'), Person('{Brada{\\\\v{c}}}, Maru{\\\\v{s}}a'), Person('{Iyer}, Kartheik G.'), Person('{Martis}, Nicholas S.'), Person('{Muzzin}, Adam'), Person('{Noirot}, Ga{\\\\\"e}l'), Person('{Rihtar{\\\\v{s}}i{\\\\v{c}}}, Gregor'), Person('{Willott}, Chris J.'), Person('{Antwi-Danso}, Jacqueline'), Person('{Gaspar}, Gaia'), Person('{Harshan}, Anishya'), Person('{Jude{\\\\v{z}}}, Jon'), Person('{Markov}, Vladan'), Person('{Merchant}, Maya'), Person('{Sok}, Visal')]",
+      "relevance_score": 8.7,
+      "justification": "This paper is highly relevant to LRD research because it directly tests a proposed evolutionary link between LRDs and LBDs through a search for transitional objects. It combines JWST spectroscopy, X-ray information, dust-mass estimates, and a photometric diagnostic, yielding a constraining negative result despite a small sample and photometric degeneracies.",
+      "key_factors": [
+        "Directly addresses LRD-to-LBD evolution",
+        "Targeted search for transitional tLRDs",
+        "JWST DAWN spectroscopic archive",
+        "X-ray and dust-mass constraints",
+        "Negative result constrains evolutionary scenario",
+        "Photometric diagnostic limited by degeneracies"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is directly centered on LRDs, their proposed evolutionary connection to LBDs, and a targeted search for transitional tLRD objects. It addresses a central open question in LRD research rather than treating LRDs as a secondary topic."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The study uses JWST spectroscopic data from the DAWN JWST Archive, supplements candidates with X-ray and dust-mass information, and develops a photometric diagnostic. The technique set is highly relevant, though the photometric diagnostic is noted to be severely limited by degeneracies."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper evaluates blackbody-like continua, evolving temperatures, column-density changes, accretion-disk exposure, X-ray emission, and dust masses. These are key physical diagnostics for distinguishing LRD, LBD, and transitional populations."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The negative result of only three tLRD candidates, combined with their significant X-ray emission and high dust masses, provides meaningful constraints on whether LRDs evolve into LBDs through the proposed transitional phase. The impact is somewhat limited by the small candidate sample."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The archive search and multiwavelength follow-up are appropriate, and the limitations of the photometric diagnostic are clearly acknowledged. However, the small number of spectroscopically identified candidates and severe photometric degeneracies reduce the robustness of the conclusions."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
       "bibtex_key": "2026arXiv261128209W",
@@ -15494,6 +15575,47 @@
         "methodological_rigor": {
           "score": 7.5,
           "reasoning": "The analysis uses a sample of 44 low-redshift LRDs and combines multiple radio surveys with careful spectral-index measurements and upper limits. However, only eight objects are radio-detected and the turnover interpretation is not uniquely constrained by archival data."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261227363L",
+      "title": "{RomanXYZ II: The discovery of a $z\\sim1$ LRD from the Roman Space Telescope Commissioning Data}",
+      "abstract": "{We report the discovery of a little red dot (LRD) at $z=1.0305$, RomanXYZ-J269-LRD1, from the first commissioning data release of the Nancy Grace Roman Space Telescope. Identified through a pilot search of broad-line candidates from Roman grism data in a $0.97$\\raisebox{-0.5ex}\\textasciitildedeg$^2$area within the EDF-N field, RomanXYZ-J269-LRD1 exhibits all three defining observational characteristics of LRDs: a V-shaped rest-frame UV --optical spectral energy distribution (SED), a broad H$α$ emission line with an intrinsic FWHM of $2917\\pm62$\\raisebox{-0. 5ex}\\textasciitildekm\\raisebox{-0.5ex}\\textasciitildes$^{-1}$, and unresolved morphology in all seven Roman/WFI filters. Its broad H$α$ luminosity and optical continuum luminosity are broadly consistent with those previous identified at both lower and higher redshifts. Its optical-to-near-IR continuum has a characteristic pseudo-blackbody temperature of $2948\\pm102$\\raisebox{-0.5ex}\\textasciitildeK. We estimate a conservative lower limit on the LRD number density of $8.4\\times10^{-8}$\\raisebox{-0.5ex}\\textasciitildecMpc$^{-3}$ over $0.59<z<1.86$, which follows evolutionary trends based on local and high-redshift detections. We predict that the Roman High Latitude Wide Area Survey will identify hundreds to thousands of LRDs with broad line spectroscopic redshifts. Our discovery demonstrates Roman's potential to bridge the observational gap between the abundant high-redshift LRD population and their rare local counterparts, enabling statistical studies of their cosmic evolution.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Liu}, Yichen'), Person('{Zhu}, Yongda'), Person('{Lin}, Xiaojing'), Person('{Fan}, Xiaohui'), Person('{Bian}, Fuyan'), Person('{Sun}, Fengwu'), Person('{Cai}, Zheng'), Person('{Yue}, Minghao'), Person('{Ding}, Jiani'), Person('{Zhang}, Junyu'), Person('{Sun}, Yang'), Person('{Ma}, Zheng'), Person('{Panebianco}, Katherine'), Person('{Akhtarkavan}, Arshia'), Person('{Becker}, George D.'), Person('{Bunker}, Andrew J.'), Person('{Champagne}, Jaclyn B.'), Person('{Egami}, Eiichi'), Person('{Eifler}, Tim'), Person('{Hervas-Peters}, Fabian'), Person('{Huang}, Yu-Hsiu'), Person('{Ji}, Zhiyuan'), Person('{Jin}, Xiangyu'), Person('{Keating}, Laura C.'), Person('{Krause}, Elisabeth'), Person('{Liang}, Yongming'), Person('{Lyu}, Jianwei'), Person('{Macbeth}, Emily'), Person('{Malhotra}, Sangeeta'), Person('{Mao}, Shude'), Person('{Pudoka}, Maria'), Person(\"{Pusk{\\\\'a}s}, D{\\\\'a}vid\"), Person('{Rhoads}, James E.'), Person('{Rinaldi}, Pierluigi'), Person('{Shields}, Tristen'), Person('{Tee}, Wei Leong'), Person('{Wang}, Feige'), Person('{Willmer}, Christopher N. A.'), Person('{Wu}, Yunjing'), Person('{Xu}, Jiachuan'), Person('{Yang}, Jinyi')]",
+      "relevance_score": 8.3,
+      "justification": "This is a directly LRD-focused discovery paper that leverages novel Roman Space Telescope commissioning grism and imaging data to identify and characterize a z~1 LRD, demonstrating a new facility's capability and forecasting large future LRD samples. It scores highly on core relevance and observational technique novelty, but the single-object nature, small pilot area, and lack of direct black hole mass measurement limit its depth on physical properties and immediate scientific impact.",
+      "key_factors": [
+        "Direct LRD discovery and characterization",
+        "Novel Roman Space Telescope grism spectroscopy and WFI imaging",
+        "Broad Halpha FWHM and V-shaped SED confirmation of LRD nature",
+        "Pseudo-blackbody temperature and conservative number density estimate",
+        "Bridges high-z and local LRD populations",
+        "Single-object pilot study from commissioning data"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper is explicitly an LRD discovery paper, centered on identifying and characterizing a new little red dot (RomanXYZ-J269-LRD1) at z=1.0305 and framing it within the broader LRD population. The core subject matter is squarely LRD research, though the z~1 redshift sits below the dominant high-z (z~4-9) LRD population that much of the field focuses on, which slightly tempers the score relative to a paper probing the main high-z population."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The work uses Roman Space Telescope commissioning grism spectroscopy and WFI imaging across seven filters, demonstrating a new facility's capability for LRD discovery via broad-line selection. This is methodologically novel and directly relevant to future Roman LRD surveys, though it relies on a small pilot/commissioning dataset (0.97 deg^2) rather than a large, mature survey."
+        },
+        "physical_properties": {
+          "score": 7.5,
+          "reasoning": "The paper characterizes the object well: V-shaped rest-frame UV-optical SED, broad Halpha with FWHM 2917+/-62 km/s, unresolved morphology in all seven WFI filters, pseudo-blackbody temperature of 2948+/-102 K, and a conservative number density lower limit of 8.4e-8 cMpc^-3. However, this is a single-object study with no direct black hole mass or Eddington ratio derivation reported in the abstract, limiting the depth of physical characterization relative to multi-object LRD studies."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "The discovery bridges the observational gap between the abundant high-z LRD population and rare local counterparts, and provides a quantitative prediction that Roman's High Latitude Wide Area Survey will find hundreds to thousands of spectroscopically confirmed LRDs. This is a valuable forward-looking contribution, but the immediate impact is constrained by being a single-object detection from commissioning data rather than a statistical sample."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The approach is sound: a pilot broad-line candidate search in Roman grism data, clear application of the three defining LRD criteria, SED fitting for the pseudo-blackbody temperature, and a deliberately conservative lower limit on number density with an explicit redshift range (0.59<z<1.86). The main limitation is the small search area and single detection, which precludes robust statistical or completeness-corrected analysis."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -23601,6 +23723,47 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261227207B",
+      "title": "{From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift}",
+      "abstract": "{JWST observations of high-redshift supermassive black holes challenge models of black hole (BH) seeding and growth. We develop a semi- numerical model tracking light, heavy and primordial BH (PBH) seeds through accretion and mergers along Shin-Uchuu halo merger trees. Gas accretion follows a log-normal Eddington-ratio distribution. We constrain its mean, redshift evolution, and stochastic scatter with Markov Chain Monte Carlo. The fit uses BH masses and bolometric/X-ray luminosities from $\\sim 40$ sources at $6 \\lesssim z \\lesssim 10.6$, including X-ray- detected quasars, JWST AGN candidates and Little Red Dots. We derive BH--halo scaling relations, together with BH mass and luminosity functions, at $6 \\leq z \\leq 10$. While the scaling relations are, by construction, nearly degenerate at $z \\sim 6$--$7.5$, light seeds predict larger intrinsic scatter at higher redshifts, with differences between heavy and PBH seeds emerging at $z \\geq 9$. At $7.5 \\leq z \\leq 9.5$, BH mass functions remain degenerate within $1σ$ across intermediate masses ($10^{6.5} \\leq M\\_{\\rm BH}/\\rm M\\_\\odot \\leq 10^8$). However, light seeds produce shallower declines toward the massive and bright ends than heavy and PBH seeds. Consequently, by $z = 9.5$, light seeds exceed heavy and PBH seeds by $>1σ$ ($\\sim 1$ dex) at $M\\_{\\rm BH} \\geq 10^{8.5}\\ \\rm M\\_\\odot$ and $L\\_{\\rm bol} \\geq 10^{46}\\,\\mathrm{erg\\,s^{-1}}$, whereas PBH seeds stand above both scenarios by $\\sim 0.5$--$0.8$ dex ($>1σ$) at the faint end of the luminosity function ($L\\_{\\rm bol} \\sim 10^{43.5}$--$10^{44}\\,\\mathrm{erg\\,s^{-1}}$) across $7.5 \\leq z \\leq 9.5$. Pinning down the global slopes of these distributions by combining deep, small-field observations (JWST, Athena, AXIS) with wide-area surveys (Rubin, Euclid, Roman) and gravitational-wave detectors (LISA, Einstein Telescope) will help distinguish early BH seeding pathways.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Bhatt}, Maulik'), Person('{Gallerani}, Simona'), Person('{Pallottini}, Andrea'), Person('{Roberts}, Daniel'), Person('{Shankar}, Francesco'), Person('{Lapi}, Andrea'), Person('{Boco}, Lumen'), Person('{Fu}, Hao')]",
+      "relevance_score": 6.8,
+      "justification": "This is a relevant high-redshift BH seeding and growth modeling paper that explicitly incorporates Little Red Dots in its observational constraints, but LRDs are not the primary subject. It provides useful BH mass, accretion, and luminosity-function context for LRD interpretation, while its direct LRD-specific focus and observational novelty remain moderate.",
+      "key_factors": [
+        "Includes Little Red Dots among ~40 high-redshift BH sources",
+        "JWST and X-ray observational constraints",
+        "Models light, heavy, and primordial BH seeding pathways",
+        "Derives BH-halo scaling relations and mass/luminosity functions at z=6-10",
+        "MCMC constraints on Eddington-ratio distribution",
+        "Not primarily an LRD characterization paper"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 4.5,
+          "reasoning": "The paper's central goal is distinguishing black hole seeding pathways (light, heavy, primordial) at high redshift, not characterizing Little Red Dots themselves. LRDs are explicitly included among the constraining sample of ~40 sources, but they are one subset alongside X-ray quasars and JWST AGN candidates, so LRD-specific analysis is limited."
+        },
+        "observational_techniques": {
+          "score": 7.0,
+          "reasoning": "The study uses JWST observations, X-ray-detected quasars, JWST AGN candidates, and LRDs to constrain BH masses and bolometric/X-ray luminosities, and it discusses future facilities such as Athena, AXIS, Rubin, Euclid, Roman, LISA, and Einstein Telescope. However, it is a compilation/modeling analysis rather than a new LRD observational technique or dedicated LRD survey."
+        },
+        "physical_properties": {
+          "score": 7.5,
+          "reasoning": "The paper models BH accretion via an Eddington-ratio distribution, derives BH-halo scaling relations, BH mass functions, and luminosity functions at 6 <= z <= 10, and compares light, heavy, and primordial seed scenarios. These properties are highly relevant to interpreting LRD BH masses and accretion, though LRD-specific physical diagnostics are not the focus."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "The work addresses the high-redshift BH seeding problem and uses LRDs as part of the empirical constraints, which is relevant to the AGN versus starburst interpretation of LRDs and to early BH growth. Its impact on LRD research is indirect but meaningful because it connects LRD populations to broader seeding and luminosity-function predictions."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The semi-numerical model tracks seeds through Shin-Uchuu halo merger trees and uses MCMC to constrain the Eddington-ratio distribution against ~40 sources. The approach is systematic, but conclusions are model-dependent and the sample is modest, with acknowledged degeneracies among seeding scenarios at z ~ 6-7.5 and intermediate masses."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM; useful for high-redshift BH seeding context and LRD-as-AGN constraints, but not a core LRD-focused reference."
+    },
+    {
       "bibtex_key": "2025arXiv251214822B",
       "title": "{HELM's deep: Highly Extincted Low-Mass galaxies seen by JWST}",
       "abstract": "{The dust content of star-forming galaxies is generally positively correlated with their stellar mass. However, some recent JWST studies have shown the existence of a population of dwarf galaxies with an unexpectedly large dust attenuation. Using the Cosmic Evolution Early Release Science Survey (CEERS) data, we identified a sample of 1361 highly extincted low-mass (HELM) galaxies, defined as dwarf galaxies ($M\\_*<10^{8.5}$) with Av>1mag or more massive galaxies with an exceptionally high dust attenuation given their stellar mass (i.e., $Av>1.6log\\_{10}(M\\_*/Mo)-12.6$). The selection is performed using the multiparameter distribution obtained through a comprehensive spectral energy distribution fitting analysis, based on optical to near-infrared data. After excluding possible contaminants, like brown dwarfs, little red dots, high-z (z>8.5) and ultra- high-z (z>15) galaxies, the sample mainly includes sources at z<1, with a tail extending up to z=7.2. The sample has a median stellar mass of $10^7$ Mo and a median dust attenuation of Av=2mag. We analysed the morphology, environment and star- formation rate of these sources to investigate the reason of their large dust attenuation. In particular, HELM sources have sizes (effective radii, Re) similar to non-dusty dwarf galaxies and no correlation is visible between the axis ratios (b/a) and the dust attenuation. This findings indicate that it is unlikely that the large dust attenuation is due to projection effects, but a prolate or a disk-on oblate geometry are still possible, at least for a subsample of the sources. We have found that the distribution of HELM sources is slightly skewed toward more clustered environments than non-dusty dwarfs and tend to be slightly less star forming. This finding, if confirmed by spectroscopic follow-up, indicates that HELM sources could be going through some environmental processes, such as galaxy interactions.}",
@@ -25285,6 +25448,47 @@
       "notebooklm_recommendation": "Low priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261225353C",
+      "title": "{From Quenching to Fueling: How Supernova Feedback Shapes Black Hole Accretion in Galactic Nuclei}",
+      "abstract": "{The presence of overmassive black holes (BHs) at high redshifts requires their rapid growth phases, particularly in the early seeding epochs. However, cosmological, galaxy-scale simulations find that mass supply to the nucleus and sustained BH growth are severely quenched by supernova (SN) feedback, primarily because the dynamics of both accretion flows within the BH sphere of influence and individual SN remnants are not well resolved but are modeled with a sub-grid prescription. We perform three- dimensional, high-resolution hydrodynamical simulations of SN- driven, multi-phase accretion, explicitly resolving both the BH Bondi radius ($R\\_{\\rm Bondi}$) and the SN cooling and fadeaway radii ($R\\_{\\rm SN,cool}, R\\_{\\rm fade}$). We find that the impact of SN feedback is not universally suppressive but instead depends on the spatial scale contrast $R\\_{\\rm fade} / R\\_{\\rm Bondi}$ and the SN overlap factor $Q$. In low-density environments, SN remnants expand beyond the Bondi radius ($R\\_{\\rm fade} rsim 3R\\_{\\rm Bondi}$), producing highly variable inflow and, when overlapping, global outflows that suppress BH feeding. In dense environments, efficient cooling limits SN remnant expansion ($R\\_{\\rm fade} \\lesssim 3R\\_{\\rm Bondi}$), allowing accretion to persist. Strong SN feedback in this regime compresses the gas into dense cold structures that penetrate the hot medium, sustaining BH feeding and triggering compression- enhanced super-Eddington accretion. We further demonstrate that the accretion dynamics show approximate similarity for BH masses from $10^4 M\\_\\odot$ to $10^6 M\\_\\odot$ when the dimensionless parameters are fixed, extending our results to the cosmological growth of supermassive BHs. These findings provide a pathway for rapid BH growth in dense protogalactic nuclei and may explain the extreme nuclear environments inferred for a newly discovered population of little red dots.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Chen}, Kejian'), Person('{Inayoshi}, Kohei')]",
+      "relevance_score": 4.8,
+      "justification": "This is a technically strong simulation paper on SN feedback and BH accretion that touches LRD research only peripherally, via a single closing claim that dense nuclear environments may explain LRDs. Its physics (super-Eddington, compression-enhanced feeding, overmassive BH growth) is relevant theoretical context, but it contains no LRD observations, samples, or dedicated LRD analysis, so it scores as moderate-to-low direct relevance with higher value as background theory.",
+      "key_factors": [
+        "No direct LRD observations or samples",
+        "Simulation-only methodology (3D hydro)",
+        "Relevant physics: super-Eddington accretion, dense cold inflows",
+        "Overmassive BH growth at z>6 context",
+        "LRD connection is speculative, single-sentence",
+        "Resolves Bondi and SN remnant scales; dimensionless scaling"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 3.5,
+          "reasoning": "The paper is primarily a theoretical/simulation study of supernova feedback and BH accretion physics, not an LRD-focused investigation. LRDs are invoked only in the final sentence as a possible application ('may explain the extreme nuclear environments inferred for a newly discovered population of little red dots'). There is no direct analysis of LRD samples, spectra, or demographics."
+        },
+        "observational_techniques": {
+          "score": 1.5,
+          "reasoning": "This is a pure 3D hydrodynamical simulation paper with no observational data, no JWST/HST/ALMA measurements, and no discussion of observational diagnostics for LRDs. Its 'resolution' refers to simulation resolution of R_Bondi and SN radii, not observational capability."
+        },
+        "physical_properties": {
+          "score": 6.5,
+          "reasoning": "Highly relevant physical themes: rapid/overmassive BH growth at high redshift, super-Eddington accretion, multi-phase nuclear gas dynamics, dense cold structures penetrating hot media, and BH mass scaling from 10^4 to 10^6 M_sun. These directly bear on proposed LRD interpretations (compact, dense, rapidly accreting BHs). However, properties are derived from idealized simulations rather than LRD-constrained quantities."
+        },
+        "scientific_impact": {
+          "score": 5.5,
+          "reasoning": "Provides a plausible theoretical pathway for sustained/compression-enhanced super-Eddington BH feeding in dense protogalactic nuclei, which is timely given the overmassive BH and LRD debates. Impact on the LRD field is indirect and speculative; it does not resolve AGN-vs-starburst for LRDs but offers supporting physics for the AGN/rapid-accretion scenario."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "Technically ambitious: explicitly resolves both the Bondi radius and SN cooling/fadeaway radii, identifies controlling dimensionless parameters (R_fade/R_Bondi, overlap factor Q), and demonstrates approximate similarity across BH masses. Rigorous within its simulation framework, though idealized setup and sub-grid physics assumptions limit direct applicability to real LRD environments."
+        }
+      },
+      "notebooklm_recommendation": "Medium-low priority for NotebookLM — include as theoretical background on rapid/overmassive BH feeding mechanisms that could underpin LRD interpretations, but not as a core LRD observational reference."
+    },
+    {
       "bibtex_key": "2026arXiv261107070C",
       "title": "{On the importance of medium-resolution continuum spectroscopy for JWST's extragalactic legacy}",
       "abstract": "{We argue for a significant investment of JWST time into an extremely deep medium-resolution NIRSpec MSA survey targeting a large, representative sample of high-redshift $(z>1.5)$ galaxies, specifically intended to obtain high-SNR continuum detections. This is only possible with JWST, and no planned future instrumentation has similar capabilities, meaning that obtaining such observations with JWST must be urgently prioritised. The vast majority of existing archival NIRSpec observations are not deep enough for continuum science, being focused on the detection of emission lines. Deeper continuum data opens up the ability to constrain a much wider range of key galaxy physical parameters, including stellar population ages and metallicities, stellar kinematics and neutral gas physical properties, inflows and outflows. Such measurements will provide crucial insight into quenching physics, galaxy dynamical masses, merger histories, pristine early star-formation, reionization and the physics of Little Red Dots, as well as enabling all of the emission-line science that can be achieved with shallower observations. To facilitate future survey planning, we present an empirically derived relationship between rest-optical continuum SNR in JWST NIRSpec medium-resolution data, rest- optical apparent magnitude and exposure time, which we show to be independent of redshift (and hence the grating used). We then provide a 1000-hour sketch survey plan based on achieving the continuum SNR $=20$/pixel necessary to constrain key physical properties and scaling relations for a large galaxy sample at $z>1.5$. We finally discuss NIRSpec sky subtraction strategies, which are of critical importance for continuum SNR.}",
@@ -26522,10 +26726,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.022796352583587,
+    "average_score": 8.019004524886878,
     "median_score": 8.4,
-    "high_relevance_count": 581,
-    "moderate_relevance_count": 54,
+    "high_relevance_count": 584,
+    "moderate_relevance_count": 56,
     "low_relevance_count": 23
   }
 }
