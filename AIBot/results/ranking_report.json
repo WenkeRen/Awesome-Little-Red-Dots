@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T06:21:09.782414",
-  "total_papers": 663,
-  "successfully_scored": 663,
+  "generated_at": "2026-12-21T06:23:14.832202",
+  "total_papers": 668,
+  "successfully_scored": 668,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -4385,6 +4385,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "Careful line decomposition and physically motivated Cloudy modeling are strengths, but only five high-redshift LRDs and three objects with Paschen-line detections are modeled, and the plane-parallel slab assumption may not capture full BLR geometry."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026A&A...716A.135P",
+      "title": "{A new sample of little red dots at z < 0.45 in DESI DR1: Broad Balmer lines, low ionization spectrum, and no variability}",
+      "abstract": "{The James Webb Space Telescope (JWST) has unveiled an abundant population of compact broad-line emitters largely at z {\\ensuremath{\\gtrsim}} 4, the little red dots (LRDs), which might represent a previously unprobed supermassive black hole evolution channel predominant at high redshift. However, the LRDs have remained mostly elusive at lower redshift (z {\\ensuremath{\\lesssim}} 2) where detailed studies are possible from ground-based observatories. We searched for low-redshift LRDs in the Dark Energy Spectroscopic Instrument (DESI) survey. Our search is primarily based on emission line properties, as opposed to earlier approaches that searched for compact sources with specific photometric spectral energy distributions. We report the discovery of eight LRDs at z = 0.2 - 0.45, which show spectral features akin to the high-redshift LRDs in the rest- frame optical. The sources are characterized by broad Balmer lines, steep Balmer decrements, compact morphologies, Balmer absorption features and/or strong He I emission, but weak or absent He II, [Ne V], or other high excitation lines typical of Type I AGN. For seven out of eight sources, we retrieve dense- cadence light curves from time-domain surveys and analysis of the variability of the brightest source in our sample shows weak and uncorrelated variability over several years in the rest- frame. We also highlight the identification of a quasar with similar Balmer line profiles as LRDs, but which shows differences in Balmer decrement, significant variability, and high-ionization lines. Given the effective volume 4.9 Gpc$^{3}$ covered by DESI DR1 at z < 0.45, our sample corresponds to a number density of 1.6 {\\texttimes} 10$^{-9}$ Mpc$^{-3}$, indicating a number density \\raisebox{-0.5ex}\\textasciitilde10 000 times lower than in the first billion years of cosmic time. We find a dearth of luminous and red LRDs at z < 1 compared to higher redshift, which could suggest lower gas feeding rates of LRD activity due to higher metallicities at later cosmic epochs.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Park}, Kevin'), Person('{Torralba}, Alberto'), Person('{Matthee}, Jorryt'), Person('{Mascia}, Sara'), Person(\"{Haiman}, Zolt{\\\\'a}n\"), Person('{Naidu}, Rohan P.'), Person('{de Graaff}, Anna')]",
+      "relevance_score": 8.9,
+      "justification": "This paper is highly relevant to LRD research because it directly discovers and characterizes a new low-redshift LRD sample, connects their spectra to high-redshift JWST LRDs, and provides number-density and variability constraints. Its main limitations are the small sample size and limited variability analysis, but it substantially advances the low-redshift LRD observational landscape.",
+      "key_factors": [
+        "Directly discovers eight low-redshift LRDs at z = 0.2-0.45",
+        "DESI DR1 emission-line selection",
+        "Broad Balmer lines and LRD-like rest-frame optical spectra",
+        "Variability and high-ionization-line diagnostics",
+        "Number-density comparison to high-redshift LRDs",
+        "Constraints on LRD evolution and gas feeding"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is directly centered on Little Red Dots, reporting a new sample of eight low-redshift LRDs at z = 0.2-0.45 selected from DESI DR1. It explicitly compares their rest-frame optical spectra to high-redshift JWST LRDs and addresses whether the LRD population persists to later cosmic epochs."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The study uses DESI DR1 spectroscopy with emission-line-based selection rather than photometric SED selection, and supplements this with dense-cadence time-domain light curves for seven of eight sources. The variability analysis is limited to the brightest source and relies on ground-based surveys rather than JWST, but the combination of spectroscopy, morphology, and variability is appropriate and informative."
+        },
+        "physical_properties": {
+          "score": 9.0,
+          "reasoning": "The paper characterizes key LRD-like physical properties including broad Balmer lines, steep Balmer decrements, compact morphologies, Balmer absorption and/or strong He I emission, and weak or absent high-ionization lines such as He II and [Ne V]. It also derives a number density of 1.6e-9 Mpc^-3 and discusses implications for gas feeding and metallicity evolution."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The discovery of low-redshift LRD analogs is important for understanding whether LRDs are a high-redshift-only phenomenon or a broader black hole growth channel. The claimed ~10,000 times lower number density at z < 0.45 than in the first billion years, together with the dearth of luminous red LRDs at z < 1, provides useful constraints on LRD evolution and fueling mechanisms."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The emission-line selection is well motivated and the effective volume calculation supports the number-density estimate. However, the sample is small (eight sources), variability is analyzed in detail for only the brightest object, and the low-redshift LRD identification depends on spectral analogies rather than the full multiwavelength characterization available at high redshift."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -14978,6 +15019,46 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026ApJ..1013L..38D",
+      "title": "{Constraining Accretion Regimes of Little Red Dots from Their Variability}",
+      "abstract": "{The ``little red dots'' (LRDs) are photometrically and spectroscopically nonvariable on rest-frame baselines of months, with a 5.9{\\ensuremath{\\sigma}} deficit relative to ordinary active galactic nuclei (AGNs). If we consider LRDs to be accreting black holes, this nonvarying could be a clue about the nature of the accretion. Here, we present a general semianalytic model of variability from super-Eddington (slim) accretion disks. We consider three mechanisms that play crucial roles in the observed variability, viz., advective attenuation, photospheric averaging, and photon-diffusion filtering. With this, above a few ṁ, the fractional rms collapses steeply with ṁ. Comparing with JWST monitoring constraints, we find that the nondetection of LRD variability requires ṁ{\\ensuremath{\\gtrsim}}30 for M$\\_{BH}$ \\raisebox{-0.5ex}\\textasciitilde {}10$^{7}$ M$\\_{{\\ensuremath{\\odot}}}$ on a 0.5 yr rest-frame baseline; a Monte Carlo forward model of the TWINKLE nondetections of 18 LRDs sharpens this to ṁ{\\ensuremath{\\gtrsim}}60 at 95\\% confidence. On current baselines, these nondetections remain formally degenerate with a frozen sub-Eddington disk (ṁ{\\ensuremath{\\lesssim}}0.1). Longer monitoring will separate the two regimes as the frozen-disk variability grows with the baseline, while the super-Eddington collapse does not. The same framework predicts strongly suppressed X-ray variability, testable with future X-ray observatories.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Dihingia}, Indu K.')]",
+      "relevance_score": 8.3,
+      "justification": "This paper is highly relevant to LRD research because it uses observed LRD nonvariability to constrain their accretion regimes and black hole masses, directly addressing whether LRDs are super-Eddington accreting black holes. The semianalytic modeling and Monte Carlo comparison to JWST/TWINKLE nondetections are rigorous and provide testable predictions, though the conclusions remain model-dependent and degenerate with a frozen sub-Eddington disk on current baselines.",
+      "key_factors": [
+        "Directly constrains LRD accretion regimes from variability",
+        "Uses JWST monitoring constraints and TWINKLE nondetections of 18 LRDs",
+        "Derives mdot and BH mass constraints for super-Eddington slim disks",
+        "Includes advective attenuation, photospheric averaging, and photon-diffusion filtering",
+        "Provides testable X-ray variability predictions"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper directly addresses the nature of Little Red Dots by using their observed nonvariability to constrain accretion regimes, specifically testing super-Eddington slim disks against frozen sub-Eddington disks. This is a central LRD science question."
+        },
+        "observational_techniques": {
+          "score": 7.5,
+          "reasoning": "The work leverages existing JWST monitoring constraints and TWINKLE nondetections of 18 LRDs, including a Monte Carlo forward model. It does not present new observations, but it effectively connects variability limits to accretion-disk models and provides testable X-ray predictions."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper derives constraints on black hole mass and Eddington-scaled accretion rate, finding mdot greater than about 30-60 for M_BH around 10^7 Msun, and discusses advective attenuation, photospheric averaging, and photon-diffusion filtering. These are physically substantive LRD accretion properties."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "The study offers a clear framework for distinguishing super-Eddington accretion from a frozen sub-Eddington disk using variability baselines, and it makes predictions for future X-ray variability. Impact is high, though model-dependent and awaiting longer monitoring."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The semianalytic model includes three relevant physical mechanisms and is compared to JWST and TWINKLE constraints with a Monte Carlo forward model. The approach is transparent and quantitative, though it relies on idealized disk assumptions and current nondetection limits."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260829011A",
       "title": "{Can Little Red Dots Contribute To The Early Universe Cosmic Dust Budget?}",
       "abstract": "{The origin of dust in the early Universe remains uncertain. We explore whether Little Red Dots (LRDs) could provide a high-redshift dust-production channel. Motivated by an analogy with Type IIn supernovae, we investigate whether LRDs may share the efficient dust-forming conditions. We consider dust formation in outer winds and later in a shielded cold dense shell after the central source fades. Such dust may avoid a global remnant-phase reverse shock, while longer LRD lifetimes may promote grain growth. We model the SEDs of two low-redshift LRD analogs as a thermal pseudo-photosphere plus optically thin dust components, obtaining dust reservoirs of order $10^{2}$-$10^{3}\\,M\\_{\\odot}$. Although photometry cannot exclude pre-existing dust, the narrow Balmer components of both analogs are close to the Case B ratio and their narrow-line environments are metal-poor, disfavoring a dominant diffuse host-ISM origin for the inferred reservoir. Formation within the LRD outflow is consistent with our optical- depth, sublimation, and energy-balance checks. In this scenario, the large dust masses do not produce a strong optical attenuation because a clumpy or asymmetric distribution can leave the dominant optical sightlines relatively unobscured. Our population calculation shows that the LRD contribution to early- Universe dust production can range from negligible to dominant. At higher efficiencies, LRDs can approach or exceed the lower CCSN contribution above $z\\approx5$, whereas less favorable assumptions yield a minor contribution. We therefore propose that LRDs can act as early-Universe dust factories and, under some conditions, may dominate over CCSNe or provide seed grains for subsequent growth in the early ISM.}",
@@ -23083,6 +23164,46 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026ApJ..1013..225M",
+      "title": "{Emission-line Formation in Scattering-dominated Media: Implications for LRDs}",
+      "abstract": "{Recent JWST observations of ``Little Red Dots'' (LRDs) reveal broad and prominent Balmer emission lines. We present a theoretical framework for intrinsic emission line formation and broadening within static, optically thick, scattering-dominated gas envelopes with thermal populations. Using random walk and diffusion approximations, we derive analytical line profiles for lines forming intrinsically within the scattering medium. We demonstrate that a geometrically thin planar photosphere produces a shallow line profile characterized by a logarithmic plateau and a v$^{-1}$ wing. A radially extended photosphere yields a broken power-law spectrum transitioning from v$^{-{\\ensuremath{\\alpha}}}$ to v$^{-({\\ensuremath{\\alpha}}+1)}$, with 0 < {\\ensuremath{\\alpha}} < 1. This is in contrast to a scattering medium external to the line-forming region, which produces an exponential line profile. We show that this broken power-law model can fit the H{\\ensuremath{\\alpha}} line profiles observed in LRDs. Higher- quality spectra may be able to distinguish between intrinsic and extrinsic models for the line broadening in LRDs. In our LTE models, the high contrast between the H{\\ensuremath{\\alpha}} and continuum flux cannot be explained. Quantitative comparison to LRD spectra requires expanding our models to non-LTE situations.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Modelevsky}, Elisha'), Person('{Nitzan}, Omri'), Person(\"{Sari}, Re'em\"), Person('{Quataert}, Eliot')]",
+      "relevance_score": 7.1,
+      "justification": "This is a directly relevant theoretical paper for LRD emission-line interpretation, especially the origin of broad Balmer lines and the geometry of scattering-dominated media. It is not an observational or sample-based LRD study, and its LTE models cannot yet explain the observed Hα-to-continuum contrast, so its practical impact is currently moderate-to-high rather than decisive.",
+      "key_factors": [
+        "Directly addresses LRD broad Balmer/Hα line formation",
+        "Analytical scattering and diffusion models for line profiles",
+        "Proposes intrinsic versus extrinsic broadening diagnostics",
+        "Theoretical, no new observations or sample analysis",
+        "LTE limitation prevents explaining Hα/continuum contrast"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 8.5,
+          "reasoning": "The paper is explicitly framed around Little Red Dots and their broad Balmer emission lines, particularly Hα. It directly addresses a central interpretive problem for LRDs: whether line broadening arises intrinsically within a scattering-dominated medium or from an external scattering region. The focus is therefore high, though the work is theoretical rather than a direct LRD population study."
+        },
+        "observational_techniques": {
+          "score": 3.5,
+          "reasoning": "The paper does not present new observations or develop an observational technique. It references JWST LRD spectra and states that the model can fit observed Hα profiles, but the abstract provides no sample selection, spectral fitting procedure, or data-analysis details. Its observational relevance is mainly as a theoretical interpretation tool for existing and future higher-quality spectra."
+        },
+        "physical_properties": {
+          "score": 7.0,
+          "reasoning": "The paper targets important physical properties of LRDs, specifically emission-line formation, line broadening, scattering-dominated gas geometry, and the distinction between planar and radially extended photospheres. However, it does not address other key LRD properties such as black hole masses, stellar populations, SED shapes, or AGN versus starburst diagnostics directly."
+        },
+        "scientific_impact": {
+          "score": 7.0,
+          "reasoning": "A theoretical framework for Balmer-line formation in scattering-dominated media is timely and potentially important for interpreting LRD spectra. The predicted broken power-law profile and the proposed intrinsic-versus-extrinsic test could influence future LRD line-profile analyses. Impact is moderated by the LTE limitation, which prevents explaining the observed Hα-to-continuum contrast and requires non-LTE extensions."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The paper uses established random-walk and diffusion approximations to derive analytical line profiles and compares qualitative profile shapes with observed LRD Hα lines. The methodology appears coherent and theoretically grounded, but the abstract does not demonstrate detailed quantitative fits, uncertainty analysis, or non-LTE treatment, and the static thermal LTE assumptions limit immediate applicability."
+        }
+      },
+      "notebooklm_recommendation": "Medium-high priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260909078Z",
       "title": "{Small-Scale Clustering of Primordial Black Holes: The Little Red Dot Mass Function and the High-Redshift Galaxy Tension}",
       "abstract": "{Supermassive black holes (SMBHs) in ``little red dots'' (LRDs) discovered the James Webb Space Telescope (JWST) may result from runaway mergers of primordial black holes (PBHs) in clusters--- through long--short mode coupling on small scales in the early Universe. In this framework, we derive the SMBH mass function, together with the compactness and overmassive features of LRDs. We also estimate that the dense gas residing in PBH clusters is consistent with LRD observations. In addition, SMBHs formed from PBH clusters can help accelerate galaxy formation at high redshifts, thus alleviating tension with $Λ$CDM cosmology.}",
@@ -24204,6 +24325,46 @@
         }
       },
       "notebooklm_recommendation": "Medium-high priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026ApJ..1013..210S",
+      "title": "{Halo-driven Origin and Evolution of Overmassive Black Holes and Little Red Dots}",
+      "abstract": "{We present a theoretical model in which the recently detected overmassive black holes (OBHs), and potentially little red dots (LRDs), arise during a halo-driven transient phase preceding the established coevolution of supermassive black holes (SMBHs) and their host galaxies. In this model, halo gravity drives an early phase of rapid black hole growth, leading to systems in high- redshift haloes that lie above the local scaling relations. As the halo evolves, a transition in halo thermodynamics leads to the onset of a hot mode that suppresses accretion, reducing the black hole growth rate and driving the system toward the local black hole mass--stellar mass relation. LRDs may represent an observational manifestation of the rapid, halo-driven growth phase, while OBHs trace its direct mass signature. Our model thus provides a unified framework in which these systems form and evolve toward the regulated coevolution observed in the local Universe.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Sharma}, Ritik'), Person('{Sharma}, Mahavir')]",
+      "relevance_score": 6.4,
+      "justification": "This theoretical paper directly tackles the origin and evolution of LRDs and OBHs within a unified halo-driven framework, making it conceptually relevant to LRD research. However, it is a pure modeling study with no observational techniques, and its LRD focus is hedged ('potentially') behind a primary emphasis on overmassive black holes. The relevance is moderate-to-high for interpreting LRD formation scenarios, but limited by the absence of quantitative predictions or empirical validation in the abstract.",
+      "key_factors": [
+        "Theoretical framework for LRD/OBH origin",
+        "Halo-driven transient BH growth phase",
+        "Links LRDs to AGN growth and local scaling relations",
+        "Purely theoretical - no JWST observations",
+        "LRD focus hedged as 'potentially'"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 7.5,
+          "reasoning": "The paper explicitly addresses the origin of Little Red Dots in its title and abstract, proposing LRDs as an observational manifestation of a halo-driven rapid black hole growth phase. However, the framing is hedged ('potentially little red dots'), and the primary focus appears to be overmassive black holes (OBHs), with LRDs treated as a secondary implication of the model."
+        },
+        "observational_techniques": {
+          "score": 2.0,
+          "reasoning": "This is a purely theoretical/modeling paper with no new observations, JWST data, spectroscopy, or imaging analysis. The abstract describes a conceptual framework rather than any empirical technique, so relevance to LRD observational methodology is minimal."
+        },
+        "physical_properties": {
+          "score": 7.0,
+          "reasoning": "The model directly engages key physical questions in LRD research: black hole growth rates, overmassive black holes, halo thermodynamics, transition to a hot accretion-suppressed mode, and evolution toward the local BH mass-stellar mass relation. This connects to the central AGN vs. starburst debate for LRDs, though specific LRD observables (colors, compactness, SEDs) are not detailed."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "The paper offers a unified theoretical framework linking OBHs and LRDs to a transient halo-driven growth phase, which is a timely and relevant contribution to the LRD origin debate. If the model holds, it could meaningfully guide interpretation of JWST LRD samples, though its impact depends on quantitative predictions not visible in the abstract."
+        },
+        "methodological_rigor": {
+          "score": 6.5,
+          "reasoning": "The abstract outlines a coherent physical model (halo gravity-driven growth followed by a hot-mode suppression transition), but provides no quantitative details on simulation methodology, parameter choices, or validation against data. Rigor cannot be fully assessed from the abstract alone."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM - include as a theoretical reference for LRD formation scenarios, but secondary to observational LRD papers"
     },
     {
       "bibtex_key": "2026arXiv260906926Z",
@@ -26646,6 +26807,46 @@
       "notebooklm_recommendation": "Low priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026CoBAO..73..372A",
+      "title": "{The Evolution of Cosmic Structures from a Superdense Primordial State}",
+      "abstract": "{This paper proposes a qualitative framework in which condensates of a superdense, non-baryonic, electromagnetically inconspicuous substance or physical phase, provisionally termed primordial invisible matter (PIM), could contribute to cosmic structure formation. Through fragmentation, expansion, and phase transitions, these condensates might generate different configurations, suggesting evolutionary connections among compact objects, Little Red Dots, quasars, and galaxies. The hypothesis considers an alternative evolutionary direction, from initially superdense configurations toward more diffuse and complex structures, rather than the conventional growth of primordial density perturbations. Possible connections with dark matter and dark energy are also discussed. This remains a hypothetical concept requiring a quantitative physical description and observational tests.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Andreasian-Thomas}, N.')]",
+      "relevance_score": 1.2,
+      "justification": "This is a purely qualitative, speculative hypothesis invoking an undefined 'primordial invisible matter' phase to link compact objects, Little Red Dots, quasars, and galaxies through fragmentation and phase transitions. It contains no observations, no quantitative model, and no falsifiable predictions, mentioning LRDs only as a passing element of a conceptual chain. As such it offers essentially no utility for evidence-based LRD research, though it may be of marginal interest as an unconventional theoretical curiosity.",
+      "key_factors": [
+        "No observational data or JWST/survey measurements",
+        "No quantitative physical model or equations",
+        "LRDs mentioned only speculatively, not analyzed",
+        "Self-admitted hypothetical framework requiring future tests",
+        "Does not engage AGN-vs-starburst or BH-seeding debates"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 2.0,
+          "reasoning": "Little Red Dots are mentioned only as one node in a speculative evolutionary sequence linking compact objects, LRDs, quasars, and galaxies. There is no dedicated analysis of LRD demographics, spectroscopy, environments, or redshift distributions; the reference is incidental and illustrative rather than substantive."
+        },
+        "observational_techniques": {
+          "score": 0.0,
+          "reasoning": "The abstract describes no observations, no datasets (no JWST, HST, ALMA, or survey data), and no proposed observational methodology. It explicitly states the concept requires observational tests, meaning none are performed or designed here."
+        },
+        "physical_properties": {
+          "score": 1.0,
+          "reasoning": "No physical quantities are derived or measured for LRDs (no black hole masses, SED fitting, sizes, Eddington ratios, or stellar masses). The proposed 'primordial invisible matter' phase transitions are entirely qualitative, with no equations of state, energetics, or quantitative predictions."
+        },
+        "scientific_impact": {
+          "score": 1.0,
+          "reasoning": "The framework is explicitly self-described as hypothetical and lacks a quantitative physical description, making it unlikely to influence mainstream LRD or high-redshift galaxy evolution research. It does not engage with the central LRD debates (AGN vs. starburst, black hole seeding, overmassive BHs)."
+        },
+        "methodological_rigor": {
+          "score": 1.0,
+          "reasoning": "There is no methodology to evaluate: no model, no simulation, no statistical analysis, no falsifiable predictions. The evolutionary direction proposed (superdense to diffuse) is asserted rather than derived, and no confrontation with existing data is attempted."
+        }
+      },
+      "notebooklm_recommendation": "Exclude from NotebookLM — no empirical or theoretical substance relevant to LRD research"
+    },
+    {
       "bibtex_key": "2026arXiv261140865C",
       "title": "{Hidden $E\\_6$ Portals for Collisionless and Self-Interacting Dark Matter (Vacuum Structure and the Symmetry-Protected Axi-Higgs)}",
       "abstract": "{We study a hidden $E\\_{6,D}\\times U(1)\\_X$ gauge theory coupled to visible matter through a generalized $B-L$ portal. We investigate its large scalar sector by combining an analytic study of the Higgs alignment with numerical tests of the full scalar mass matrix. Ordinary quartic interactions preclude an isolated minimum at the proposed parallel alignment of the antisymmetric Higgs multiplets. Adding a neutral symmetric Higgs multiplet gives a bounded tree-level potential with distinct locally stable vacua. A search outside the symmetry sector of the original benchmark finds a lower-energy vacuum with a different unbroken gauge group and light fermion spectrum. The detailed spectrum, portal rates and cosmological estimates for the original benchmark are conditional on its selection and persistence. The gauge- invariant axi-Higgs combines the relative phase of the two antisymmetric Higgs fields with the St{\\\"u}ckelberg field. An anomaly-free global symmetry keeps this mode massless. An independent interaction that breaks this symmetry can give it an ultralight mass. The broader programme asks whether a small self-interacting component of an effectively collisionless halo can undergo gravothermal collapse through heat transport among its own particles, potentially producing black-hole seeds for Little Red Dots. Testing this connection requires determining the populations of both components and following halo collapse and accretion. The strategy of using symmetry to locate vacuum candidates and testing their stability in the full scalar field space can be extended to other portals with large scalar representations.}",
@@ -26726,10 +26927,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.019004524886878,
+    "average_score": 8.00673652694611,
     "median_score": 8.4,
-    "high_relevance_count": 584,
-    "moderate_relevance_count": 56,
-    "low_relevance_count": 23
+    "high_relevance_count": 587,
+    "moderate_relevance_count": 57,
+    "low_relevance_count": 24
   }
 }
