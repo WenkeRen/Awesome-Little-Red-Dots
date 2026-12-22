@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T06:23:14.832202",
-  "total_papers": 668,
-  "successfully_scored": 668,
+  "generated_at": "2026-12-22T06:24:56.984493",
+  "total_papers": 674,
+  "successfully_scored": 674,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -4633,6 +4633,46 @@
       "notebooklm_recommendation": "Critical priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261229432T",
+      "title": "{Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$}",
+      "abstract": "{JWST has extended black hole demographics at $z>3$ to faint broad-line AGN, but these samples are dominated by little red dots (LRDs), whose nature remains debated. How common are more typical broad- line AGN, and how does each population evolve? We present 105 broad-line AGN at $z>3.1$ from RUBIES. Combining its simple targeting function with injection-recovery tests, we measure completeness-corrected luminosity functions and LRD fractions over $3.1<z<7.3$. Our inclusive LRD selection recovers nearly all sources that published LRD selections would identify, leaving a clean sample of 46 non-LRD broad-line AGN. At broad $\\rm Hα$ luminosities of ${\\sim}2\\times10^{42}$-$10^{44}\\,{\\rm erg\\,s^{-1}}$, half ($54\\%\\pm9\\%$) of broad-line AGN are compact, and nearly all of these are LRDs. Thus, if LRDs are obscured compact blue AGN, the obscuring material must cover $rsim75\\%$ of sightlines. Quasars and galaxies grow more abundant from $z\\sim7$ to $z\\sim3$, but these broad-line AGN do not: the non-LRD density stays flat, and LRDs are 2.6 times more abundant at $4.6<z<7.3$ than at $3.1<z<4.6$ (${\\sim}2σ$). Even after removing LRDs from the broad-line sample, the number density is $\\sim$1 dex higher than extrapolated UV-selected quasar luminosity functions. However, it is comparable to the number density of MIRI-selected AGN in the narrow range of luminosity overlap, with potentially striking implications for the obscured fraction at moderate luminosity. These measurements are critical to understanding how LRDs relate to other broad- line AGN and offer a benchmark for models of early black hole growth.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Treiber}, Helena'), Person('{Greene}, Jenny E.'), Person('{Setton}, David J.'), Person('{Hviding}, Raphael E.'), Person('{de Graaff}, Anna'), Person('{Brammer}, Gabriel'), Person('{Miller}, Tim B.'), Person('{Bezanson}, Rachel'), Person('{Cleri}, Nikko J.'), Person('{Goulding}, Andy D.'), Person('{Hirschmann}, Michaela'), Person('{Labbe}, Ivo'), Person('{Leja}, Joel'), Person('{Ma}, Yilun'), Person('{Matthee}, Jorryt'), Person('{McConachie}, Ian'), Person('{Naidu}, Rohan P.'), Person('{Oesch}, Pascal A.'), Person('{Osman}, Rana'), Person('{Zhang}, Yunchong')]",
+      "relevance_score": 8.9,
+      "justification": "This paper is highly relevant to LRD research because it directly separates LRDs from non-LRD broad-line AGN, quantifies LRD fractions and evolution, and provides completeness-corrected luminosity functions from a large JWST/RUBIES sample. Its methodological approach and demographic measurements offer an important benchmark for interpreting LRDs and early black hole growth, with only modest caveats from the significance of some evolutionary trends and abstract-level detail.",
+      "key_factors": [
+        "Direct LRD vs non-LRD broad-line AGN separation",
+        "105 broad-line AGN at z>3.1 from RUBIES",
+        "Completeness-corrected luminosity functions via injection-recovery",
+        "LRD fraction and redshift-evolution measurements",
+        "Implications for obscured compact AGN and early black hole growth"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.2,
+          "reasoning": "Directly addresses the central LRD debate by separating LRDs from non-LRD broad-line AGN, measuring LRD fractions, and comparing their evolution and luminosity functions. The title says 'Beyond Little Red Dots,' but the analysis is explicitly organized around LRD identification and relation to other broad-line AGN."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "Uses a large JWST/RUBIES broad-line AGN sample of 105 sources at z>3.1, combines the survey targeting function with injection-recovery tests, and applies an inclusive LRD selection to recover nearly all sources identified by published LRD selections. This is well suited to completeness-corrected demographic measurements."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "Measures broad H-alpha luminosity functions, compactness, LRD fractions, number densities, and redshift evolution over 3.1<z<7.3, with implications for obscuration covering fractions and the obscured AGN fraction. It does not appear to provide detailed black hole mass or multiwavelength SED properties in the abstract."
+        },
+        "scientific_impact": {
+          "score": 9.0,
+          "reasoning": "Provides a substantial census that clarifies how LRDs relate to typical broad-line AGN, tests whether non-LRD broad-line AGN evolve like quasars, and offers a benchmark for models of early black hole growth. The comparison to UV-selected quasars and MIRI-selected AGN has potentially important implications for obscured accretion."
+        },
+        "methodological_rigor": {
+          "score": 8.7,
+          "reasoning": "The combination of a sizable sample, targeting-function modeling, injection-recovery completeness corrections, and a clean non-LRD subsample is strong. Some conclusions, especially the LRD evolution signal, are modest significance (~2 sigma), and the abstract leaves selection assumptions and systematics to the main text."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2024ApJ...968...34W",
       "title": "{The Galaxies Missed by Hubble and ALMA: The Contribution of Extremely Red Galaxies to the Cosmic Census at 3 < z < 8}",
       "abstract": "{Using deep JWST imaging from JADES, JEMS, and SMILES, we characterize optically faint and extremely red galaxies at z > 3 that were previously missing from galaxy census estimates. The data indicate the existence of abundant, dusty, and poststarburst- like galaxies down to 10$^{8 }$ M $\\_{{\\ensuremath{\\odot}}}$, below the sensitivity limit of Spitzer and the Atacama Large Millimeter/submillimeter Array (ALMA). Modeling the NIRCam and Hubble Space Telescope (HST) photometry of these red sources can result in extremely high values for both stellar mass and star formation rate (SFR); however, including seven MIRI filters out to 21 {\\ensuremath{\\mu}}m results in decreased masses (median 0.6 dex for log10(M{\\ensuremath{*}}/M{\\ensuremath{\\odot}}) > 10) and SFRs (median 10{\\texttimes} for SFR > 100 M $\\_{{\\ensuremath{\\odot}}}$ yr$^{‑1}$). At z > 6, our sample includes a high fraction of ``little red dots'' (LRDs; NIRCam- selected dust-reddened active galactic nucleus (AGN) candidates). We significantly measure older stellar populations in the LRDs out to rest-frame 3 {\\ensuremath{\\mu}}m (the stellar bump) and rule out a dominant contribution from hot dust emission, a signature of AGN contamination to stellar population measurements. This allows us to measure their contribution to the cosmic census at z > 3, below the typical detection limits of ALMA (L $\\_{IR}$ < 10$^{12 }$ L $\\_{{\\ensuremath{\\odot}}}$). We find that these sources, which are overwhelmingly missed by HST and ALMA, could effectively double the obscured fraction of the star formation rate density at 4 < z < 6 compared to some estimates, showing that prior to JWST, the obscured contribution from fainter sources could be underestimated. Finally, we identify five sources with evidence for Balmer breaks and high stellar masses at 5.5 < z < 7.7. While spectroscopy is required to determine their nature, we discuss possible measurement systematics to explore with future data.}",
@@ -8234,6 +8274,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261229499C",
+      "title": "{The Protocluster Environments of Little Red Dots}",
+      "abstract": "{We perform a systematic search for protoclusters around 38 spectroscopically confirmed Little Red Dots (LRDs) at $2.9\\lesssim z\\_{\\rm spec}\\lesssim10.4$ in COSMOS-Web: (i) we apply the Poisson Probability Method (PPM) to the COSMOS2025 photometric catalogue, and (ii) we identify spectroscopic systems through an LRD-centred search using the COSMOS spectroscopic compilation. We find that 23 of the 38 LRDs ($61^{+7}\\_{-8}\\%$) are associated with photometric overdensities with radii of $0.3-0.9$ pMpc, and are offset from their peaks by $0.1-0.8$ pMpc. The spectroscopic analysis reveals 13 group- scale haloes hosting 16 LRDs. We examine the spatial distribution of LRDs with respect to known large-scale structures. Four LRDs lie in the centre of a known structure, while 16 are located in the outskirts. The two LRDs at $z\\simeq2.9$ reside in galaxy groups along a $\\simeq13$ pMpc- long filament. Other spatial associations of LRDs, extending over $\\simeq1-6$ pMpc, are found at $z\\simeq4.6$, $5.1$, and $7$. The inferred halo masses of the LRD systems fall within the regime where cold filamentary streams are expected to penetrate the hot halo gas and fuel star formation. The narrow Ly$α$ emission detected in four LRDs implies star formation rates of $\\sim10-100\\textasciitilde M\\_\\odot\\textasciitilde {\\rm yr}^{-1}$. The LRDs also accrete efficiently (median $\\logλ\\_{\\rm Edd}\\simeq-0.9$), with those associated with overdensities exhibiting $\\simeq1.5-1.7$ times higher median Eddington ratios than the others. Our results suggest that LRDs preferentially inhabit group-scale haloes embedded within the filamentary network of protoclusters. Such environments may promote rapid black hole growth through an efficient supply of cold gas and galaxy interactions. Our PPM analysis additionally reveals eleven high-significance ($3.2-7.4σ$) protocluster candidates at $2.5\\leq z\\leq10.9$ along LRDs' lines of sight.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Castignani}, Gianluca'), Person('{Calvi}, Rosa'), Person('{Toni}, Greta')]",
+      "relevance_score": 8.7,
+      "justification": "This paper is highly relevant to LRD research because it directly investigates the protocluster and group-scale environments of a substantial sample of spectroscopically confirmed LRDs. It combines photometric overdensity searches with spectroscopic environmental analysis and connects the results to cold-gas supply, star formation, and enhanced black hole accretion. The main limitation is that the abstract does not fully expose the methodological systematics and selection details.",
+      "key_factors": [
+        "Directly studies LRD protocluster environments",
+        "38 spectroscopically confirmed LRDs at z~2.9-10.4",
+        "COSMOS-Web/COSMOS2025 plus Poisson Probability Method",
+        "Halo masses, Lyα SFRs, and Eddington ratios",
+        "Links environment to rapid black hole growth",
+        "Eleven high-significance protocluster candidates"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is directly and centrally focused on Little Red Dots, specifically their protocluster and group-scale environments across z~2.9-10.4. It uses a sample of 38 spectroscopically confirmed LRDs and frames its analysis around LRD clustering, halo masses, and black hole accretion."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The study combines COSMOS-Web and COSMOS2025 photometric data, a COSMOS spectroscopic compilation, the Poisson Probability Method, and Lyα/Eddington-ratio diagnostics. This is a strong multi-method environmental analysis, though the abstract does not indicate new dedicated LRD spectroscopy beyond the compiled spectroscopic sample."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper derives environment-related physical properties including overdensity radii, offsets from density peaks, group-scale halo masses, Lyα-based star formation rates, and Eddington ratios. It also reports enhanced accretion for LRDs in overdensities, linking environment to black hole growth."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The work addresses an important open question in LRD research: whether LRDs preferentially occupy protocluster or group environments and how those environments fuel rapid black hole growth. The reported associations with filaments, groups, and protocluster candidates have clear implications for high-redshift galaxy and black hole evolution."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The analysis is systematic, using two complementary environmental searches and a sizable spectroscopically confirmed LRD sample. The detection of 11 high-significance protocluster candidates and quantification of overdensity fractions suggest a robust approach, though the abstract alone does not provide enough detail on completeness, contamination, or selection systematics."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2025ApJ...980...36L",
       "title": "{Little Red Dots: Rapidly Growing Black Holes Reddened by Extended Dusty Flows}",
       "abstract": "{The James Webb Space Telescope (JWST) observations have revolutionized extragalactic research, particularly with the discovery of little red dots (LRDs), which have been discovered as a population of dust-reddened broad-line active galactic nuclei (AGNs). Their unique V-shaped spectral feature, characterized by a red optical continuum and a UV excess in the rest frame, challenges us to discern the relative contributions of the galaxy and AGN. We study a spectral energy distribution (SED) model for LRDs from rest-frame UV to infrared bands. We hypothesize that the incident radiation from an AGN, characterized by a typical SED, is embedded in an extended dusty medium with an extinction law similar to those seen in dense regions such as Orion Nebula or certain AGN environments. The UV‑optical spectrum is described by dust-attenuated AGN emission, featuring a red optical continuum at {\\ensuremath{\\lambda}} > 4000 {\\r{A}} and a flat UV spectral shape established through a gray extinction curve at {\\ensuremath{\\lambda}} < 3000 {\\r{A}}, due to the absence of small-size grains. There is no need for additional stellar emission or AGN scattered light. In the infrared, the SED is shaped by an extended dust and gas distribution ({\\ensuremath{\\gamma}} < 1; {\\ensuremath{\\rho}} {\\ensuremath{\\propto}} r$^{‑{\\ensuremath{\\gamma}}}$) with characteristic gas densities of ≃10{\\textendash}{}10$^{3}$ cm$^{‑3}$, which allows relatively cool dust temperatures to dominate the radiation. As a result, these dust structures shift the emission energy peak from near-infrared to mid-infrared bands in the rest frame; for sources at z \\raisebox{-0.5ex}\\textasciitilde 4{\\textendash}7, the corresponding wavelengths shift from the JWST/MIRI to Herschel range. This model, unlike the typical AGN hot torus models, can produce an infrared SED flattening that is consistent with LRD observations through JWST MIRI. Such a density structure can arise from the coexistence of inflows and outflows during the early assembly of galactic nuclei. This might be the reason why LRDs emerge preferentially in the high-redshift Universe younger than 1 billion years.}",
@@ -10095,6 +10176,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "The analysis uses a cosmological hydrodynamic simulation, two AGN emission models, and a comparison between BRAHMA and ASTRID to isolate the role of overmassive black holes. The abstract indicates a thoughtful comparison to JWST constraints, though full assessment of systematics and model assumptions requires the paper body."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261229858A",
+      "title": "{Photospheric inverse-Compton cooling sets a parsec-scale radio escape threshold in little red dots}",
+      "abstract": "{Little red dots (LRDs) at $zrsim4$ are bolometrically luminous yet rarely detected in deep radio surveys or stacks, whereas several low-redshift LRD analogs show optically thin megahertz synchrotron emission. Neither sub-parsec free--free absorption nor cosmic microwave background inverse-Compton (IC) cooling accounts for faintness in parsec-scale milligauss fields. Here we show that IC cooling off the reprocessed nuclear radiation field, $u\\_{\\mathrm{rad}}=L\\_{\\mathrm{bol}}/(4πr^2 c)$ (equivalent field $B\\_{\\mathrm{eq,rad}}\\approx84\\;\\mathrm{mG}\\,L\\_{45}^{1/2}(r /\\mathrm{pc})^{-1}$), defines a spatial escape radius $r\\_{\\mathr m{esc}}\\approx0.45\\;\\mathrm{pc}\\,L\\_{45}(ν\\_{\\mathrm{rest}}/\\mathr m{GHz})^{1/2}(B/\\mathrm{mG})^{-1/2}(v/c)^{-1}$. When dense sub- parsec cocoons slow outflows to $v\\ll c$, $r\\_{\\mathrm{esc}}$ reaches $\\sim1$--$10$\\raisebox{-0.5ex}\\textasciitildepc and suppresses synchrotron emission inside $r\\_{\\mathrm{esc}}$ by two to four orders of magnitude, while the accompanying unabsorbed IC X-rays remain below deep \\textbackslashtextit\\{Chandra\\} and \\textbackslashtextit\\{Einstein Probe\\} limits. Because $r\\_{\\mathrm{esc}}$ acts at all redshifts and scales as $(1+z)^{1/2}$ at fixed observing frequency, it accounts for both the $\\approx18\\%$ radio detection rate of local analogs and high-redshift non-detections. The model can be tested with parsec-scale very long baseline interferometry (VLBI) imaging, a gigahertz cooling break ($Δα=0.5$), and sub-$100$\\raisebox{-0.5ex}\\textasciitildenJy Square Kilometre Array (SKA) and Next Generation Very Large Array (ngVLA) stacks at $zrsim4$.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{An}, Tao')]",
+      "relevance_score": 8.6,
+      "justification": "This paper is highly relevant to LRD research because it directly targets the radio non-detection problem for z~4 little red dots and low-redshift analogs, proposing a parsec-scale inverse-Compton cooling threshold with clear observational tests. Its physical modeling and testable predictions are strong, though the work is theoretical and lacks new data or full radiative-transfer treatment.",
+      "key_factors": [
+        "Direct LRD radio non-detection mechanism",
+        "Photospheric inverse-Compton cooling model",
+        "Parsec-scale radio escape threshold",
+        "Links local LRD analogs to z~4 non-detections",
+        "Testable VLBI, SKA, and ngVLA predictions",
+        "Consistency with Chandra and Einstein Probe X-ray limits"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "Directly addresses the radio faintness of z~4 little red dots and low-redshift LRD analogs by proposing a physical mechanism for their non-detections; this is central to LRD research, though the paper is primarily interpretive/modeling rather than presenting new LRD observations."
+        },
+        "observational_techniques": {
+          "score": 8.0,
+          "reasoning": "Engages strongly with radio and X-ray observational constraints and proposed tests, including parsec-scale VLBI, gigahertz cooling breaks, SKA/ngVLA stacking, and Chandra/Einstein Probe limits, but does not present new observational data or detailed survey methodology."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "Models inverse-Compton cooling in the reprocessed nuclear radiation field, magnetic-field strengths, outflow speeds, parsec-scale escape radii, synchrotron suppression, and associated X-ray emission, providing substantial physical insight into LRD energetics and outflows."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "Offers a coherent explanation for a salient LRD puzzle—radio non-detections despite bolometric luminosity—and connects local analogs to high-redshift populations with testable predictions; impact will depend on future observational confirmation."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The analytic scaling arguments, escape-radius derivation, and consistency checks against radio and X-ray limits are clear and physically motivated, but the abstract suggests an idealized model without full radiative transfer or detailed parameter exploration."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -19271,6 +19393,87 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261229135F",
+      "title": "{Quasars probing Little Red Dots: no strong MgII absorption 56 kpc from a broad-line AGN at z=4.7}",
+      "abstract": "{JWST has uncovered an abundant population of compact, red, broad-line sources at z\\raisebox{-0.5ex}\\textasciitilde4, the so-called ``little red dots'' (LRDs), whose nature and host halos remain debated. Their cool circumgalactic medium probes these halos independently of what powers the compact cores, but has not yet been studied in absorption. We present the first absorption-line constraints on the cool circumgalactic medium of LRDs, searching for MgII absorption around the broad-H{\\ensuremath{\\alpha}} emitters (used as a proxy for LRDs) found with JWST/NIRCam slitless spectroscopy in the fields of z>6 quasars by the ASPIRE and EIGER surveys, using archival near-infrared spectra of the background quasars. The closest projected target, J2232P2930-BHAE-3, a confirmed LRD at z=4.706, lies 56 pkpc from the sightline to the z=6.666 quasar J2232+2930. We detect no MgII absorption, with a 2{\\ensuremath{\\sigma}} upper limit of 0.21 Ang. None of the other broad-H{\\ensuremath{\\alpha}} emitters, all at separations >100 pkpc, shows absorption. Although based on a single sightline, this limit appears to rule out the strong absorption seen around massive galaxies in z\\raisebox{-0.5ex}\\textasciitilde4-4.5 protogroups, but not the 0.02-0.2 Ang. expected for coeval star-forming galaxies.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Farina}, Emanuele Paolo'), Person('{Onorato}, Silvia'), Person('{Decarli}, Roberto'), Person('{Gloudemans}, Anniek J.'), Person('{Gutcke}, Thales A.'), Person('{Lin}, Xiaojing'), Person('{Loiacono}, Federica'), Person('{Suh}, Hyewon'), Person('{Wang}, Feige'), Person('{Yang}, Jinyi')]",
+      "relevance_score": 8.0,
+      "justification": "This paper is highly relevant to LRD research because it provides the first absorption-line constraints on the cool circumgalactic medium of an LRD and directly probes LRD host halos with JWST-selected targets and background quasar sightlines. Its impact is tempered by the single-sightline non-detection and use of broad-Hα emitters as LRD proxies, but it is a valuable and novel contribution to the LRD halo/CGM debate.",
+      "key_factors": [
+        "First absorption-line constraints on LRD circumgalactic medium",
+        "Confirmed LRD at z=4.706 at 56 pkpc projected separation",
+        "JWST/NIRCam slitless BHAE sample combined with archival quasar spectra",
+        "2σ MgII upper limit of 0.21 Å",
+        "Single sightline and BHAE-as-LRD proxy limit definitive impact"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper is directly centered on Little Red Dots, presenting the first absorption-line constraints on the cool circumgalactic medium of LRD candidates. It uses a confirmed LRD at z=4.706 and broad-Hα emitters as LRD proxies, so the LRD connection is explicit and central rather than incidental."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The study combines JWST/NIRCam slitless spectroscopy from ASPIRE/EIGER to identify broad-Hα LRD candidates with archival near-infrared spectra of background z>6 quasars for MgII absorption. This is a novel and appropriate absorption-probe technique, though it relies on existing data rather than new observations."
+        },
+        "physical_properties": {
+          "score": 7.0,
+          "reasoning": "The paper constrains the cool CGM/halo gas around an LRD through a MgII 2σ upper limit of 0.21 Å at 56 pkpc, and places limits on halo absorption relative to protogroup and star-forming galaxy expectations. It does not directly constrain internal LRD properties such as black hole mass, stellar mass, or SED shape."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "As the first absorption-line study of LRD CGM, it opens a new independent route to testing LRD host halos and rules out strong absorption seen around massive protogroup galaxies. However, the result is based on a single sightline, a non-detection, and BHAE proxies, limiting its immediate definitive impact."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The analysis uses a confirmed LRD at known separation, multiple broad-Hα emitters, and a quantified 2σ MgII upper limit, which is appropriate for a non-detection. The main limitations are the single close sightline, reliance on BHAEs as LRD proxies, and archival spectra, which keep the constraints preliminary."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261229260M",
+      "title": "{Rubin and Roman's First View of Little Red Dot Candidates at $z \\lesssim 1$}",
+      "abstract": "{The abundance of Little Red Dots (LRDs) at $z\\lesssim1$ is crucial for testing their formation scenarios and evolution from higher-$z$, but this regime remains poorly explored. We use six-band ($ugrizy$) Vera C. Rubin Observatory Data Preview 2 (DP2) photometry across $\\sim1500\\,\\mathrm{deg}^2$ to perform the widest photometric search for low-$z$ LRD-like sources to date. We fit each source's photometry within its photometric redshift interval using empirical JWST/NIRSpec LRD spectra alongside stellar, galaxy, and AGN templates, and use Gaia DR4 to remove astrometrically identified stars. We identify 5,814 compact candidates across the full footprint and 320 candidates within a more uniform $76.1\\,\\mathrm{deg}^2$ high-latitude region with best fitting LRD template redshifts of $0.45 \\leq z\\_{\\rm LRD} < 1.05$. In mock Rubin observations of the ASTRID simulation, no ordinary galaxies brighter than $i = 22.5$ mag satisfy our selection, indicating strong rejection of some bright galaxy contaminants. In Roman commissioning imaging of 20 Rubin-compact candidates with measurable morphologies, 14 show extended emission while 6 remain unresolved. From the Rubin search, we derive an upper bound on the number density of LRDs recovered by our selection. If contamination dominates over selection incompleteness, this value may provide a preliminary upper estimate of the lower-$z$ LRD abundance. This analysis yields promising targets for spectroscopic follow-up and demonstrates both the potential and current limitations of pairing Rubin's wide-area discovery with Roman's high angular resolution.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Marcelo}, Sabrina'), Person('{Auchettl}, Katie'), Person('{Di Matteo}, Tiziana'), Person('{de los Reyes}, Mithi A. C.'), Person('{Hafezianzadeh}, Fatemeh'), Person('{LaChance}, Patrick'), Person('{Croft}, Rupert A. C.'), Person('{McKee}, Claire'), Person('{Khullar}, Gourav'), Person('{Hatano}, Shun')]",
+      "relevance_score": 8.0,
+      "justification": "This is a highly relevant LRD paper because it directly searches for low-redshift LRD candidates over a very wide Rubin footprint and links them to Roman follow-up and JWST-derived LRD templates. Its main weaknesses are the photometric nature of the selection, limited physical characterization, and preliminary contamination-limited abundance constraints.",
+      "key_factors": [
+        "Direct low-z LRD candidate search",
+        "Wide-area Rubin DP2 six-band photometry (~1500 deg²)",
+        "Use of empirical JWST/NIRSpec LRD templates",
+        "Gaia DR4 star removal and ASTRID mock validation",
+        "Roman commissioning morphology follow-up",
+        "Preliminary number-density upper bound"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper is directly centered on Little Red Dot candidates at low redshift, performing the widest photometric search to date for z ≲ 1 LRD-like sources and explicitly addressing their abundance, evolution, and follow-up prospects."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "It combines Rubin DP2 six-band ugrizy photometry over ~1500 deg², Gaia DR4 astrometric star removal, empirical JWST/NIRSpec LRD templates, mock Rubin observations from ASTRID, and Roman commissioning imaging, which is a strong multi-facility approach though primarily photometric rather than spectroscopic."
+        },
+        "physical_properties": {
+          "score": 5.5,
+          "reasoning": "The paper constrains photometric redshifts, compactness/morphology, and an upper bound on low-z LRD number density, but does not provide detailed physical properties such as black hole masses, Eddington ratios, SED-derived stellar masses, or spectroscopic confirmation."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "A wide-area low-redshift LRD search is highly relevant for testing formation scenarios and evolution from higher redshift, and the candidate catalog plus Roman morphology follow-up provides valuable targets for future spectroscopy, though the abundance result remains preliminary and contamination-limited."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The selection uses multi-template photometric fitting, Gaia star rejection, a uniform high-latitude subregion, and ASTRID mock tests showing rejection of some bright galaxy contaminants, but photometric contamination, selection incompleteness, and the small Roman morphology sample limit the robustness of the number-density inference."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026A&A...713A.285M",
       "title": "{Non-LTE radiative transfer models of very luminous sources and their applicability to little red dots, quasi-stars, and similar objects}",
       "abstract": "{Context. The spectral properties of little red dots (LRDs) differ from those of active galactic nuclei. LRDs may be the first stage of supermassive BH formation, where the central engine is hidden in a dense gas reservoir, in which case they are de facto quasi- stars. Aims. We investigated whether atmosphere models traditionally used for massive stars with strong winds can produce synthetic spectra morphologically similar to those of LRDs. Methods. We computed atmosphere models and synthetic spectra with the code CMFGEN. The models assume a thermalized radiation field at the inner boundary, parameterized by a temperature varying between 5000 and 12000 K. We adopted a typical luminosity of {}10$^{10}$ L$\\_{{\\ensuremath{\\odot}}}$. The models are spherical, assume an expanding atmosphere, and are computed under non-local thermodynamical equilibrium (non- LTE) conditions and for several metallicities. Results. The spectral energy distribution (SED) is different from a blackbody, with a blue optical spectrum. Broad hydrogen emission lines are produced, their wings being formed by electron scattering. The SED near the Balmer and Paschen limit is nearly continuous. A Balmer break is predicted for the coolest temperature models provided the wind density is reduced. The SED and Balmer decrement of most LRDs is reproduced by the models, provided they are dust-attenuated with Av \\raisebox{-0.5ex}\\textasciitilde 1.9--2.7. Assuming the absorbed luminosity is reradiated in the infrared, the energy output at these wavelengths is consistent with observational constraints. The models predict Fe II, O I, O II, and Ca II lines. The O I lines at 8446 {\\r{A}} and 1.129 m are produced mostly by Ly{\\ensuremath{\\beta}} fluorescence. The strength of the emission lines from metals depends on the input temperature, the metallicity, and the details of the radiative transfer models. Conclusions. CMFGEN atmosphere models predict a large number of spectral properties observed in many LRDs. They struggle to simultaneously produce a genuine Balmer break and strong emission lines. They do not account for the ultraviolet (UV) emission that is attributed to the host galaxy. Whether the models are more relevant to explain LRD spectra compared to alternative models is unclear, and leaves open the question of the physical conditions in LRDs.}",
@@ -24927,6 +25130,47 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261229503U",
+      "title": "{GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning}",
+      "abstract": "{With the rise of large telescope surveys, searches for new examples of objects of interest have become increasingly computationally- expensive. Effectively leveraging the full power of these survey datasets requires us to design a way to efficiently and inexpensively expand samples of rare object candidates, even when we may only have one candidate currently identified. We present a framework called GalaxyFriends that uses Uniform Manifold Approximation and Projection (UMAP) to perform a similarity search for objects within a photometric catalog. This framework reduces the JWST Advanced Deep Extragalactic Survey (JADES) Data Release 5 (DR5) photometric catalog into a three- dimensional UMAP embedding, and we find that objects that lie near each other in this lower-dimensional map appear visually similar to each other, and also have similar SEDs and object classifications. This map enables the efficient identification of collections of galaxies whose commonalities are not immediately obvious at the catalog level. We demonstrate use- cases for this framework by using GalaxyFriends to identify new mini-quenched galaxy candidates and little red dot candidates missed by other selection methods, and such searches can be expanded to many photometrically-defined object classes. This machine learning framework can be applied to accelerate object identification in large upcoming surveys such as those from the Vera C. Rubin Observatory and the Nancy Grace Roman Space Telescope, and is advantageous for efficiently and inexpensively identifying objects for spectroscopic follow-up.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Uppal}, Anavi'), Person('{Robertson}, Brant E.'), Person('{Looser}, Tobias J.'), Person('{Mengistu}, Petra'), Person('{Duan}, Qiao'), Person('{Trussler}, James A. A.'), Person('{Young}, Elster C.'), Person('{Geris}, Sophia'), Person('{Bunker}, Andrew J.'), Person('{Carreira}, Courtney'), Person('{Hainline}, Kevin'), Person('{Ji}, Zhiyuan'), Person('{Maiolino}, Roberto'), Person('{Rinaldi}, Pierluigi'), Person('{Tacchella}, Sandro'), Person('{Williams}, Christina C.'), Person('{Willmer}, Christopher N. A.'), Person('{Wu}, Zihao')]",
+      "relevance_score": 6.0,
+      "justification": "GalaxyFriends is a relevant methodological tool for LRD research because it uses JWST JADES photometry and explicitly recovers little red dot candidates missed by other selection methods. However, it is a general rare-object similarity-search framework rather than an LRD-focused physical study, and it does not characterize LRD properties or provide LRD-specific validation metrics.",
+      "key_factors": [
+        "JWST JADES DR5 photometric catalog",
+        "UMAP similarity-search framework",
+        "Explicit LRD candidate recovery use case",
+        "General rare-object methodology, not LRD-specific",
+        "No LRD physical-property measurements",
+        "Useful for expanding samples for spectroscopic follow-up"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 6.5,
+          "reasoning": "The paper is primarily a general machine-learning framework for rare-object search, but it explicitly demonstrates a use case for identifying little red dot candidates missed by other selection methods. LRD relevance is therefore substantive but not the central focus."
+        },
+        "observational_techniques": {
+          "score": 7.5,
+          "reasoning": "The framework uses the JWST JADES DR5 photometric catalog and UMAP embedding, which is directly relevant to LRD candidate selection in deep JWST surveys. It does not use spectroscopic data or develop LRD-specific observational diagnostics."
+        },
+        "physical_properties": {
+          "score": 3.5,
+          "reasoning": "The abstract focuses on photometric similarity and candidate identification rather than measuring LRD physical properties such as black hole mass, stellar mass, AGN activity, or spectral features. It may enable samples for follow-up but does not characterize LRD physics itself."
+        },
+        "scientific_impact": {
+          "score": 6.0,
+          "reasoning": "The method can efficiently expand LRD candidate samples and recover objects missed by standard selection, which is useful for spectroscopic follow-up and sample building. Its impact on resolving the nature of LRDs is indirect rather than transformative."
+        },
+        "methodological_rigor": {
+          "score": 6.5,
+          "reasoning": "The paper applies UMAP to a large JADES photometric catalog and validates similarity through visual appearance, SEDs, and object classifications. However, the abstract does not provide quantitative validation metrics, contamination estimates, or LRD-specific performance benchmarks."
+        }
+      },
+      "notebooklm_recommendation": "Moderate priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2027MNRAS.554g2138C",
       "title": "{A two-phase model of galaxy formation: IV. Seeding and growing supermassive black holes in dark matter haloes}",
       "abstract": "{We present a theoretical framework for seeding and growing supermassive black holes (SMBHs) in dark matter haloes along their assembly histories. Seeds are bred out of Pop-III stars formed during the first collapse of pristine gas in minihaloes that have reached the -cooling limit, modulated by ultraviolet radiation from star formation and dynamical heating from fast halo assembly. Such breeding persists until the enrichment of the intergalactic medium (IGM) enables Pop-II stars to form. Post-seeding growth of black holes (BHs) is driven by distinct channels, starting with episodic super-Eddington accretion associated with nuclear bursts induced by global disturbances of galaxies, followed by sustained sub-Eddington accretion via capturing subclouds formed in self-gravitating gas clouds (SGCs) in haloes of fast assembly, and ending with merger-dominated, quiescent growth. We implement the model in subhalo merger trees to build a coherent framework to follow SMBH--galaxy--halo co-evolution across the whole history and structural hierarchy. BH seeds are bred with a broad mass spectrum of -- at --30 in minihaloes with masses of --. Nuclear bursts provide the key condition for seeds to grow into SMBHs. The -- relation is a multipiece, redshift-dependent function shaped by the interplay among different growth channels. Our model predictions are broadly consistent with existing observations; in particular, a population of BHs reminiscent of `little red dots' discovered by James Webb Space Telescope naturally results from the seeding and growing processes. Potential future tests of the model are discussed.}",
@@ -26927,10 +27171,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.00673652694611,
+    "average_score": 8.006973293768548,
     "median_score": 8.4,
-    "high_relevance_count": 587,
-    "moderate_relevance_count": 57,
+    "high_relevance_count": 592,
+    "moderate_relevance_count": 58,
     "low_relevance_count": 24
   }
 }
