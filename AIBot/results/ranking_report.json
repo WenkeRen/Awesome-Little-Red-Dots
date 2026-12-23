@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T06:24:56.984493",
-  "total_papers": 674,
-  "successfully_scored": 674,
+  "generated_at": "2026-12-23T06:24:06.313579",
+  "total_papers": 676,
+  "successfully_scored": 676,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -14213,6 +14213,46 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261230794P",
+      "title": "{Connecting the dots: evolution of radio emission from little to local red dots}",
+      "abstract": "{Context. Little red dots (LRDs) discovered by the James Webb Space Telescope (JWST) are active galactic nuclei-like objects only found to be present in the early Universe. They exhibit peculiar characteristics, including a V-shaped spectral energy distribution and the total lack of radio emission. A quest for finding LRD-analogue objects in the more local Universe is on the rise. Aims. To test the compatibility of the recently proposed analogue candidates, the local red dots (LoRDs) with the JWST LRDs, we investigate the radio properties of this large sample of lower-redshift objects, and discuss the implications of the differences between the two groups. Methods. After collecting the radio counterparts of LoRDs from various radio sky surveys between $76$\\raisebox{-0.5ex}\\textasciitildeMHz and $3$\\raisebox{-0.5ex}\\textasciitildeGHz, we analysed the radio continuum spectra of sources with multiple radio associations. Based on the spectra, the expected levels of flux densities were determined for redshifts corresponding to those of LRDs. Results. The radio spectra of LoRDs are generally flat, in agreement with being dominated by active galactic nucleus cores. The LoRD population, if placed at cosmological distances comparable to those of the JWST LRDs, would exhibit observed flux densities in the orders of magnitude of $10-100\\,μ$Jy. Conclusions. The expected levels of radio emission at higher redshifts indicate that the detection of LoRDs would be possible both in noise-reduced stacked images and sensitive targeted observations of individual sources, in contrast to the radio non-detection of LRDs down to sub-$μ$Jy levels. This finding suggests two possible scenarios: either the local and high- redshift red sources represent intrinsically different classes of astrophysical objects, or they share a common physical nature, but the radio emission of the LRD population has undergone substantial evolution over a timescale of $3-10$\\raisebox{-0.5ex}\\textasciitildeGyr.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Perger}, Krisztina'), Person('{Fogasy}, Judit'), Person(\"{Frey}, S{\\\\'a}ndor\"), Person(\"{Gab{\\\\'a}nyi}, Krisztina {\\\\'E}.\")]",
+      "relevance_score": 8.4,
+      "justification": "This paper is highly relevant to LRD research because it directly connects local red dot analogues to JWST LRDs through radio continuum properties and tests the implications of LRD radio non-detections. It offers a useful evolutionary interpretation and clear predictions for future radio observations, though the abstract lacks methodological detail and does not present new JWST data.",
+      "key_factors": [
+        "Direct LRD-LoRD comparison",
+        "Radio continuum spectra from 76 MHz to 3 GHz",
+        "Predictions for LRD radio flux at cosmological distances",
+        "Addresses LRD radio non-detection",
+        "Tests analogue compatibility and evolutionary scenarios"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper directly addresses Little Red Dots by testing whether local red dot analogues can inform LRD radio properties and by interpreting the LRD radio non-detection in an evolutionary context. Its title and abstract are centrally framed around connecting LRDs and LoRDs."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "It uses multi-frequency radio data from surveys spanning 76 MHz to 3 GHz, analyzes radio continuum spectra, and predicts expected flux densities at LRD redshifts. This is highly relevant to LRD radio follow-up, though it relies on archival radio surveys rather than new JWST observations."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper constrains radio continuum spectra, AGN-core dominance, and expected radio flux levels for LoRDs if placed at LRD redshifts. It directly engages with the key physical issue of why JWST LRDs are radio-quiet down to sub-microjansky levels."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The results provide an important test of the LoRD-as-LRD-analogue hypothesis and suggest either intrinsically different populations or strong radio evolution over 3-10 Gyr. This is highly relevant to ongoing LRD identification and physical interpretation."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The approach of cross-matching LoRDs with multiple radio surveys and analyzing multi-frequency spectra is sound. However, the abstract does not detail sample selection, completeness, redshift matching, variability, or stacking methodology, limiting assessment of full rigor."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2025arXiv250520393Z",
       "title": "{NEXUS: A Spectroscopic Census of Broad-line AGNs and Little Red Dots at $3\\lesssim z\\lesssim 6$}",
       "abstract": "{We present a spectroscopic sample of 23 broad-line AGNs (BLAGNs) at $3\\lesssim z\\lesssim 6$ selected using F322W2+F444W NIRCam/WFSS grism spectroscopy of the central 100 ${\\rm arcmin^2}$ area of the NEXUS survey. Among these BLAGNs, 15 are classified as Little Red Dots (LRDs) based on their rest-frame UV-optical spectral slopes and compact morphology. The number density of LRDs is $\\sim 10^{-5}\\,{\\rm cMpc^{-3}}$, with a hint of declining towards the lower end of the probed redshift range. These BLAGNs and LRDs span broad H$α$ luminosities of $\\sim 10^{42.2}-10^{43.7}\\,{\\rm erg\\,s^{-1}}$, black hole masses of $\\sim 10^{6.3}-10^{8.4}\\,M\\_\\odot$, and Eddington ratios of $\\sim 0.1-1$ (median value 0.4), though the black hole mass and Eddington ratio estimates carry large systematic uncertainties. Half of the LRDs show strong Balmer absorption, suggesting high- density gas surrounding the line-emitting region. We detect extended (hundreds of parsec) rest-frame UV-optical emission from the host galaxy in the majority of these LRDs, which contributes significantly or even dominantly to their total UV emission. This host emission largely accounts for the peculiar UV upturn of the LRD spectral energy distribution. We also measure the small-scale ($\\lesssim 1\\,{\\rm cMpc}$) clustering of these BLAGNs and LRDs by cross-correlating with a photometric galaxy sample. Extrapolating the power-law two-point correlation function model to large linear scales, we infer a linear bias of $3.30\\_{-2.04}^{+2.88}$ and typical halo masses of a few $\\times 10^{11}\\,h^{-1}M\\_\\odot$ for BLAGNs at the sample median redshift of $z\\sim 4.5$. However, the inferred linear bias and halo masses of LRDs, while formally consistent with those for BLAGNs at $\\sim 1.5σ$, appear too large to be compatible with their space density, suggesting LRDs may have strong excess clustering on small scales.}",
@@ -16421,6 +16461,46 @@
         "methodological_rigor": {
           "score": 7.0,
           "reasoning": "The paper combines established astrophysical processes (gravothermal collapse, Eddington accretion, Bondi accretion) in a coherent theoretical framework. While the methodology appears sound, the reliance on speculative dark matter physics and potentially untestable assumptions prevents a higher score."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261231550S",
+      "title": "{Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at $z\\approx 2.2$ and 1.6}",
+      "abstract": "{Little Red Dots (LRDs) are one of the most surprising discoveries from the James Webb Space Telescope. They are abundant at $z\\sim4$--8 but seem to decline in number density towards low redshifts. The decline, however, is not yet well quantified because their number density at lower redshifts remains poorly constrained due to the lack of wide-field optical-to-near-IR imaging and spectroscopy of sufficient spatial and spectral resolutions. The Nancy Grace Roman Space Telescope (Roman) offers an unprecedented opportunity to remedy this problem. Here, we present a first assessment of the LRD number density at $z\\approx 2.2$ and 1.6 using the Roman commissioning data in the Abell\\raisebox{-0.5ex}\\textasciitilde3128 field (0.487\\raisebox{-0.5ex}\\textasciitildedeg$^2$) and the Euclid Deep Field South (0.714\\raisebox{-0.5ex}\\textasciitildedeg$^2$). We selected 72 and 367 compact sources at $m\\_{158}<24$\\raisebox{-0.5ex}\\textasciitildemag in the two fields, respectively, which have a V-shaped spectral energy distribution (SED) with the turnover point in either F106 or F087. The Roman prism and grism spectra afford us redshifts for 36 of these sources. Our final sample consists of 16 of them (at $z=1.416$--2.537) that still maintain their V-shaped SEDs after subtracting the emission line contributions from their broad- band fluxes. As the current data cannot assess the widths of their permitted lines, they remain as candidates. Assuming that they are indeed LRDs, they imply number density lower limits of $6.5\\times10^{-7}$\\raisebox{-0.5ex}\\textasciitildeMpc$^{-3}$ and $2.2\\times10^{-6}$\\raisebox{-0.5ex}\\textasciitildeMpc$^{-3}$ at $z\\approx 2.2$ and 1.6, respectively. With its deep wide-field imaging and grism spectroscopic data soon be available, Roman will be able to make a self-contained measurement of the LRD number density down to $z\\sim1$.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Sun}, Bangzheng'), Person('{Yan}, Haojing'), Person('{Finner}, Kyle'), Person('{Qu}, Huimin'), Person('{Padmanabhan}, Nikhil'), Person('{Buckholz}, Keith'), Person('{Mehta}, Vihang'), Person('{Walth}, Gregory L.'), Person('{Faisst}, Andreas'), Person('{Wang}, Yun'), Person('{Scarlata}, Claudia'), Person('{Nedkova}, Kalina V.'), Person('{Samushia}, Lado'), Person('{Saito}, Shun')]",
+      "relevance_score": 8.2,
+      "justification": "This is a highly relevant LRD demographics paper that directly targets the low-redshift LRD number density using new Roman commissioning data. Its core focus and observational approach are strong, but the preliminary candidate sample, lack of line-width confirmation, and lower-limit densities reduce its physical-property and methodological scores.",
+      "key_factors": [
+        "Directly measures LRD number density at z≈2.2 and 1.6",
+        "Uses Roman commissioning wide-field imaging and prism/grism spectroscopy",
+        "Addresses the poorly constrained low-redshift decline of LRDs",
+        "Provides lower limits from 16 V-shaped SED candidates",
+        "Limited by candidate status and inability to measure line widths"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is directly and centrally about Little Red Dots, specifically their number density at z≈2.2 and 1.6, which addresses the poorly constrained low-redshift decline of the LRD population."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "It uses Roman commissioning imaging and prism/grism spectroscopy over wide fields, combined with Euclid Deep Field South data, to select V-shaped SED candidates and obtain redshifts. The technique is highly relevant to LRD demographics, though the spectral resolution cannot yet measure permitted-line widths."
+        },
+        "physical_properties": {
+          "score": 6.5,
+          "reasoning": "The paper constrains LRD number densities and redshift distribution, but it does not measure key physical properties such as black hole masses, line widths, or robust AGN versus starburst diagnostics. The sources remain candidates rather than confirmed LRDs."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "A first Roman-based assessment of LRD number density at lower redshift is important for understanding LRD evolution and for planning future Roman wide-field surveys. Impact is somewhat limited by the preliminary candidate sample and lower-limit nature of the result."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The selection, redshift confirmation, and emission-line subtraction are appropriate and clearly motivated. However, the final sample is small (16 candidates), line widths are unavailable, and contamination or completeness uncertainties mean the densities are lower limits."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -27171,9 +27251,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.006973293768548,
+    "average_score": 8.007840236686393,
     "median_score": 8.4,
-    "high_relevance_count": 592,
+    "high_relevance_count": 594,
     "moderate_relevance_count": 58,
     "low_relevance_count": 24
   }
