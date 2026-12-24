@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T06:24:06.313579",
-  "total_papers": 676,
-  "successfully_scored": 676,
+  "generated_at": "2026-12-24T06:23:40.929475",
+  "total_papers": 678,
+  "successfully_scored": 678,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -17467,6 +17467,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv260416178T",
+      "title": "{Euclid: Scaled-up little red dots and other sources with v-shaped spectral energy distributions at z>4}",
+      "abstract": "{Little Red Dots (LRDs) are some the most intriguing galaxy populations recently identified at z>\\raisebox{-0.5ex}\\textasciitilde4 with JWST. They constitute the most extreme class of a more abundant population of sources with `V-shaped' spectral energy distributions (SEDs) and compact morphologies, which includes also Little Blue Dots (LBDs). Finding brighter analogues to these sources requires surveying sky areas which are significantly larger than those covered with JWST. Euclid deep images are ideally suited for this purpose. We make use of Euclid near-infrared images, complemented by Spitzer Infrared Array Camera (IRAC) data, over 0.75 sq. deg. of the COSMOS field to select a sample of 233 sources with `V-shaped' SEDs at z>4. Out of those, we identify 16 sources with compactness >1sigma above the median of all z>4 galaxies, which we consider robust LRD/LBD candidates in our sample. The stellar masses of these 16 sources are in the range 10\\^\\{8.5\\} - 10\\^\\{10.5\\} Msun, so they are significantly more massive than typical JWST-selected LRDs/LBDs. Interestingly, half of them are about as old as the Universe at their redshifts. In addition, we find that the median photometric properties of the Euclid LRDs/LBDs are similar to those of the so-called Blue Dust-Obscured Galaxies (Blue DOGs). Less than 10\\% of all our `V-shaped' SED sources, including only one of the Euclid LBDs, correspond to known AGN. The latter mostly constitute a population disjoint to the `V-shaped' SED sources. Spectroscopic follow up of the Euclid LRDs/LBD candidates remains necessary to probe whether they host BLAGN as fainter analogues do and whether constitute a transition phase from these fainter sources to standard AGN.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Tumborang}, A. A.'), Person('{Caputi}, K. I.'), Person('{Rinaldi}, P.'), Person('{Bisigello}, L.'), Person('{Girardi}, G.'), Person('{Iani}, E.'), Person('{Bouwens}, R.'), Person('{Navarro-Carrera}, R.'), Person('{Desprez}, G.'), Person('{Cooper}, R. A.'), Person('{Fu}, Y.'), Person('{Toba}, Y.'), Person('{Matthee}, J.'), Person('{Milvang-Jensen}, B.'), Person('{Perez-Gonzalez}, P. G.'), Person('{Ricci}, F.'), Person('{Rodighiero}, G.'), Person('{Schaye}, J.'), Person('{Tarsitano}, F.'), Person('{Zamorani}, G.'), Person('{Baes}, M.'), Person('{Gutierrez}, C. M.'), Person('{Hoekstra}, H.'), Person('{Jahnke}, K.'), Person('{Scott}, D.'), Person('{Stern}, D.'), Person('{Altieri}, B.'), Person('{Andreon}, S.'), Person('{Auricchio}, N.'), Person('{Baccigalupi}, C.'), Person('{Baldi}, M.'), Person('{Balestra}, A.'), Person('{Bardelli}, S.'), Person('{Battaglia}, P.'), Person('{Biviano}, A.'), Person('{Branchini}, E.'), Person('{Brescia}, M.'), Person('{Camera}, S.'), Person('{Capobianco}, V.'), Person('{Carbone}, C.'), Person('{Carretero}, J.'), Person('{Casas}, S.'), Person('{Castellano}, M.'), Person('{Castignani}, G.'), Person('{Cavuoti}, S.'), Person('{Chambers}, K. C.'), Person('{Cimatti}, A.'), Person('{Colodro-Conde}, C.'), Person('{Congedo}, G.'), Person('{Conselice}, C. J.'), Person('{Conversi}, L.'), Person('{Copin}, Y.'), Person('{Courbin}, F.'), Person('{Courtois}, H. M.'), Person('{Cropper}, M.'), Person('{Cuby}, J.-G.'), Person('{Da Silva}, A.'), Person('{Degaudenzi}, H.'), Person('{De Lucia}, G.'), Person('{Dole}, H.'), Person('{Douspis}, M.'), Person('{Dubath}, F.'), Person('{Dupac}, X.'), Person('{Farina}, M.'), Person('{Farinelli}, R.'), Person('{Faustini}, F.'), Person('{Ferriol}, S.'), Person('{Finelli}, F.'), Person('{Fotopoulou}, S.'), Person('{Fourmanoit}, N.'), Person('{Frailis}, M.'), Person('{Franceschi}, E.'), Person('{Fumana}, M.'), Person('{Galeotta}, S.'), Person('{George}, K.'), Person('{Gillis}, B.'), Person('{Giocoli}, C.'), Person('{Gracia-Carpio}, J.'), Person('{Grazian}, A.'), Person('{Grupp}, F.'), Person('{Haugan}, S. V. H.'), Person('{Holmes}, W.'), Person('{Hook}, I. M.'), Person('{Hormuth}, F.'), Person('{Hornstrup}, A.'), Person('{Jhabvala}, M.'), Person('{Joachimi}, B.'), Person('{Kermiche}, S.'), Person('{Kiessling}, A.'), Person('{Kubik}, B.'), Person('{K{\\\\\"u}mmel}, M.'), Person('{Kunz}, M.'), Person('{Kurki-Suonio}, H.'), Person('{Le Brun}, A. M. C.'), Person('{Ligori}, S.'), Person('{Lilje}, P. B.'), Person('{Lindholm}, V.'), Person('{Lloro}, I.'), Person('{Mainetti}, G.'), Person('{Maiorano}, E.'), Person('{Mansutti}, O.'), Person('{Marcin}, S.'), Person('{Marggraf}, O.'), Person('{Martinelli}, M.'), Person('{Martinet}, N.'), Person('{Marulli}, F.'), Person('{Massey}, R. J.'), Person('{Medinaceli}, E.'), Person('{Mei}, S.'), Person('{Meneghetti}, M.'), Person('{Merlin}, E.'), Person('{Meylan}, G.'), Person('{Mora}, A.'), Person('{Moresco}, M.'), Person('{Moscardini}, L.'), Person('{Neissner}, C.'), Person('{Nichol}, R. C.'), Person('{Niemi}, S.-M.'), Person('{Nightingale}, J. W.'), Person('{Padilla}, C.'), Person('{Paltani}, S.'), Person('{Pasian}, F.'), Person('{Pedersen}, K.'), Person('{Percival}, W. J.'), Person('{Pettorino}, V.'), Person('{Pires}, S.'), Person('{Polenta}, G.'), Person('{Poncet}, M.'), Person('{Popa}, L. A.'), Person('{Pozzetti}, L.'), Person('{Raison}, F.'), Person('{Renzi}, A.'), Person('{Rhodes}, J.'), Person('{Riccio}, G.'), Person('{Romelli}, E.'), Person('{Roncarelli}, M.'), Person('{Rusholme}, B.'), Person('{Saglia}, R.'), Person('{Sakr}, Z.'), Person('{Sapone}, D.'), Person('{Schirmer}, M.'), Person('{Schneider}, P.'), Person('{Schrabback}, T.'), Person('{Secroun}, A.'), Person('{Seidel}, G.'), Person('{Sihvola}, E.'), Person('{Simon}, P.'), Person('{Sirignano}, C.'), Person('{Sirri}, G.'), Person('{Stanco}, L.'), Person(\"{Tallada-Cresp{\\\\'\\\\i}}, P.\"), Person('{Taylor}, A. N.'), Person('{Teplitz}, H. I.'), Person('{Tereno}, I.'), Person('{Tessore}, N.'), Person('{Toft}, S.'), Person('{Toledo-Moreo}, R.'), Person('{Torradeflot}, F.'), Person('{Tutusaus}, I.'), Person('{Valenziano}, L.'), Person('{Valiviita}, J.'), Person('{Vassallo}, T.'), Person('{Verdoes Kleijn}, G.'), Person('{Veropalumbo}, A.'), Person('{Wang}, Y.'), Person('{Weller}, J.'), Person('{Zerbi}, F. M.'), Person('{Zucca}, E.'), Person('{Huertas-Company}, M.'), Person(\"{Mart{\\\\'\\\\i}n-Fleitas}, J.\"), Person('{Scottez}, V.')]",
+      "relevance_score": 8.2,
+      "justification": "This is a highly relevant LRD/LBD paper that uses Euclid plus Spitzer over a large area to identify brighter, more massive V-shaped SED analogues at z>4. It provides useful demographic and physical-property context, including stellar masses, compactness, ages, and AGN fraction, but the lack of spectroscopic confirmation and modest robust sample size limit its immediate physical conclusions.",
+      "key_factors": [
+        "Direct LRD/LBD focus at z>4",
+        "Euclid + Spitzer large-area photometric selection over 0.75 sq deg",
+        "16 robust compact LRD/LBD candidates",
+        "Stellar masses and ages for massive LRD analogues",
+        "AGN fraction and Blue DOG comparison",
+        "Spectroscopic follow-up still needed"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "The paper directly targets Little Red Dots and Little Blue Dots at z>4, extending the population to brighter, more massive 'scaled-up' analogues selected via V-shaped SEDs. It is explicitly framed around LRD/LBD demographics and their relation to AGN."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "Uses Euclid near-infrared imaging plus Spitzer IRAC over 0.75 sq deg in COSMOS, leveraging the large survey area needed to find brighter LRD analogues. The work is photometric and compactness-based rather than spectroscopic, which limits confirmation but is appropriate for the survey-scale selection."
+        },
+        "physical_properties": {
+          "score": 7.5,
+          "reasoning": "Derives stellar masses of 10^8.5-10^10.5 Msun, compactness, approximate ages, AGN fraction, and compares median photometric properties to Blue DOGs. However, it lacks spectroscopic confirmation, BH mass measurements, and detailed SED modeling of the individual candidates."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "Addresses a key LRD question: whether brighter, more massive analogues exist and how they connect to AGN and Blue DOGs. The sample of 16 robust candidates is modest and follow-up is required, but the large-area Euclid selection provides important demographic context for JWST-selected LRDs."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The large-area selection, V-shaped SED criterion, and compactness threshold above the z>4 galaxy median are reasonable for a photometric survey. The 1-sigma compactness cut and reliance on photometric redshifts/SEDs leave contamination and confirmation concerns, and only one LBD is matched to a known AGN."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2025A&A...698A.227F",
       "title": "{Investigating photometric and spectroscopic variability in the multiply imaged little red dot A2744-QSO1}",
       "abstract": "{JWST observations have uncovered a new population of red, compact objects at high redshifts dubbed ``little red dots'' (LRDs), which typically show broad emission lines and are thought to be dusty active galactic nuclei (AGNs). Some of their other features, however, challenge the AGN explanation, such as prominent Balmer breaks and extremely faint or even missing metal high-ionization lines, X-ray, or radio emission, including in deep stacks. Time variability is another robust test of AGN activity. Here, we exploit the z = 7.045 multiply imaged LRD A2744-QSO1, which offers a particularly unique test of variability due to lensing-induced time delays between the three images spanning 22 yr (2.7 yr in the rest-frame), to investigate its photometric and spectroscopic variability. We find the equivalent widths (EWs) of the broad H{\\ensuremath{\\alpha}} and H{\\ensuremath{\\beta}} lines, which are independent of magnification and other systematics, to exhibit significant variations, of up to 18 {\\ensuremath{\\pm}} 3\\% for H{\\ensuremath{\\alpha}} and up to 22 {\\ensuremath{\\pm}} 8\\% in H{\\ensuremath{\\beta}}, on a timescale of 875 d (2.4 yr) in the rest-frame. This suggests that A2744-QSO1 is indeed an AGN. We find no significant photometric variability beyond the limiting systematic uncertainties, so it currently cannot be determined whether the EW variations are due to line-flux or continuum variability. These results are consistent with a typical damped random walk variability model for an AGN such as A2744-QSO1 (M$\\_{BH}$ = 4 {\\texttimes} {}10$^{7}$ M$\\_{{\\ensuremath{\\odot}}}$) given the sparse sampling of the light curve with the available data. Our results therefore support the AGN interpretation of this LRD, and highlight the need for further photometric and spectroscopic monitoring in order to build a detailed and reliable light curve.}",
@@ -22280,6 +22321,46 @@
         "methodological_rigor": {
           "score": 6.5,
           "reasoning": "The paper outlines a simple, physically motivated scenario and connects it to observed abundance patterns, but the abstract does not indicate a fully quantitative model, statistical analysis, or extensive confrontation with independent LRD datasets. The argument is plausible but requires further testing."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261235148U",
+      "title": "{From Light Seeds to Quasars via Little Red Dots}",
+      "abstract": "{If black holes (BHs) grow below the Eddington rate, the quasars observed at $z rsim 7.5$ can only be formed by heavy seeds. We argue that a BH growing faster is hidden in an opaque envelope that shines red at its Eddington luminosity, appearing as a Little Red Dot (LRD). Fitting merger-triggered growth to the masses of the quasars and to the LRDs, we find that the envelopes give light seeds the $e$-folds of growth they lack, and that the \\{abundance and luminosity functions of LRDs require\\} a BH in nearly every massive halo. The remnants of Pop-III stars are abundant enough, whereas seeds from Lyman--Werner direct collapse are too rare. Even abundant seeds are disfavoured above $\\sim10^5M\\_\\odot$.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Urrutia}, Juan'), Person('{Fairbairn}, Malcolm'), Person('{Vaskonen}, Ville'), Person('{Ellis}, John')]",
+      "relevance_score": 7.5,
+      "justification": "This paper is highly relevant to LRD research because it places Little Red Dots at the center of a physical scenario linking light black hole seeds to high-redshift quasars. Its main weakness for an observational LRD review is that it is a theoretical/modeling argument with no new observational techniques or data presented in the abstract.",
+      "key_factors": [
+        "LRDs as obscured Eddington-limited black hole growth phase",
+        "Connects light seeds to z~7.5 quasars",
+        "Addresses Pop-III vs direct-collapse seed scenarios",
+        "Uses LRD abundance and luminosity functions",
+        "Theoretical/modeling paper rather than new observations"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.0,
+          "reasoning": "LRDs are the central physical link in the paper's argument, proposed as the red, Eddington-luminous phase of rapidly growing black holes that bridges light seeds to z~7.5 quasars. The title and abstract are explicitly organized around LRD phenomenology and interpretation."
+        },
+        "observational_techniques": {
+          "score": 3.0,
+          "reasoning": "The abstract describes theoretical modeling and fits to quasar masses and LRD abundance/luminosity functions rather than new JWST or other observational data. It does not present new observational techniques, spectra, or imaging analysis."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper addresses key physical properties of LRDs: obscured Eddington-limited black hole growth, opaque red envelopes, merger-triggered growth, seed black hole masses, and halo occupation. It makes concrete claims about Pop-III remnants versus direct-collapse seeds."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "The work targets a major open question in LRD research—whether LRDs are AGN, starbursts, or a distinct rapid-growth phase—and connects them to the broader problem of SMBH seed formation and early quasar growth. Its conclusions are potentially high-impact and testable."
+        },
+        "methodological_rigor": {
+          "score": 6.0,
+          "reasoning": "The approach of fitting merger-triggered growth to quasar masses and LRD abundance/luminosity functions is plausible and quantitative, but the abstract does not provide enough detail on model assumptions, degeneracies, or statistical treatment to fully assess rigor."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -27251,9 +27332,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.007840236686393,
+    "average_score": 8.007374631268439,
     "median_score": 8.4,
-    "high_relevance_count": 594,
+    "high_relevance_count": 596,
     "moderate_relevance_count": 58,
     "low_relevance_count": 24
   }
