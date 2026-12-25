@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T06:23:40.929475",
-  "total_papers": 678,
-  "successfully_scored": 678,
+  "generated_at": "2026-12-25T06:22:37.088930",
+  "total_papers": 680,
+  "successfully_scored": 680,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -121,6 +121,47 @@
         "methodological_rigor": {
           "score": 9.0,
           "reasoning": "The analysis uses self-consistent radiative-transfer calculations, a large spectral sample, and confirms several model-predicted correlations in the observed data. The abstract does not provide full methodological details, but the approach is strong and well motivated."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261238301S",
+      "title": "{A two billion solar mass black hole in a changing look little red dot}",
+      "abstract": "{The James Webb Space Telescope revealed compact red galaxies known as little red dots (LRDs), whose broad Balmer lines implied black- hole masses mostly in the range 10\\^6-10\\^8 solar masses. Electron scattering in dense gas can broaden these lines without rapid gas motion, lowering the inferred masses by about two orders of magnitude. Line variability can distinguish scattering from rapid gas motion. Here we report the onset of broad H-alpha emission in CAPERS-COS 105080 (hereafter Carmine), an LRD at z=5.580 with a V-shaped continuum. Between 2023 and 2025, broad H-alpha brightened sixteenfold while the ultraviolet continuum remained steady. The line had a full width at half maximum of 35,000 km/s and the Balmer decrement was H-alpha/H-beta > 25. The flux in the filter sampling the red wing then fell at least 6.9-fold within 55 rest-frame days, faster than scattering clouds that reproduce the line profile can respond. Joint modelling of the line profile and variability, incorporating the empirical radius-luminosity relation, yielded a black-hole mass of 1.8 x 10\\^9 solar masses, nine times the stellar mass of its host galaxy. Supermassive black-hole growth had therefore outpaced stellar mass assembly as early as one billion years after the Big Bang.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Singha}, Mainak'), Person('{Nakazato}, Yurina'), Person('{Combes}, Fran{\\\\c{c}}oise'), Person('{Tee}, Wei Leong')]",
+      "relevance_score": 9.6,
+      "justification": "This paper is a direct, high-impact LRD study that uses multi-epoch JWST observations to identify a changing-look broad H-alpha event in a z=5.580 Little Red Dot. It provides a stringent test of the electron-scattering interpretation and derives a 1.8e9 solar-mass black hole, with major implications for early black-hole growth and LRD classification. The only modest limitation is reliance on a single object and model-dependent mass inference.",
+      "key_factors": [
+        "Directly targets a z=5.580 Little Red Dot",
+        "Multi-epoch JWST variability of broad H-alpha",
+        "Distinguishes scattering from rapid gas motion",
+        "Derives 1.8e9 solar-mass black hole",
+        "Implies black-hole growth outpaced stellar mass assembly",
+        "Addresses AGN versus starburst and LRD broad-line origins"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is centrally about a Little Red Dot at z=5.580, reporting a changing-look broad H-alpha event and directly addressing the nature of LRD broad lines and black-hole masses. It is not peripheral; the LRD is the primary subject."
+        },
+        "observational_techniques": {
+          "score": 9.5,
+          "reasoning": "The study uses multi-epoch JWST observations to track broad H-alpha variability, UV continuum stability, Balmer decrement, and red-wing filter flux decline over rest-frame timescales. The combination of spectroscopy and time-domain photometry is well suited to distinguishing scattering from rapid gas motion."
+        },
+        "physical_properties": {
+          "score": 9.5,
+          "reasoning": "The paper derives a black-hole mass of 1.8e9 solar masses, compares it with the host stellar mass, measures line widths and Balmer decrement, and uses continuum shape and variability to constrain the broad-line region. These are core physical properties for LRD interpretation."
+        },
+        "scientific_impact": {
+          "score": 9.5,
+          "reasoning": "The result has high impact because it tests the electron-scattering interpretation of LRD broad lines, provides a very high black-hole mass at z=5.58, and implies black-hole growth outpaced stellar mass assembly early in cosmic history. It directly informs the AGN-versus-starburst and black-hole-seed debates."
+        },
+        "methodological_rigor": {
+          "score": 9.0,
+          "reasoning": "The analysis combines line-profile modeling, variability timescales, and the empirical radius-luminosity relation to infer the black-hole mass, with a clear physical argument against scattering clouds responding fast enough. The main limitation is that the result rests on a single object and depends on modeling assumptions, but the methodology is strong and appropriate."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -5558,6 +5599,46 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "Demonstrates careful, systematic selection procedures with appropriate quasar model fitting and statistical analysis. The photometric approach is well-justified and acknowledges inherent uncertainties. Methods are transparent and reproducible, though future spectroscopic validation would strengthen conclusions. Represents robust methodology for a pioneering census study."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261238766S",
+      "title": "{Evolution in the UV-optical spectra of the Little Red Dots}",
+      "abstract": "{We revisit rest-frame UV-optical PRISM/JWST spectra of 78 Little Red Dots (LRDs) from de Graaff et al. (2026) and group the spectra in bins B1-B5 according to the decreasing flux ratio F5500N=F5500A/F3646A. We perform spectral synthesis of the mean continuum of each bin using three components: a Starburst (SB), a Black Hole Star (BH*) - represented by a blackbody with a Balmer break - and an AGN accretion disk, whose statistical significance is assessed with the Bayesian Information Criterion. The results of the synthesis, combined with decreasing incidence of absorptions in the broad lines and increased excitation of the narrow-line gas from B1 to B5, support an evolutionary sequence. (i) Bin B1 is dominated by the BH* with a broad-line region at the borders of its envelope, surrounded by dense excited gas producing absorptions and a strong Balmer break; (ii) radiation pressure in bins B2 and B3 pushes out the BH* envelope, decreasing its optical depth, allowing increasing escape of AGN radiation to form a narrow- line region (NLR), the accretion disk continuum appearing in B3; (iii) in bins B4 and B5, the BH* loses more of its envelope, further decreasing the Balmer break and increasing the exposure of the partially obscured accretion disk, which powers enhanced NLR emission. The gas shed by the envelope may later pile up to form a dusty torus. A young, metal-poor SB component is required in B1-B2 and is consistent with the UV continuum along the whole sequence.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Storchi-Bergmann}, Thaisa'), Person('{Parekh}, Suresh'), Person('{Riffel}, Rogerio'), Person('{de Castro Araujo}, Bruna L.'), Person('{Lassen}, Augusto E.'), Person('{Hauschild-Roier}, Gabriel R.'), Person('{Candeia}, Pedro'), Person('{Riffel}, Rogemar A.')]",
+      "relevance_score": 8.8,
+      "justification": "This paper is highly relevant to LRD research because it directly analyzes a large JWST LRD spectral sample and proposes a physically motivated evolutionary sequence linking BH* envelopes, AGN accretion disks, starburst components, and torus formation. Its combination of spectral synthesis, broad-line absorption trends, and narrow-line excitation makes it a strong contribution to understanding LRD nature and evolution.",
+      "key_factors": [
+        "78 JWST PRISM spectra of Little Red Dots",
+        "Direct LRD evolutionary sequence",
+        "Spectral synthesis of BH*, AGN disk, and starburst components",
+        "Balmer break and broad/narrow-line diagnostics",
+        "Addresses AGN versus starburst and torus formation"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is directly and centrally about Little Red Dots, analyzing JWST spectra of 78 LRDs and proposing an evolutionary sequence for their UV-optical spectral properties."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "It uses rest-frame UV-optical JWST PRISM spectra for a sizable LRD sample, bins spectra by F5500/F3646, and combines broad-line absorption, narrow-line excitation, and spectral synthesis with BIC model comparison."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper addresses key LRD physical ingredients: Balmer breaks, broad- and narrow-line regions, black hole star envelopes, partially obscured AGN accretion disks, starburst components, and possible dusty torus formation."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "It offers an evolutionary interpretation connecting BH* envelopes, AGN emergence, and starburst activity, with implications for the AGN-versus-starburst nature of LRDs and their later torus formation."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The analysis uses mean continua per bin and Bayesian Information Criterion to assess three-component spectral synthesis, though the evolutionary sequence depends on binned mean spectra and model assumptions that require careful validation."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -27332,9 +27413,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.007374631268439,
+    "average_score": 8.01088235294118,
     "median_score": 8.4,
-    "high_relevance_count": 596,
+    "high_relevance_count": 598,
     "moderate_relevance_count": 58,
     "low_relevance_count": 24
   }
