@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T06:22:37.088930",
-  "total_papers": 680,
-  "successfully_scored": 680,
+  "generated_at": "2026-12-26T06:23:44.502165",
+  "total_papers": 683,
+  "successfully_scored": 683,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -2187,6 +2187,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "The methods (clustering, overdensity, empirical scaling relations) are appropriate and well-established. The abstract suggests a careful analysis, but without full details on sample size, selection effects, and uncertainties, a perfect score cannot be assigned. Still, the approach appears robust."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261240038Y",
+      "title": "{The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \\textbackslash(z\\textbackslashsim3.0-8.5\\textbackslash)}",
+      "abstract": "{The cosmic abundance and redshift evolution of little red dots (LRDs) remain poorly constrained, owing in part to differences in the selection criteria and the resulting discrepancies among published measurements. In this work, we measure the rest-frame UV luminosity functions (LFs) of LRDs over $3.0\\leq z<8.5$, using a spectroscopy-informed deep-learning catalog, public JWST/NIRCam imaging, and archival NIRSpec spectroscopy spanning approximately $700\\,\\mathrm{arcmin^2}$. We investigate two populations: a broadly selected Full LRD sample without additional continuum-slope restrictions and its Classical V-shaped subset, comprising 298 and 185 candidates, respectively. We develop a comprehensive selection-function framework that combines empirical injection--recovery simulations, probabilistic modeling of photometric-sample purity, and corrections for incomplete spectroscopic acquisition. We derive independent photometric and spectroscopic LFs for both populations and find generally good agreement between the two estimates. The Full LRD photometric LFs exceed those of the Classical V-shaped population by factors of 1.3-- 1.5 at $M\\_{1450}\\sim-19$ and 1.6--2.8 at $M\\_{1450}\\sim-18$ across three broad redshift intervals. The integrated number densities over $-20.5\\leq M\\_{1450}<-18.5$ are highest at $z\\sim6-7$ and decline toward both lower and higher redshifts. This evolution is broadly consistent with an early black hole accretion scenario proposed for LRDs, after adjusting its normalization. Despite their different abundances, the two populations exhibit similar redshift evolution, highlighting the importance of population definitions and robust selection- function calibration in establishing the cosmic evolution of LRDs.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Ye}, Guangping'), Person('{Zhang}, Huanian'), Person('{Zhang}, Chenxuan'), Person('{Wu}, Qingwen'), Person('{Ho}, Luis C.'), Person('{Wang}, Jian-min')]",
+      "relevance_score": 9.0,
+      "justification": "This is a highly relevant, directly LRD-focused paper that provides well-calibrated UV luminosity functions and cosmic evolution constraints for two LRD populations over z~3-8.5. Its combination of JWST imaging, NIRSpec spectroscopy, and a detailed selection-function methodology makes it a strong contribution to resolving LRD abundance discrepancies. The score is slightly limited by the lack of direct, detailed physical-property measurements beyond UV luminosity and number-density evolution.",
+      "key_factors": [
+        "Directly measures LRD UV luminosity functions at z~3.0-8.5",
+        "Uses JWST/NIRCam imaging plus archival NIRSpec spectroscopy",
+        "Large LRD samples: 298 Full and 185 Classical V-shaped candidates",
+        "Comprehensive selection-function and purity calibration",
+        "Addresses LRD abundance discrepancies and population definitions",
+        "Constrains cosmic evolution and compares to black hole accretion scenarios"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.8,
+          "reasoning": "The paper directly targets Little Red Dots, measuring their rest-frame UV luminosity functions and cosmic evolution over z~3.0-8.5. It explicitly compares a broadly selected Full LRD sample with the Classical V-shaped subset, making LRD population definition and abundance evolution the central subject."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "The analysis combines public JWST/NIRCam imaging over roughly 700 arcmin^2 with archival NIRSpec spectroscopy and a spectroscopy-informed deep-learning catalog. This is a strong multi-dataset JWST approach well suited to high-redshift LRD selection and follow-up."
+        },
+        "physical_properties": {
+          "score": 7.5,
+          "reasoning": "The paper constrains UV luminosities, number densities, luminosity-function shapes, and redshift evolution for two LRD populations. However, it does not directly measure detailed physical properties such as black hole masses, Eddington ratios, or broad emission-line kinematics, although it connects the evolution to an early black hole accretion scenario."
+        },
+        "scientific_impact": {
+          "score": 8.8,
+          "reasoning": "By quantifying LRD abundances across a wide redshift range and addressing discrepancies caused by selection criteria, the work has high impact on the LRD abundance and evolution debate. Its finding that Full and Classical populations share similar redshift evolution despite different normalizations is especially useful for reconciling published results."
+        },
+        "methodological_rigor": {
+          "score": 9.2,
+          "reasoning": "The selection-function framework is comprehensive, including injection-recovery simulations, probabilistic purity modeling, and corrections for incomplete spectroscopic acquisition. The paper derives independent photometric and spectroscopic luminosity functions and reports good agreement between them, strengthening confidence in the results."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -9441,6 +9482,47 @@
         "methodological_rigor": {
           "score": 8.0,
           "reasoning": "The modeling approach is physically motivated and connects multiple spectral features to a self-consistent enshrouded BH scenario. However, it relies on a single source and a specific model configuration, so population-level robustness remains to be demonstrated."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
+      "bibtex_key": "2026arXiv261239098W",
+      "title": "{Infall-outflow interactions govern evolution of little red dots}",
+      "abstract": "{Despite intensive investigations, the JWST-discovered little red dots (LRDs) remain growing puzzles as to their physical nature including the origins of UV continuum and exponential profiles of broad Balmer lines, the prevalence of absorption features in these lines and non-detection of variations. Here we report three correlations among the scattering velocities (${V}\\_{\\!{\\rm e}}$) obtained from the profiles, absorption trough shifts ($V\\_{\\rm shift}$), and rest-frame ultraviolet continuum luminosity ($L\\_{\\rm UV}$) in the largest sample of LRDs. In the $V\\_{\\rm shift}-{V}\\_{\\!{\\rm e}}$ plane, there are two distinct populations, both exhibiting their own correlations, together pointing to an association between absorber dynamics and origins of the exponential profiles. A canonical model of infall-outflow interacting system (IOIS) formed during collapse of primordial clouds is developed to explain the correlations. The model shows horseshoe-shaped and horn-shaped evolutionary tracks which are in agreement with the observed $V\\_{\\rm shift}-{V}\\_{\\!{\\rm e}}$ and $V\\_{\\rm shift}-L\\_{\\rm UV}$ planes. Moreover, we show that warm electrons produced by the IOIS play dual roles in formation of the exponential profiles and yields of prominent UV continuum. We draw a conclusion that the evolution of LRDs is governed by the competition between stellar outflow-feedback from galactic centers and the collapse-driven infall of primordial clouds.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Wang}, Jian-Min'), Person('{Feng}, Jia-Qi'), Person('{Li}, Yan-Rong'), Person('{Zhang}, Hao'), Person('{Songsheng}, Yu-Yang'), Person('{Zhao}, Yu'), Person('{Fang}, Feng-Na'), Person('{Huang}, Chen-Liang'), Person('{Du}, Pu'), Person('{Guo}, Wei-Jian'), Person('{Hu}, Chen'), Person('{Cheng}, Cheng'), Person('{Guo}, Minyong'), Person('{Jiang}, Lin-Hua'), Person('{Li}, Hui'), Person('{Liu}, Jun-Rong'), Person('{Peng}, Ying-Jie'), Person('{Shi}, Yong'), Person('{Wang}, Jie'), Person('{Wang}, Xi-Lu'), Person('{Wu}, Qing-Wen'), Person('{Xu}, Yan-Jun'), Person('{Zhao}, Yi-Peng'), Person('{Zheng}, Zhen-Ya')]",
+      "relevance_score": 8.6,
+      "justification": "This is a highly LRD-focused paper that uses a large spectroscopic sample to identify new kinematic correlations and proposes a physical infall-outflow interaction model for LRD evolution. It is strongly relevant to LRD research, with high potential impact, though the abstract does not provide enough methodological detail to fully judge rigor.",
+      "key_factors": [
+        "Directly focused on little red dots",
+        "Largest LRD sample to date",
+        "Broad Balmer line profile and absorption trough kinematics",
+        "UV continuum luminosity correlations",
+        "Infall-outflow interacting system model",
+        "Addresses LRD nature and evolution"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 10.0,
+          "reasoning": "The paper is directly and exclusively focused on JWST-discovered little red dots, addressing their physical nature, broad Balmer line profiles, absorption features, UV continuum, and evolutionary mechanisms. This is a core LRD paper."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The analysis uses spectroscopic diagnostics including scattering velocities from broad Balmer line profiles, absorption trough shifts, and rest-frame UV continuum luminosities in the largest LRD sample to date. The abstract does not specify instrument details, sample selection, or measurement systematics, limiting the score slightly."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper develops an infall-outflow interacting system model to explain LRD exponential broad-line profiles, UV continuum production, warm electron populations, and absorber dynamics. It connects observed kinematic correlations to physical evolution, though detailed physical parameter constraints are not given in the abstract."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The work claims the largest LRD sample, identifies two distinct populations in the V_shift-V_e plane, and proposes an evolutionary framework governed by stellar outflow feedback versus primordial cloud infall. This is highly relevant to resolving the nature and evolution of LRDs, though the abstract alone does not establish how broadly the conclusions will be accepted."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The paper combines empirical correlations with a canonical IOIS model and claims agreement in multiple planes. However, the abstract lacks quantitative details on sample size, selection effects, correlation significance, model assumptions, and systematic uncertainties, so rigor cannot be fully assessed from the provided text."
         }
       },
       "notebooklm_recommendation": "High priority for NotebookLM"
@@ -18793,6 +18875,46 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2026arXiv261239803J",
+      "title": "{Little Red Dots Reside in Low-Mass Dark-Matter Halos}",
+      "abstract": "{We estimate the dark-matter halo masses of Little Red Dots (LRDs) from their compact sizes and inferred stellar masses. To this end, we develop a simple physical model connecting galaxy sizes and stellar masses to halo properties, in which the gas in Toomre- unstable disk annuli forms stars. With halo spins and concentrations drawn from cosmological distributions, the model closely reproduces the observed high-redshift size--stellar mass relations and also broadly agrees with the stellar--halo mass relation from hydrodynamical simulations and empirical galaxy-- halo models. We apply the model to a literature compilation of LRDs, inferring stellar masses from UV-derived star formation rates and gas-phase metallicities by inverting the star-forming main sequence and the high-redshift metallicity--mass relation, respectively. At $5<z<10$, the resulting stellar-mass distributions have medians and 16th--84th percentiles of $\\log(M\\_\\star/M\\_\\odot)=7.8\\_{-0.5}^{+0.5}$ and $6.8\\_{-1.8}^{+0.9}$, respectively, both favoring lower masses than stellar-dominated SED interpretations. The difference between the two estimates suggests that LRDs may lie slightly above the star-forming main sequence, in light of the fundamental metallicity relation. Reweighting model realizations that satisfy the LRD compactness criterion of $<0.1$ kpc to match these distributions yields halo masses of $\\log(M\\_{\\rm vir}/M\\_\\odot)=10.1\\_{-0.4}^{+0.5}$ and $9.2\\_{-0.75}^{+0.75}$, respectively. These halo masses fall below those inferred for low-luminosity active galactic nuclei and those typical of galaxy compaction, leaving room for LRD formation scenarios including direct gas collapse and self-interaction-dark-matter halo collapse. Merger-tree calculations place possible present- day descendants in halos of roughly Milky Way mass or less, raising the possibility that the Galactic nucleus preserves a relic of an early LRD phase.}",
+      "existing_tags": "",
+      "year": "2026",
+      "authors": "[Person('{Jiang}, Fangzhou'), Person('{Jia}, Zixiang'), Person('{Ho}, Luis C.'), Person('{Wang}, Zihao')]",
+      "relevance_score": 8.1,
+      "justification": "This paper is highly relevant to LRD research because it directly estimates LRD dark-matter halo masses and uses them to constrain formation scenarios. Its main strengths are the direct LRD focus and quantitative physical-property constraints, while its limitations are reliance on a literature compilation and a simplified model rather than new observations or full hydrodynamical modeling.",
+      "key_factors": [
+        "Directly estimates LRD dark-matter halo masses",
+        "Quantitative stellar-mass and halo-mass distributions at 5<z<10",
+        "Connects LRD compactness, SFR, and metallicity to halo properties",
+        "Discusses direct collapse and SIDM formation scenarios",
+        "Uses literature compilation and simplified physical model"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is centrally and explicitly about Little Red Dots, deriving their dark-matter halo masses and discussing implications for LRD formation scenarios and possible descendants. It directly addresses a key open question in LRD research."
+        },
+        "observational_techniques": {
+          "score": 6.5,
+          "reasoning": "The work relies on a literature compilation of LRDs and inferred quantities such as UV-derived star formation rates, gas-phase metallicities, compact sizes, and stellar masses, rather than new JWST observations or novel observational diagnostics. The technique is model-based rather than observationally innovative."
+        },
+        "physical_properties": {
+          "score": 8.5,
+          "reasoning": "The paper derives stellar-mass and halo-mass distributions for LRDs at 5<z<10 and connects compact sizes, star formation, metallicity, and halo properties. It provides quantitative physical constraints relevant to LRD nature and formation."
+        },
+        "scientific_impact": {
+          "score": 8.0,
+          "reasoning": "The results are highly relevant to the LRD formation debate, including direct gas collapse and self-interacting dark-matter halo collapse, and raise an intriguing connection to a possible Milky Way relic. Impact is somewhat limited by model dependence and reliance on literature data."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The paper develops a simple physical model linking galaxy sizes and stellar masses to halo properties, uses cosmological spin/concentration distributions, reproduces observed size-mass relations, and applies reweighting to LRD compactness. The approach is reasonable but simplified and sensitive to assumptions in the model and inferred stellar masses."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2025MNRAS.542.2597C",
       "title": "{Little Red Dots as direct-collapse black hole nurseries}",
       "abstract": "{The James Webb Space Telescope recently uncovered a population of massive black holes (BHs) in the first billion years after the big bang. Among these high-redshift BH candidates, observations have identified a class of active galactic nuclei candidates, dubbed Little Red Dots (LRDs), with extraordinarily compact gas reservoirs and peculiar spectral features. LRDs clearly emerge at redshift and their abundance declines by . Recent theoretical studies have explored the link between LRDs and the formation of heavy BH seeds in the early Universe, such as direct-collapse BHs (DCBHs). Here, we present results from preliminary runs for the melira cosmological hydrodynamical simulations, where we implement an accurate model for DCBH formation, accounting for the Lyman{\\textendash}Werner radiation field and mass-inflow rates in the target host haloes. We aim to test whether or not DCBH formation could lead to systems resembling those hypothesized for LRDs. We find that the population of newly formed DCBHs in the simulations exhibits a steep decline at , akin to the emergence of LRDs, primarily driven by reduced inflows. The birth of DCBHs is associated with a significant gas compaction event, followed by a phase of intense luminosity in the after their birth, and subsequently by the formation of the first Population III stars in these very haloes. If these DCBHs nurseries are associated with LRDs, then it could explain their weak emission from X-rays and hot dust.}",
@@ -27413,9 +27535,9 @@
     }
   ],
   "statistics": {
-    "average_score": 8.01088235294118,
+    "average_score": 8.013323572474384,
     "median_score": 8.4,
-    "high_relevance_count": 598,
+    "high_relevance_count": 601,
     "moderate_relevance_count": 58,
     "low_relevance_count": 24
   }
