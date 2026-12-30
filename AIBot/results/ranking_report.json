@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T06:23:44.502165",
-  "total_papers": 683,
-  "successfully_scored": 683,
+  "generated_at": "2026-12-30T06:23:25.553004",
+  "total_papers": 686,
+  "successfully_scored": 686,
   "papers": [
     {
       "bibtex_key": "2026Natur.653.1017J",
@@ -11959,6 +11959,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2027ApJ..1014....4Y",
+      "title": "{VENUS: Two Faint Little Red Dots Separated by \\raisebox{-0.5ex}\\textasciitilde150 pc Hidden in a Single Lensed Galaxy at z \\raisebox{-0.5ex}\\textasciitilde 7}",
+      "abstract": "{We report the identification of a pair of faint little red dots (LRDs), dubbed Red Eyes, in a strongly lensed galaxy at z \\raisebox{-0.5ex}\\textasciitilde 7 behind the PLCK G004.5-19.5 cluster, identified from the JWST Treasury program VENUS. Red Eyes are spatially resolved on the image plane with distinct colors, while the critical curve lies far north of Red Eyes, clearly requiring two different LRDs rather than a single LRD. Red Eyes is an extremely close pair of LRDs separated by \\raisebox{-0.5ex}\\textasciitilde150 pc in the source plane with a magnification of {\\ensuremath{\\mu}} \\raisebox{-0.5ex}\\textasciitilde 11, which consistently explains another counterimage detected to the NW. Red Eyes is hosted in a typical star-forming galaxy with M$\\_{UV,int}$ \\raisebox{-0.5ex}\\textasciitilde -19, but its own UV emission is very faint (M$\\_{UV,int}$ {\\ensuremath{\\gtrsim}} -17). Moreover, Red Eyes lies at a position offset from the galaxy component. If observed without lensing, Red Eyes would appear as a typical star-forming galaxy at z \\raisebox{-0.5ex}\\textasciitilde 7 with M$\\_{UV}$ \\raisebox{-0.5ex}\\textasciitilde -19, without unambiguous LRD signatures in either morphology or SED. These results suggest that multiple off-center LRDs, similar to Red Eyes, may be commonly hidden in typical high-z star-forming galaxies. In this case, various plausible scenarios may emerge, one of which is that intermediate-mass black holes (IMBHs) with M$\\_{BH}$ \\raisebox{-0.5ex}\\textasciitilde 10$^{4--6}$ M$\\_{{\\ensuremath{\\odot}}}$ may form in star clusters in a stellar disk and contribute to the growth of the central supermassive black hole via mergers, with some IMBHs detectable as luminous LRDs in a sufficiently active and massive phase.}",
+      "existing_tags": "",
+      "year": "2027",
+      "authors": "[Person('{Yanagisawa}, Hiroto'), Person('{Ouchi}, Masami'), Person('{Golubchik}, Miriam'), Person('{Oguri}, Masamune'), Person('{Fujimoto}, Seiji'), Person('{Kokorev}, Vasily'), Person('{Brammer}, Gabriel'), Person('{Sun}, Fengwu'), Person('{Nakane}, Minami'), Person('{Harikane}, Yuichi'), Person('{Umeda}, Hiroya'), Person('{Akins}, Hollis B.'), Person('{Atek}, Hakim'), Person('{Bauer}, Franz E.'), Person('{Brada{\\\\v{c}}}, Maru{\\\\v{s}}a'), Person('{Chisholm}, John'), Person('{Coe}, Dan'), Person('{Diego}, Jose M.'), Person('{Ferguson}, Henry C.'), Person('{Finkelstein}, Steven L.'), Person('{Furtak}, Lukas J.'), Person('{Inayoshi}, Kohei'), Person('{Matthee}, Jorryt'), Person('{Naidu}, Rohan P.'), Person('{Ono}, Yoshiaki'), Person('{Pan}, Richard'), Person('{Richard}, Johan'), Person('{Robbins}, Luke'), Person('{Willott}, Chris'), Person('{Zitrin}, Adi'), Person(\"{Amor{\\\\'\\\\i}n}, Ricardo O.\"), Person('{Bradley}, Larry D.'), Person('{Bromm}, Volker'), Person('{Conselice}, Christopher J.'), Person('{Dayal}, Pratika'), Person('{Fei}, Qinyue'), Person('{Faisst}, Andreas L.'), Person('{Kartaltepe}, Jeyhan S.'), Person('{Lopes}, Paulo A. A.'), Person('{Lucas}, Ray A.'), Person('{Magdis}, Georgios E.'), Person('{Martis}, Nicholas S.'), Person('{Papovich}, Casey'), Person('{Schaerer}, Daniel'), Person('{Valentino}, Francesco'), Person('{Vanzella}, Eros'), Person('{Allingham}, Joseph F. V.'), Person('{Grogin}, Norman A.'), Person(\"{Gonz{\\\\'a}lez-Otero}, Mauro\"), Person('{Ricotti}, Massimo'), Person('{Windhorst}, Rogier A.')]",
+      "relevance_score": 8.5,
+      "justification": "This paper is highly relevant to LRD research because it directly reports a lensed pair of faint LRDs at z~7 and shows that such systems can be hidden in otherwise typical star-forming galaxies. Its lensing-based imaging analysis and implications for hidden LRD populations and IMBH growth are scientifically important, though the abstract indicates limited spectroscopic follow-up and a single-system sample.",
+      "key_factors": [
+        "Directly identifies a pair of faint LRDs at z~7",
+        "JWST VENUS Treasury lensing imaging",
+        "Source-plane separation of ~150 pc and magnification ~11",
+        "Counterimage validation and lens-model constraints",
+        "Implications for hidden off-center LRD populations",
+        "Connects LRDs to IMBH formation and SMBH growth"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 9.5,
+          "reasoning": "The paper is directly and centrally about identifying and characterizing a pair of faint Little Red Dots at z~7. It addresses whether multiple off-center LRDs can be hidden in apparently normal high-z star-forming galaxies, which is a core LRD population and completeness question."
+        },
+        "observational_techniques": {
+          "score": 8.5,
+          "reasoning": "The work uses JWST VENUS Treasury imaging, strong-lensing magnification, spatially resolved morphology and colors, and a counterimage to validate the system. The abstract does not indicate NIRSpec or other spectroscopy, so the technique score is high but not maximal."
+        },
+        "physical_properties": {
+          "score": 8.0,
+          "reasoning": "The paper derives source-plane separation (~150 pc), magnification (~11), UV magnitudes for both the host and the LRD pair, positional offsets, and discusses IMBH mass scales of 10^4-10^6 Msun. These are useful physical constraints, though detailed SED modeling and direct BH mass measurements are not described in the abstract."
+        },
+        "scientific_impact": {
+          "score": 8.5,
+          "reasoning": "The result has strong implications for LRD demographics: faint, off-center, multiple LRDs may be commonly missed in typical high-z galaxies. It also connects to IMBH formation in star clusters and SMBH growth via mergers, making it relevant to broader high-z galaxy and black hole evolution."
+        },
+        "methodological_rigor": {
+          "score": 8.0,
+          "reasoning": "The identification is supported by lensing geometry, the critical curve position, source-plane reconstruction, and consistency with a counterimage. The abstract suggests a careful lens-model-based analysis, though quantitative uncertainties and spectroscopic confirmation are not evident from the abstract alone."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026arXiv260920913T",
       "title": "{Free-Free Radio Emission from Little Red Dots as a Probe of Ionized Gas}",
       "abstract": "{Recent studies have hypothesized that little red dots (LRDs) are rapidly accreting black holes surrounded by dense gaseous environments. Both neutral and ionized gas play a key role in explaining many of the puzzling spectral features of LRDs, including the emission line profiles in the optical-infrared bands, although the physical conditions required for these gas components remain poorly constrained. We propose that free-free emission provides a robust, independent probe of ionized gas in LRDs. Free-free self-absorption produces a characteristic spectral turnover whose critical frequency and luminosity depend on the electron column density and the characteristic size of the ionized region, such that radio observations simultaneously constrain both quantities. The spectral slope at frequencies below the turnover further probes the radial density distribution on spatial scales far below those achievable by current and future optical-infrared observatories. We also present predicted free- free spectral energy distributions for two representative LRDs in the local and high-redshift universe and show that future radio-to-millimeter observations with ALMA and ngVLA can probe the range of ionized-gas parameters inferred from current observations. Free-free emission therefore offers a unique way to probe the geometry and physical conditions of the ionized gas surrounding LRDs.}",
@@ -19999,6 +20040,47 @@
       "notebooklm_recommendation": "High priority for NotebookLM"
     },
     {
+      "bibtex_key": "2027ApJ..1014L..24Z",
+      "title": "{Ly{\\ensuremath{\\alpha}} in Compact Broad-line Emitters, Including Little Red Dots, Is More Closely Linked to the Host Galaxy than to the Broad-line Nucleus}",
+      "abstract": "{JWST has found many faint broad-line active galactic nuclei (AGN) at z > 4, but it is unclear whether the Ly{\\ensuremath{\\alpha}} we see from them comes from the accreting black hole or from its host galaxy. The answer matters for how these sources are interpreted and for how many ionizing photons they release. We use deep JWST/NIRSpec spectroscopy from the DIVER program to measure Ly{\\ensuremath{\\alpha}} in 12 compact broad-line emitters (CBEs) at z = 4.2--5.5 in GOODS-N. CBEs include Little Red Dots (LRDs), little blue dots, and other broad-line AGN. Six are detected in Ly{\\ensuremath{\\alpha}}. Every source shows a broad-line region, yet Ly{\\ensuremath{\\alpha}} does not follow it: the sources with the strongest H{\\ensuremath{\\alpha}} relative to the UV include weak detections and nondetections, and every detected Ly{\\ensuremath{\\alpha}} line (FWHM {\\ensuremath{\\approx}}300-- 1000 km s$^{-1}$) is narrower than broad H{\\ensuremath{\\alpha}} (1100--3300 km s$^{-1}$). Instead, Ly{\\ensuremath{\\alpha}} appears to track the host galaxy. We model the AGN-subtracted host with a dust-attenuated spectral energy distribution (SED) fit. Including the upper limits, the observed Ly{\\ensuremath{\\alpha}} follows the Ly{\\ensuremath{\\alpha}} production in this host model more closely than it follows H{\\ensuremath{\\alpha}}/UV, in both equivalent width and luminosity. Every detection exceeds its host-model value by a factor of 1.5--18, leaving room for a nuclear contribution. The black hole is visible in these sources, but the Ly{\\ensuremath{\\alpha}} we observe is more closely tied to its host. The median effective Ly{\\ensuremath{\\alpha}} escape fraction of the detections is only 0.09, which suggests that ionizing escape from CBEs is typically modest and varies widely.}",
+      "existing_tags": "",
+      "year": "2027",
+      "authors": "[Person('{Zhu}, Yongda'), Person('{Ma}, Zheng'), Person('{Lin}, Xiaojing'), Person('{Zhang}, Junyu'), Person('{Lyu}, Jianwei'), Person('{Fan}, Xiaohui'), Person('{Egami}, Eiichi'), Person('{Bunker}, Andrew J.'), Person('{Cai}, Sijia'), Person('{Keating}, Laura C.'), Person('{Shields}, Joseph'), Person('{Ji}, Zhiyuan'), Person('{Jin}, Xiangyu'), Person('{Liu}, Weizhe'), Person('{Narisetty}, Suprabhas'), Person('{Rieke}, George H.'), Person('{Rieke}, Marcia J.'), Person('{Rinaldi}, Pierluigi'), Person('{Sun}, Fengwu')]",
+      "relevance_score": 8.0,
+      "justification": "This paper is highly relevant to LRD research because it directly examines Lyα emission in compact broad-line emitters including Little Red Dots and tests whether Lyα is linked to the broad-line nucleus or the host galaxy. The JWST/NIRSpec dataset and host-SED modeling are strong, but the mixed CBE sample, small number of sources, and limited LRD-specific analysis keep it from being a top-tier LRD-focused study.",
+      "key_factors": [
+        "JWST/NIRSpec DIVER spectroscopy",
+        "Explicitly includes Little Red Dots within compact broad-line emitters",
+        "Lyα versus broad Hα and UV comparison",
+        "AGN-subtracted host SED modeling",
+        "Lyα escape fraction constraints",
+        "Small sample of 12 CBEs with 6 Lyα detections"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 8.0,
+          "reasoning": "The paper explicitly targets compact broad-line emitters including Little Red Dots and addresses a central LRD question: whether observed Lyα originates in the broad-line nucleus or the host galaxy. However, the sample is a mixed class of CBEs (LRDs, little blue dots, and other broad-line AGN), so the analysis is not LRD-exclusive."
+        },
+        "observational_techniques": {
+          "score": 9.0,
+          "reasoning": "Uses deep JWST/NIRSpec spectroscopy from the DIVER program to measure Lyα in 12 z=4.2-5.5 CBEs, compares Lyα with broad Hα and UV properties, and applies AGN-subtracted host SED fitting. This is a strong, directly relevant observational and modeling approach for LRD/Lyα studies."
+        },
+        "physical_properties": {
+          "score": 8.0,
+          "reasoning": "Constrains Lyα production and escape, line widths relative to broad Hα, host-galaxy versus nuclear contribution, and the effective Lyα escape fraction. These are key physical diagnostics for interpreting LRDs and compact broad-line AGN, though the sample size limits population-level conclusions."
+        },
+        "scientific_impact": {
+          "score": 7.5,
+          "reasoning": "The result that Lyα tracks the host galaxy rather than the broad-line nucleus has clear implications for interpreting LRDs and for estimating ionizing photon escape from compact broad-line emitters. Impact is somewhat limited by the small sample and the fact that only a subset are LRDs."
+        },
+        "methodological_rigor": {
+          "score": 7.5,
+          "reasoning": "The analysis carefully includes upper limits, compares Lyα equivalent width and luminosity against both Hα/UV and host-model predictions, and uses AGN-subtracted SED fitting. Limitations include the small sample of 12 sources with 6 Lyα detections and reliance on indirect host/AGN decomposition."
+        }
+      },
+      "notebooklm_recommendation": "High priority for NotebookLM"
+    },
+    {
       "bibtex_key": "2026Mirro..11....8K",
       "title": "{BlueDOG at Cosmic Noon: A Possible Bridge to Little Red Dots}",
       "abstract": "{Using spectroscopy from the International Gemini Observatory and deep optical imaging from KMTNet, we have identified a remarkable blue-excess dust-obscured galaxy (BlueDOG) at cosmic noon. This extraordinary system hosts both a rapidly growing supermassive black hole with a mass of about MBH \\raisebox{-0.5ex}\\textasciitilde1010 M, and a burst of intense star formation. With a bolometric luminosity of Lbol \\raisebox{-0.5ex}\\textasciitilde1014 L, the BlueDOG belongs to the rare class of hyperluminous galaxies. Even more intriguingly, our analysis reveals that this compact system shares striking structural and energetic similarities with the high-redshift ``Little Red Dots'' recently uncovered by JWST at z > 6. This discovery provides a potential cosmic noon analog and a crucial evolutionary link for explaining how massive galaxies and their central supermassive black holes rapidly co- evolved during the peak of cosmic star formation.}",
@@ -26178,6 +26260,46 @@
       "notebooklm_recommendation": "Medium priority for NotebookLM — include as theoretical background on anisotropic radiation and super-Eddington accretion, but not as a primary LRD observational source."
     },
     {
+      "bibtex_key": "2027ApJ..1014....6Z",
+      "title": "{The Road to Normalcy: Environment-driven Evolutionary Pathways for Primordial Black Holes}",
+      "abstract": "{We investigate how cosmological environment regulates the evolution of primordial black hole (PBH) seeds in the early Universe using a suite of hydrodynamical simulations. PBHs, formed during the radiation-dominated epoch, offer a possible source of early BH seeds that does not require prior star formation. We find that PBHs follow distinct evolutionary pathways depending on the gas supply and halo assembly history. In underdense regions, limited inflow suppresses both accretion and star formation, producing faint, metal-poor systems, while in overdense environments, sustained gas inflow drives rapid black hole (BH) growth and the formation of compact, centrally concentrated stellar components. These differences lead to large variations in BH-to-stellar mass ratio, metallicity, and morphology, collectively bracketing a range of possible evolutionary pathways for PBH-seeded systems. Some pathways pass through a phase with compact stellar structure and elevated BH-to-stellar mass ratio that resembles observed Little Red Dots, before evolving into more extended galaxy--active galactic nucleus systems. Our results suggest that both the initial seed properties and cosmological environment jointly shape early BH--galaxy coevolution, while subsequent environmental regulation can erase the memory of the initial seeding channel.}",
+      "existing_tags": "",
+      "year": "2027",
+      "authors": "[Person('{Zhang}, Saiyang'), Person('{Jeon}, Junehyoung'), Person('{Liu}, Boyuan'), Person('{Bromm}, Volker'), Person('{Natarajan}, Priyamvada')]",
+      "relevance_score": 4.9,
+      "justification": "This is a hydrodynamical simulation study of primordial black hole seed evolution whose primary focus is BH-galaxy coevolution and environmental regulation rather than Little Red Dots. LRDs appear as a suggestive phenomenological match to one simulated evolutionary pathway (compact stellar structure, elevated BH-to-stellar mass ratio), giving the paper moderate theoretical relevance to LRD interpretation but no observational content. Its value to LRD research is as a novel seeding-channel hypothesis that could inform the AGN-vs-starburst-vs-exotic-seed debate.",
+      "key_factors": [
+        "Explicit analogy between simulated PBH-seeded compact phase and observed LRDs",
+        "Predicts elevated BH-to-stellar mass ratio and compact morphology resembling LRDs",
+        "Theoretical PBH seeding channel relevant to LRD nature debate",
+        "Purely simulation-based; no JWST or observational data",
+        "LRDs are a secondary comparison rather than the paper's central subject"
+      ],
+      "category_scores": {
+        "core_lrd_focus": {
+          "score": 5.0,
+          "reasoning": "The paper's primary subject is primordial black hole (PBH) seed evolution regulated by cosmological environment, not Little Red Dots per se. LRDs are invoked as a comparison/analogy: some simulated evolutionary pathways pass through a compact, high BH-to-stellar-mass-ratio phase that 'resembles observed Little Red Dots' before evolving into extended galaxy-AGN systems. This provides a theoretical interpretation of the LRD population but LRDs are a secondary narrative element rather than the paper's central focus."
+        },
+        "observational_techniques": {
+          "score": 2.0,
+          "reasoning": "This is a purely theoretical/simulation study using a suite of hydrodynamical simulations. It contains no JWST or other observational data, no spectroscopy, no photometric analysis, and no direct observational methodology. It only qualitatively references observed LRD properties as a comparison point, so relevance to observational techniques in LRD research is minimal."
+        },
+        "physical_properties": {
+          "score": 6.5,
+          "reasoning": "The paper directly addresses several key physical properties relevant to LRDs: BH-to-stellar mass ratio, metallicity, morphology, compactness of stellar components, gas inflow/accretion rates, and AGN growth. The proposed PBH-seeded pathway with a compact stellar structure and elevated BH-to-stellar mass ratio maps onto canonical LRD characteristics, and the discussion of how these properties evolve into extended galaxy-AGN systems is directly informative for interpreting LRD physical nature."
+        },
+        "scientific_impact": {
+          "score": 5.5,
+          "reasoning": "The paper offers a novel theoretical angle for the LRD debate — suggesting some LRDs could be PBH-seeded systems caught in a transient compact, high BH-to-stellar-mass-ratio phase. This is potentially impactful for the broader LRD interpretation (AGN vs. starburst vs. exotic seeding) and connects LRDs to BH seed physics and environmental regulation. However, the impact on the LRD community is indirect and depends on follow-up observational tests; the paper is primarily a PBH/galaxy coevolution study."
+        },
+        "methodological_rigor": {
+          "score": 6.0,
+          "reasoning": "The hydrodynamical simulation suite approach is standard and appropriate for studying BH seed evolution across cosmological environments. The paper examines environmental dependence (underdense vs. overdense), gas supply, halo assembly history, and resulting BH-galaxy properties. Rigor is reasonable for a simulation study, though the abstract does not specify sample size, resolution, feedback prescriptions, or LRD-specific calibration, which limits assessment of how robust the LRD comparison is."
+        }
+      },
+      "notebooklm_recommendation": "Medium priority for NotebookLM — useful for theoretical context on exotic BH seeding channels and LRD evolutionary pathways, but not a core LRD observational or sample-defining paper."
+    },
+    {
       "bibtex_key": "2026ApJ..1006...18W",
       "title": "{JADES: A Prominent Galaxy Overdensity Candidate within the First 500 Myr}",
       "abstract": "{We report a galaxy overdensity candidate at z ≍ 10.5 in the JWST Advanced Deep Extragalactic Survey. This overdensity contains 18 galaxies with consistent photometric redshifts within 8 comoving Mpc in projection. The galaxy number density is 4 times higher than the field expectation, accounting for one-third of comparably bright galaxies and nearly 50\\% of the total star formation rate (SFR) at 10 < z$\\_{phot}$ < 12 in the GOODS-S field. Galaxies in the overdensity more frequently have close companions or substructure, with one-third showing such features within 1 kpc at consistent photometric redshifts, implying enhanced interactions. Most galaxies have stellar masses of 0.6─3 {\\texttimes} {}10$^{8}$ M$\\_{{\\ensuremath{\\odot}}}$, half- light radii of {\\ensuremath{\\sim}}200 pc, and SFRs of {\\ensuremath{\\sim}}5 M$\\_{{\\ensuremath{\\odot}}}$ yr$^{{\\ensuremath{-}}1}$. Their stellar masses and SFRs are slightly higher than those of field galaxies, but remain broadly consistent with typical high-redshift scaling relations. Two compact objects show possible Balmer breaks, suggestive of evolved stellar populations or little red dots. We find tentative evidence for a spatially varying Ly{\\ensuremath{\\alpha}} transmission inferred photometrically, consistent with an emerging ionized bubble. This overdensity provides a rare opportunity for probing the environmental impact on galaxy evolution and the onset of cosmic reionization within the first 500 Myr.}",
@@ -27535,10 +27657,10 @@
     }
   ],
   "statistics": {
-    "average_score": 8.013323572474384,
+    "average_score": 8.009475218658897,
     "median_score": 8.4,
-    "high_relevance_count": 601,
-    "moderate_relevance_count": 58,
+    "high_relevance_count": 603,
+    "moderate_relevance_count": 59,
     "low_relevance_count": 24
   }
 }

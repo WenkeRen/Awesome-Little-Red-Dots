@@ -2,7 +2,7 @@
 NOTEBOOKLM PAPER LIST
 ================================================================================
 
-Generated: 2026-12-26T06:23:48.480605
+Generated: 2026-12-30T06:23:28.600219
 Total papers: 250
   - LRD papers: 200
   - Kick_off papers: 50
@@ -175,42 +175,42 @@ LRD PAPERS (Top 200 by relevance score)
 162. 2607.07698  (score: 8.7, key: 2026arXiv260707698K)
 163. 2406.18207  (score: 8.7, key: 2025ApJ...989..160I)
 164. 2510.00103  (score: 8.7, key: 2026A&A...707A..75T)
-165. 2510.26990  (score: 8.7, key: 2025arXiv251026990S)
-166. 2406.10329  (score: 8.7, key: 2025ApJ...985..169D)
-167. 2603.01473  (score: 8.7, key: 2026ApJ..1005..150L)
-168. 2503.16596  (score: 8.7, key: 2026Natur.656..329N)
-169. 2612.39098  (score: 8.6, key: 2026arXiv261239098W)
-170. 2612.04417  (score: 8.6, key: 2026arXiv261204417U)
-171. 2312.03065  (score: 8.6, key: 2024A&A...691A..52K)
-172. 2404.19010  (score: 8.6, key: 2024ApJ...969L..18A)
-173. 2411.14383  (score: 8.6, key: 2025ApJ...992...71R)
-174. 2607.19057  (score: 8.6, key: 2027MNRAS.554g2131J)
-175. 2510.07376  (score: 8.6, key: 2025arXiv251007376J)
-176. 2507.20684  (score: 8.6, key: 2025ApJ...994L...6T)
-177. 2611.33798  (score: 8.6, key: 2026arXiv261133798L)
-178. 2505.09669  (score: 8.6, key: 2025ApJ...989L..30S)
-179. 2507.08929  (score: 8.6, key: 2025MNRAS.544L.167B)
-180. 2603.22277  (score: 8.6, key: 2026arXiv260322277S)
-181. 2509.07100  (score: 8.6, key: 2025A&A...704A.313D)
-182. 2601.06015  (score: 8.6, key: 2026arXiv260106015Y)
-183. 2411.03184  (score: 8.6, key: 2025OJAp....8E...9J)
-184. 2608.23671  (score: 8.6, key: 2026ApJ..1010L...2P)
-185. 2410.00100  (score: 8.6, key: 2025ApJ...979..138H)
-186. 2601.22214  (score: 8.6, key: 2026A&A...713A.332B)
-187. 2512.13957  (score: 8.6, key: 2026OJAp....973389L)
-188. 2612.29858  (score: 8.6, key: 2026arXiv261229858A)
-189. 2412.04983  (score: 8.6, key: 2025NatCo..16.9830T)
-190. 2507.22014  (score: 8.6, key: 2026ApJ..1002....7Z)
-191. 2407.05094  (score: 8.6, key: 2024ApJ...975L...4C)
-192. 2408.12854  (score: 8.6, key: 2025A&A...695A..33V)
-193. 2407.15915  (score: 8.6, key: 2024ApJ...976...96P)
-194. 2601.04955  (score: 8.6, key: 2026Natur.657..621C)
-195. 2601.22213  (score: 8.6, key: 2026ApJ..1002L..13M)
-196. 2602.23310  (score: 8.6, key: 2026arXiv260223310D)
-197. 2610.20697  (score: 8.6, key: 2026arXiv261020697S)
-198. 2606.04711  (score: 8.6, key: 2026arXiv260604711C)
-199. 2509.09607  (score: 8.6, key: 2025arXiv250909607L)
-200. 2408.10305  (score: 8.6, key: 2024ApJ...973L...2G)
+165. 2406.10329  (score: 8.7, key: 2025ApJ...985..169D)
+166. 2603.01473  (score: 8.7, key: 2026ApJ..1005..150L)
+167. 2503.16596  (score: 8.7, key: 2026Natur.656..329N)
+168. 2612.39098  (score: 8.6, key: 2026arXiv261239098W)
+169. 2612.04417  (score: 8.6, key: 2026arXiv261204417U)
+170. 2312.03065  (score: 8.6, key: 2024A&A...691A..52K)
+171. 2404.19010  (score: 8.6, key: 2024ApJ...969L..18A)
+172. 2411.14383  (score: 8.6, key: 2025ApJ...992...71R)
+173. 2607.19057  (score: 8.6, key: 2027MNRAS.554g2131J)
+174. 2510.07376  (score: 8.6, key: 2025arXiv251007376J)
+175. 2507.20684  (score: 8.6, key: 2025ApJ...994L...6T)
+176. 2611.33798  (score: 8.6, key: 2026arXiv261133798L)
+177. 2505.09669  (score: 8.6, key: 2025ApJ...989L..30S)
+178. 2507.08929  (score: 8.6, key: 2025MNRAS.544L.167B)
+179. 2603.22277  (score: 8.6, key: 2026arXiv260322277S)
+180. 2509.07100  (score: 8.6, key: 2025A&A...704A.313D)
+181. 2411.03184  (score: 8.6, key: 2025OJAp....8E...9J)
+182. 2608.23671  (score: 8.6, key: 2026ApJ..1010L...2P)
+183. 2410.00100  (score: 8.6, key: 2025ApJ...979..138H)
+184. 2601.22214  (score: 8.6, key: 2026A&A...713A.332B)
+185. 2512.13957  (score: 8.6, key: 2026OJAp....973389L)
+186. 2612.29858  (score: 8.6, key: 2026arXiv261229858A)
+187. 2412.04983  (score: 8.6, key: 2025NatCo..16.9830T)
+188. 2507.22014  (score: 8.6, key: 2026ApJ..1002....7Z)
+189. 2407.05094  (score: 8.6, key: 2024ApJ...975L...4C)
+190. 2408.12854  (score: 8.6, key: 2025A&A...695A..33V)
+191. 2407.15915  (score: 8.6, key: 2024ApJ...976...96P)
+192. 2601.04955  (score: 8.6, key: 2026Natur.657..621C)
+193. 2601.22213  (score: 8.6, key: 2026ApJ..1002L..13M)
+194. 2602.23310  (score: 8.6, key: 2026arXiv260223310D)
+195. 2610.20697  (score: 8.6, key: 2026arXiv261020697S)
+196. 2606.04711  (score: 8.6, key: 2026arXiv260604711C)
+197. 2509.09607  (score: 8.6, key: 2025arXiv250909607L)
+198. 2408.10305  (score: 8.6, key: 2024ApJ...973L...2G)
+199. 2507.10659  (score: 8.6, key: 2026ApJ...997..364L)
+200. 2412.08396  (score: 8.6, key: 2025ApJ...980L..34L)
 
 ================================================================================
 KICK_OFF PAPERS (Top 50 by relevance score)
@@ -435,7 +435,6 @@ ARXIV IDs ONLY (for automated processing)
 2607.07698
 2406.18207
 2510.00103
-2510.26990
 2406.10329
 2603.01473
 2503.16596
@@ -452,7 +451,6 @@ ARXIV IDs ONLY (for automated processing)
 2507.08929
 2603.22277
 2509.07100
-2601.06015
 2411.03184
 2608.23671
 2410.00100
@@ -471,6 +469,8 @@ ARXIV IDs ONLY (for automated processing)
 2606.04711
 2509.09607
 2408.10305
+2507.10659
+2412.08396
 2409.13047
 2403.03872
 2308.05735
@@ -730,8 +730,14 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [8.7] 2025arXiv251203239B
     (Re)solving the complex multi-scale morphology and V-shaped SED of a newly discovered strongly-lensed Little Red Dot in Abell 383
 
+[8.7] 2025arXiv251026990S
+    Faint active galactic nuclei supplied 31-75\% of hydrogen-ionizing photons at z>5
+
 [8.6] 2026MNRAS.tmp.1966J
     An (in)complete NIRSpec census of Balmer absorption in Type 1 AGN - radiation-driven outflows in little red dots, quasars and variable stars
+
+[8.6] 2026arXiv260106015Y
+    VENUS: Two Faint Little Red Dots Separated by $\sim70\,\mathrm{pc}$ Hidden in a Single Lensed Galaxy at $z\sim7$
 
 [8.6] 2025arXiv250512719Z
     The Composite Spectrum of the Little Red Dots from an Inner Standard Disk and an Outer Gravitationally Unstable Disk
@@ -895,6 +901,9 @@ They were excluded from NotebookLM list but may be worth adding manually.
 [8.3] 2025arXiv251217997C
     Pulsational Instability of Quasi-Stars: Interpreting the Variability of Little Red Dots
 
+[8.3] 2026arXiv261103801Z
+    Ly$α$ in Compact Broad-Line Emitters, Including Little Red Dots, Is More Closely Linked to the Host Galaxy than to the Broad-Line Nucleus
+
 [8.3] 2026arXiv260610160M
     Aether-SHELLQs: JWST integral-field spectroscopy of candidate obscured quasars at z \raisebox{-0.5ex}\textasciitilde 6
 
@@ -945,9 +954,6 @@ They were excluded from NotebookLM list but may be worth adding manually.
 
 [8.2] 2026arXiv260104955C
     Rapid emergence of overmassive black holes in the early Universe
-
-[8.2] 2026ApJ..1013...98S
-    Faint Active Galactic Nuclei Supplied 31\%-75\% of Hydrogen-ionizing Photons at z > 5
 
 [8.1] 2025arXiv250400075S
     Massive Black Holes Seeded by Dark Matter -- Implications for Little Red Dots and Gravitational Wave Signatures
